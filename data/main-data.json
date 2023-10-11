@@ -1,0 +1,34 @@
+[
+    {
+        "spot_id":1,
+        "title":"DrayTek TW",
+        "intro":"Vigorous networking solution for SMEs ",
+        "position":{
+            "x":0,
+            "y":0
+        },
+        "banner":"",
+        "carousel":[],
+        "audio":{
+            "audio_id":1,
+            "audio_name":"",
+            "audio_src":""
+        }
+    },
+    {
+        "spot_id":3,
+        "title":"DrayTek UK",
+        "intro":"Vigorous networking solution for SMEs ",
+        "position":{
+            "x":0,
+            "y":0
+        },
+        "banner":"",
+        "carousel":[],
+        "audio":{
+            "audio_id":1,
+            "audio_name":"",
+            "audio_src":""
+        }
+    }
+]
