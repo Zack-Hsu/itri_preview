@@ -3,7 +3,7 @@ import Head from "next/head";
 import style from "./BaseTemplate.module.css"
 import Navigation from "../../Layout/Navigation/Navigation";
 
-export default function (props:any){
+export default function (props: any) {
     return (
         <React.Fragment>
             <Head>
@@ -17,7 +17,10 @@ export default function (props:any){
                     href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
                 />
             </Head>
+            {/**
+             * 
             <Navigation />
+             */}
             <div className="container" style={{ maxHeight: "calc(100vh - 80px)" }}>
                 {props.children}
             </div>

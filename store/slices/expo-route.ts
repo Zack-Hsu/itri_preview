@@ -4,10 +4,10 @@ let sliceName = 'expoRoute'
 const slice = createSlice({
   name: sliceName,
   initialState: {
-    spot_id:0
+    spot_id:1
   },
   reducers: {
-    /** 設定位置 */
+    /** 設定點位 */
     setSpotID: (
       state,//previous state
       action

@@ -5,15 +5,19 @@ import TabList from '../../components/TabList/TabList'
 import BaseTemplate from '../../components/Template/BaseTemplate/BaseTemplate'
 import { Provider } from 'react-redux'
 import store from '../../store'
+import AudioPlayer from '../../components/AudioPlayer/AudioPlayer'
+import TourGuide from '../../components/TourGuide/TourGuide'
 
 const inter = Inter({ subsets: ['latin'] })
 
 export default function Home() {
   return (
     <BaseTemplate>
-    <Provider store={store}>
+      <Provider store={store}>
         <TabList ></TabList>
-    </Provider>
-      </BaseTemplate>
+        <TourGuide />
+        <AudioPlayer />
+      </Provider>
+    </BaseTemplate>
   )
 }
