@@ -14,9 +14,7 @@ export default function Home() {
   return (
     <BaseTemplate>
       <Provider store={store}>
-        <TabList ></TabList>
         <TourGuide />
-        <AudioPlayer />
       </Provider>
     </BaseTemplate>
   )
