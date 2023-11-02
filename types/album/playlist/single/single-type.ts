@@ -1,0 +1,34 @@
+export type SingleType = {
+    title:string;
+    subtitle:string;
+    description:string;
+    order:number;
+    language:string;
+    gallery:[
+        {
+            name:"gallery-1",
+            type:MediaTypeEnum.PHOTO,
+            url:"/assets/imgs/gallery-1.png",
+            style:{
+                width:780,
+                height:"auto"
+            }
+        },
+        {
+            name:"gallery-2",
+            type:MediaTypeEnum.PHOTO,
+            url:"/assets/imgs/gallery-2.png",
+            style:{
+                width:780,
+                height:"auto"
+            }
+        }
+    ],
+    audio_info:{
+        name:"",
+        type:"",
+        url:"",
+        duration:40,
+        start:0
+    }
+}
