@@ -1,44 +1,27 @@
 import { useTranslation } from 'next-i18next';
 import Link from 'next/link';
+import LanguageSelector from '../LanguageSelector/LanguageSelector';
 
 export default function Navigation() {
-    const { t } = useTranslation(["global"]);
+    const { t } = useTranslation(["common"]);
     return (
         <div className="container">
-            <header className="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
-                <Link
-                    href="/"
-                    className="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"
-                >
-                    {t('title')}
-                </Link>
-                <ul className="nav nav-pills">
-                    <li className="nav-item">
-                        <Link href="#" className="nav-link active" aria-current="page" >
-                            {t("nav:home")}
-                        </Link>
-                    </li>
-                    <li className="nav-item">
-                        <Link href="#" className="nav-link">
-                            {t("nav:features")}
-                        </Link>
-                    </li>
-                    <li className="nav-item">
-                        <Link href="#" className="nav-link">
-                            Pricing
-                        </Link>
-                    </li>
-                    <li className="nav-item">
-                        <Link href="#" className="nav-link">
-                            FAQs
-                        </Link>
-                    </li>
-                    <li className="nav-item">
-                        <Link href="#" className="nav-link">
-                            About
-                        </Link>
-                    </li>
-                </ul>
+            <header className="d-flex flex-wrap justify-content-center align-items-center py-3 mb-4">
+                <div className='col-auto'>
+                    <Link href="/">
+                        <img src="/assets/images/icon/home.svg" alt="" />
+                    </Link>
+                </div>
+                <div className="col-8 text-center text-light">{t("project-name")}</div>
+                <div className="col-auto">
+                    <div className="dropdown">
+                        <div className="dropdown-target">
+                            <img src="/assets/images/icon/globe.svg" alt="" />
+                            <img src="/assets/images/icon/arrow-down.svg" className='ml-1' alt="" />
+                        </div>
+                        <LanguageSelector />
+                    </div>
+                </div>
             </header>
         </div>
 
