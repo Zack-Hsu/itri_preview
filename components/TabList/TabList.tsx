@@ -6,7 +6,7 @@ import { setSpotID } from "../../store/slices/expo-route"
 import { useEffect } from "react"
 import { RootState } from "../../store"
 
-export default function () {
+export default function TabList() {
     let data = useData()
     const dispatch = useDispatch()
     let expoRoute = useSelector((state: RootState) => state.expoRoute)
@@ -16,8 +16,8 @@ export default function () {
     return (
         <ul className={styles["tab-list"]}>
             <li>{expoRoute.spot_id}</li>
-            {data.map((itm: DataType) => {
-                return <li onClick={() => { dispatch(setSpotID(itm.spot_id)) }}>{itm.title}</li>
+            {data.map((itm: DataType, idx: number) => {
+                return <li key={idx} onClick={() => { dispatch(setSpotID(itm.spot_id)) }}>{itm.title}</li>
             })}
         </ul>
     )

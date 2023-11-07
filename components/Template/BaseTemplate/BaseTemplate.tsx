@@ -3,13 +3,13 @@ import Head from "next/head";
 import style from "./BaseTemplate.module.css"
 import Navigation from "../../Layout/Navigation/Navigation";
 
-export default function (props: any) {
+export default function BaseTemplate(props: any) {
     return (
         <React.Fragment>
             <Head>
                 <meta charSet="utf-8" />
                 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"></meta>
-                <title> {props.title} </title>
+                <title>test </title>
                 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossOrigin="anonymous" />
                 <link rel="stylesheet" href="/assets/magic-master/magic.css" />
                 <link
@@ -17,18 +17,18 @@ export default function (props: any) {
                     href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
                 />
             </Head>
-            {/**
-             * 
             <Navigation />
-             */}
             <div className="container" style={{ maxHeight: "calc(100vh - 80px)" }}>
                 {props.children}
             </div>
+            {/**
+             * 
             <script
                 src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
                 integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
                 crossOrigin="anonymous"
             ></script>
+             */}
         </React.Fragment>
     )
 }

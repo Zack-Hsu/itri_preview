@@ -5,7 +5,7 @@ import { useDispatch, useSelector } from "react-redux"
 import useData from "../../utils/useData"
 import { DataType } from "../../types/data-type"
 import { useEffect, useState } from "react"
-export default function () {
+export default function TourGuide() {
     let data = useData()
     const dispatch = useDispatch()
     let expoRoute = useSelector((state: RootState) => state.expoRoute)

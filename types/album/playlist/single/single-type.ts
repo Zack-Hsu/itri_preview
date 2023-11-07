@@ -1,3 +1,4 @@
+import { MediaTypeEnum } from "../../../project-types";
 export type SingleType = {
     title:string;
     subtitle:string;

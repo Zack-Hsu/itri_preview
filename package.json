@@ -6,13 +6,16 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "export": "NODE_ENV=export || set NODE_ENV=export && next build && next export"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^1.9.7",
     "@types/css-modules": "^1.0.3",
+    "i18next": "^23.6.0",
     "leader-line": "^1.0.7",
     "next": "13.5.4",
+    "next-i18next": "^15.0.0",
     "react": "^18",
     "react-dom": "^18",
     "react-draggable": "^4.4.6",
