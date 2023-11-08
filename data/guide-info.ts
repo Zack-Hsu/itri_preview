@@ -3,36 +3,55 @@ import { LanguageEnum } from "../types/global-types"
 
 const guideInfoZh = {
     tourList:[],
-    album:[
+    expoAreas:[
         {
             language:LanguageEnum.ZH_TW,
-            album_name:"Album - 1",
+            title:"Area-1",
+            subtitle:"這是第一個區域",
+            description:"第一個區域是關於...",
             order:1,
-            playlist:[
+            spots:[
                 {
-                    title:"Title A",
-                    subtitle:"subtitle a",
-                    description:"Hello World",
+                    title:"Area-1 Spot-1",
+                    subtitle:"1-1 區域",
+                    description:"1-1 的介紹",
                     order:1,
                     language:LanguageEnum.ZH_TW,
                     gallery:[
                         {
                             name:"gallery-1",
                             type:MediaTypeEnum.PHOTO,
-                            url:"/assets/imgs/gallery-1.png",
-                            style:{
-                                width:780,
-                                height:"auto"
-                            }
+                            url:"/assets/imgs/gallery-1.png"
                         },
                         {
                             name:"gallery-2",
                             type:MediaTypeEnum.PHOTO,
-                            url:"/assets/imgs/gallery-2.png",
-                            style:{
-                                width:780,
-                                height:"auto"
-                            }
+                            url:"/assets/imgs/gallery-2.png"
+                        }
+                    ],
+                    audio_info:{
+                        name:"",
+                        type:"",
+                        url:"",
+                        duration:40,
+                        start:0
+                    }
+                },{
+                    title:"Area-1 Spot-2",
+                    subtitle:"1-2 區域",
+                    description:"1-2 的介紹",
+                    order:1,
+                    language:LanguageEnum.ZH_TW,
+                    gallery:[
+                        {
+                            name:"gallery-1",
+                            type:MediaTypeEnum.PHOTO,
+                            url:"/assets/imgs/gallery-1.png"
+                        },
+                        {
+                            name:"gallery-2",
+                            type:MediaTypeEnum.PHOTO,
+                            url:"/assets/imgs/gallery-2.png"
                         }
                     ],
                     audio_info:{

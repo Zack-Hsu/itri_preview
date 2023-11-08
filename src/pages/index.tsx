@@ -20,7 +20,6 @@ export default function Home() {
           audioData={{}}
         />
       </Provider>
-      {t("global.title")}
     </BaseTemplate>
   )
 }

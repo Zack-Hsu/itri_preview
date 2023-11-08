@@ -1,4 +1,4 @@
-export default function () {
+export default function HomeBanner() {
     return (
         <div className="w-100">
             <div className="row">

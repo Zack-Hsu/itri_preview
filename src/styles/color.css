@@ -1,0 +1,20 @@
+:root{
+    --light-color:#EEEEEF;
+    --secondary-color:#474747;
+}
+/** Background */
+.bg--secondary{
+    background-color: var(--secondary-color);
+    color:var(--light-color)
+}
+/** Text Color*/
+.text--light{
+    color: var(--light-color);
+}
+/** Border color*/
+.border--light{
+    border-color: var(--light-color);
+}
+.border--secondary{
+    border-color: var(--secondary-color);
+}

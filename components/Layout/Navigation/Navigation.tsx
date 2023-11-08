@@ -12,7 +12,7 @@ export default function Navigation() {
                         <img src="/assets/images/icon/home.svg" alt="" />
                     </Link>
                 </div>
-                <div className="col-8 text-center text-light">{t("project-name")}</div>
+                <div className="col-8 text-center text-light">{t("project-name1")}</div>
                 <div className="col-auto">
                     <div className="dropdown">
                         <div className="dropdown-target">

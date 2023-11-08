@@ -1,10 +1,11 @@
+
 module.exports = {
   i18n: {
-    // all the locales supported in the application
-    locales: ['en', 'zh-TW'], 
-    // the default locale to be used when visiting
-    // a non-localized route (e.g. `/about`)   
+    locales: ['en', 'zh-TW'],
     defaultLocale: 'en',
-    nsSeparator: '.'
+
   },
-}
+  defaultNS: 'common',
+  nsSeparator: '.',
+  reloadOnPrerender: process.env.NODE_ENV === 'development',
+};
