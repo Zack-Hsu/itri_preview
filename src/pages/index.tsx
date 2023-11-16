@@ -9,16 +9,32 @@ import AudioPlayer from '../../components/AudioPlayer/AudioPlayer'
 import TourGuide from '../../components/TourGuide/TourGuide'
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations'
 import { useTranslation } from 'next-i18next'
+import HomeBanner from '../../components/Banner/HomeBanner'
 const inter = Inter({ subsets: ['latin'] })
 
 export default function Home() {
-  const { t } = useTranslation()
+  const { t } = useTranslation(["content-home", "language"])
   return (
     <BaseTemplate>
       <Provider store={store}>
-        <AudioPlayer
-          audioData={{}}
-        />
+        <HomeBanner />
+        <h3 className='text-center'>{t("title")}</h3>
+        <h6 className='text-center'>{t("subtitle")}</h6>
+        <div className="w-100 text-center">
+          <small>{t("select-language")}</small>
+        </div>
+        <div className="w-100 text-center">
+          <button className="btn btn--secondary w-100">
+            <img src="/assets/images/icon/globe.svg" alt="" />
+            {t("en")}
+          </button>
+        </div>
+        <div className="w-100 text-center mt-3">
+          <button className="btn btn--secondary w-100">
+            <img src="/assets/images/icon/globe.svg" alt="" />
+            {t("zh-TW")}
+          </button>
+        </div>
       </Provider>
     </BaseTemplate>
   )

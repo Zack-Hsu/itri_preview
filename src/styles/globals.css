@@ -2,3 +2,16 @@ body {
   background: rgba(33, 24, 22, 1);
   color: #fff;
 }
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.description {
+  line-height: 1.4em;
+  max-height: calc(1.4em * 7);
+  overflow-y: scroll;
+  padding: .25rem;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}

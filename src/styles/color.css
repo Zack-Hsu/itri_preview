@@ -1,20 +1,37 @@
-:root{
-    --light-color:#EEEEEF;
-    --secondary-color:#474747;
+:root {
+    --light-color: #EEEEEF;
+    --secondary-color: #474747;
+    --dark: #353535;
+
 }
+
 /** Background */
-.bg--secondary{
+.bg--secondary {
     background-color: var(--secondary-color);
-    color:var(--light-color)
+    color: var(--light-color)
 }
-/** Text Color*/
-.text--light{
+
+.bg--dark {
+    background-color: var(--dark);
     color: var(--light-color);
 }
+
+/** Text Color*/
+.text--light {
+    color: var(--light-color);
+}
+
 /** Border color*/
-.border--light{
+.border--light {
     border-color: var(--light-color);
 }
-.border--secondary{
+
+.border--secondary {
     border-color: var(--secondary-color);
+}
+
+/** button color*/
+.btn--secondary {
+    background-color: var(--secondary-color);
+    color: var(--light-color)
 }

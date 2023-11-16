@@ -4,21 +4,34 @@ import { serverSideTranslations } from "next-i18next/serverSideTranslations";
 import PlayList from "../../../components/PlayList/PlayList";
 import guideInfo from "../../../data/guide-info";
 import nextI18nextConfig from "../../../next-i18next.config";
+import { useTranslation } from "next-i18next";
 
 export default function Area() {
     const router = useRouter();
+    const { t } = useTranslation(["content-area"])
     let { locale, query } = router
     locale = locale ? locale : nextI18nextConfig.i18n.defaultLocale
     const { name } = query;
     let spots: any[] = []
+    let area
     guideInfo["zh-TW"].expoAreas.map((itm) => {
-        if (itm.title == name) {
+        if (itm.alias == name) {
             spots = itm.spots
+            area = itm
         }
     })
     return (
         <BaseTemplate>
-            <h1>{name}</h1>
+            <h3 className="text-center">{area.title}</h3>
+            <h6 className="text-center">{t("select-work")}</h6>
+            <div className="w-100">
+                <img className="img-fluid" src={area.featureImage} alt="" />
+            </div>
+            <div className="w-100 pd-1">
+                <p className="bg--dark description">
+                    {area.description}
+                </p>
+            </div>
             {spots.length > 0 ?
                 <PlayList data={spots} /> : null
             }
@@ -37,7 +50,7 @@ export async function getStaticProps(context: any) {
 }
 export async function getStaticPaths() {
     let paths: any[] = []
-    let areas: string[] = guideInfo["zh-TW"].expoAreas.map((area) => { return area.title })
+    let areas: string[] = guideInfo["zh-TW"].expoAreas.map((area) => { return area.alias })
     let { i18n } = require("../../../next-i18next.config")
     let { locales } = i18n
     areas.map((area) => {

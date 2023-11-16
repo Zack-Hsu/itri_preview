@@ -11,7 +11,6 @@ export default function TabList() {
     const dispatch = useDispatch()
     let expoRoute = useSelector((state: RootState) => state.expoRoute)
     useEffect(() => {
-        console.log(expoRoute.spot_id)
     }, [expoRoute.spot_id])
     return (
         <ul className={styles["tab-list"]}>
