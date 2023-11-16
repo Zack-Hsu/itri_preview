@@ -2,7 +2,7 @@
 module.exports = {
   i18n: {
     locales: ['en', 'zh-TW'],
-    defaultLocale: 'en',
+    defaultLocale: 'zh-TW',
 
   },
   defaultNS: 'common',

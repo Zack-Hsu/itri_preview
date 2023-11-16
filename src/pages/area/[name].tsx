@@ -5,16 +5,18 @@ import PlayList from "../../../components/PlayList/PlayList";
 import guideInfo from "../../../data/guide-info";
 import nextI18nextConfig from "../../../next-i18next.config";
 import { useTranslation } from "next-i18next";
+import { LanguageEnum } from "../../../types/global-types";
 
 export default function Area() {
     const router = useRouter();
     const { t } = useTranslation(["content-area"])
     let { locale, query } = router
+    // 檢查是否是有效的 LanguageEnum 值
     locale = locale ? locale : nextI18nextConfig.i18n.defaultLocale
     const { name } = query;
     let spots: any[] = []
-    let area
-    guideInfo["zh-TW"].expoAreas.map((itm) => {
+    let area: any;
+    guideInfo[locale as LanguageEnum.EN | LanguageEnum.ZH_TW].expoAreas.map((itm) => {
         if (itm.alias == name) {
             spots = itm.spots
             area = itm

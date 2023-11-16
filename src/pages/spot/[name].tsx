@@ -4,21 +4,52 @@ import { serverSideTranslations } from "next-i18next/serverSideTranslations";
 import PlayList from "../../../components/PlayList/PlayList";
 import guideInfo from "../../../data/guide-info";
 import nextI18nextConfig from "../../../next-i18next.config";
+import { useTranslation } from "next-i18next";
+import Carousel from "../../../components/Carousel/Carousel";
+import { LanguageEnum } from "../../../types/global-types";
+import { MediaTypeEnum } from "../../../types/project-types";
 import MusicPlayer from "../../../components/MusicPlayer/MusicPlayer";
 
 export default function Area() {
     const router = useRouter();
+    const { t } = useTranslation(["content-area"])
     let { locale, query } = router
     locale = locale ? locale : nextI18nextConfig.i18n.defaultLocale
     const { name } = query;
-    let spots: any[] = []
-    guideInfo["zh-TW"].expoAreas.map((itm) => {
-        if (itm.title == name) {
-            spots = itm.spots
+    type exhibitType = {
+        title: string;
+        subtitle: string;
+        description: string;
+        alias: string;
+        order: number;
+        language: LanguageEnum.ZH_TW | LanguageEnum.EN;
+        featureImage: string;
+        gallery: {
+            name: string,
+            type: MediaTypeEnum.PHOTO,
+            url: string
+        }[];
+        audio_info: {
+            name: string;
+            type: string;
+            url: string;
+            duration: number;
+            start: number;
         }
+    }
+    let actExhibit: exhibitType | any
+    let actArea: Object
+    guideInfo["zh-TW"].expoAreas.map((area) => {
+        area.exhibits.map((exhibit: any) => {
+            if (exhibit.alias == name) {
+                actExhibit = exhibit
+                actArea = area
+            }
+        })
     })
     return (
         <BaseTemplate>
+            <Carousel carouselItems={actExhibit.gallery} />
             <MusicPlayer />
         </BaseTemplate>
     );
@@ -33,16 +64,22 @@ export async function getStaticProps(context: any) {
         },
     }
 }
-
 export async function getStaticPaths() {
     let paths: any[] = []
-    let areas: string[] = ['test']
+    let exhibits: string[] = []
+    guideInfo["zh-TW"].expoAreas.map((area) => {
+        area.exhibits.map((exhibit) => {
+            if (exhibit.alias) {
+                exhibits.push(exhibit.alias)
+            }
+        })
+    })
     let { i18n } = require("../../../next-i18next.config")
     let { locales } = i18n
-    areas.map((area) => {
+    exhibits.map((exhibit) => {
         locales.map((locale: string) => {
             paths.push({
-                params: { name: area },
+                params: { name: exhibit },
                 locale: locale
             })
         })

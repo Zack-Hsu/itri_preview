@@ -20,7 +20,7 @@ const guideInfoZh = {
                     url: "https://drive.google.com/uc?export=view&id=1ImO4_lbrPyYcdWOEoyzfUnDXAiFfff9f"
                 }
             ],
-            spots: []
+            exhibits: []
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -32,7 +32,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1JUKsZ2Wt7pQUGKmIQpybRekgj-Z3Pn33",
             gallery: [],
-            spots: []
+            exhibits: []
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -44,7 +44,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1JGClkXkUmYYBWtjjcMoYKwNWdJM0tabQ",
             gallery: [],
-            spots: []
+            exhibits: []
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -56,7 +56,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1JByOK3aA7jqd1dyp4RTNEIsasJxbX90l",
             gallery: [],
-            spots: []
+            exhibits: []
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -68,7 +68,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1J4UeYjIEqiyJ4UoB69kz_TCLJe9tNfi8",
             gallery: [],
-            spots: []
+            exhibits: []
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -86,12 +86,12 @@ const guideInfoZh = {
                     url: "https://drive.google.com/uc?export=view&id=1WS45ByTh_e8QNJTeFMGI8TYpE4OYS2U4"
                 }
             ],
-            spots: [
+            exhibits: [
                 {
                     title: "化危機為轉機",
                     subtitle: "1-1 區域",
                     description: "1-1 的介紹",
-                    alias: "b-01",
+                    alias: "b-1",
                     order: 1,
                     language: LanguageEnum.ZH_TW,
                     featureImage: "https://drive.google.com/uc?export=view&id=18_QTaHPUa3_2F8q_b0gWtZ6HAgHomJ8Q",
@@ -99,12 +99,12 @@ const guideInfoZh = {
                         {
                             name: "gallery-1",
                             type: MediaTypeEnum.PHOTO,
-                            url: "/assets/imgs/gallery-1.png"
+                            url: "https://drive.google.com/uc?export=view&id=18_QTaHPUa3_2F8q_b0gWtZ6HAgHomJ8Q"
                         },
                         {
                             name: "gallery-2",
                             type: MediaTypeEnum.PHOTO,
-                            url: "/assets/imgs/gallery-2.png"
+                            url: "https://drive.google.com/uc?export=view&id=18_QTaHPUa3_2F8q_b0gWtZ6HAgHomJ8Q"
                         }
                     ],
                     audio_info: {
@@ -118,7 +118,8 @@ const guideInfoZh = {
                     title: "Area-1 Spot-2",
                     subtitle: "1-2 區域",
                     description: "1-2 的介紹",
-                    order: 1,
+                    alias: "b-2",
+                    order: 2,
                     language: LanguageEnum.ZH_TW,
                     gallery: [
                         {
@@ -152,7 +153,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1J2pimyDypfGnGhUljHvPqwyI_6fkz5bg",
             gallery: [],
-            spots: []
+            exhibits: []
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -164,7 +165,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1J0MFIhr10C3W5ZNuUwdcZHJ7LCDFdw2C",
             gallery: [],
-            spots: []
+            exhibits: []
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -176,7 +177,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1J-G7O3bU2xTolgaP8WnaiO9_JMSKil4S",
             gallery: [],
-            spots: []
+            exhibits: []
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -188,7 +189,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1IlotQtNtze2EbBhh_J2xSUiCiUtCpl2i",
             gallery: [],
-            spots: []
+            exhibits: []
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -200,7 +201,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1Ij8j4BPFcR9zMM_efJhddwzQiXHjL5km",
             gallery: [],
-            spots: []
+            exhibits: []
         }
     ]
 }
