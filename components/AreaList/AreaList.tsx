@@ -10,7 +10,7 @@ export default function AreaList(props: props) {
                 return (
                     <li
                         className="list-group-item radius-5px bg--secondary border--secondary p-0 mb-2 cursor-pointer"
-                        onClick={() => { location.href = `/area/${itm.alias}` }}
+                        onClick={() => { location.href = `/FreeMode/area/${itm.alias}` }}
                     >
                         <div className="row align-items-center">
                             <div className="col-4">

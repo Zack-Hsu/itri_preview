@@ -1,10 +1,10 @@
 import { useRouter } from "next/router";
-import BaseTemplate from "../../../components/Template/BaseTemplate/BaseTemplate";
+import BaseTemplate from "../../../../components/Template/BaseTemplate/BaseTemplate";
 import { serverSideTranslations } from "next-i18next/serverSideTranslations";
-import PlayList from "../../../components/PlayList/PlayList";
-import guideInfo from "../../../data/guide-info";
+import PlayList from "../../../../components/PlayList/PlayList";
+import guideInfo from "../../../../data/guide-info";
 import { useTranslation } from "next-i18next";
-import AreaList from "../../../components/AreaList/AreaList";
+import AreaList from "../../../../components/AreaList/AreaList";
 
 export default function Area() {
     const router = useRouter();

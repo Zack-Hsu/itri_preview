@@ -35,6 +35,9 @@
 }
 
 /** Padding **/
+.pd-0{
+    padding: 0px!important;
+}
 .pd-1 {
     padding: 1rem
 }

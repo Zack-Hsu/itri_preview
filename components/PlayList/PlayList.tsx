@@ -1,3 +1,5 @@
+import { exhibitType } from "../../types/guide-ifno/exhibit-type"
+
 interface props {
     data: any[]
 }
@@ -6,10 +8,10 @@ export default function PlayList(props: props) {
     const { data } = props
     return (
         <ul className="list-group list--group" style={{ maxWidth: "540px" }}>
-            {data.map((itm: any) => {
+            {data.map((itm: exhibitType) => {
                 return (
                     <li className="list-group-item bg--secondary border--secondary p-0 mb-1"  >
-                        <div className="row align-items-center">
+                        <a className="row align-items-center text-decoration-none text--light" href={`/FreeMode/exhibit/${itm.alias}`}>
                             <div className="col-4">
                                 <img src={itm.featureImage || "/assets/images/test.png"} alt="" className="img-fluid" />
                             </div>
@@ -18,7 +20,7 @@ export default function PlayList(props: props) {
                                 <h3>{itm.title}</h3>
                                 <p>{itm.description}</p>
                             </div>
-                        </div>
+                        </a>
                     </li>
                 )
             })}

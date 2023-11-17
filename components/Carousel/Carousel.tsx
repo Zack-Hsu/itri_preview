@@ -19,8 +19,10 @@ export default function Carousel(props: propsType) {
             <div className="carousel-inner">
                 {carouselItems.map((itm: carouselItemType, idx: number) => {
                     return (
-                        <div key={idx} className={`carousel-item ${idx == actCarouselIdx ? 'active' : ''}`} >
-                            <img src={itm.url} className="d-block w-100" alt="..." />
+                        <div key={idx} className={`carousel-item ${idx == actCarouselIdx ? 'active' : ''}`}  >
+                            <div className="row justify-content-center pd-0" style={{ height: 335 }}>
+                                <img src={itm.url} className="img-fluid-by-height" alt="..." />
+                            </div>
                         </div>
                     )
                 })}

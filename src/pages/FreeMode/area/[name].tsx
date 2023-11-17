@@ -1,11 +1,13 @@
 import { useRouter } from "next/router";
-import BaseTemplate from "../../../components/Template/BaseTemplate/BaseTemplate";
+import BaseTemplate from "../../../../components/Template/BaseTemplate/BaseTemplate";
 import { serverSideTranslations } from "next-i18next/serverSideTranslations";
-import PlayList from "../../../components/PlayList/PlayList";
-import guideInfo from "../../../data/guide-info";
-import nextI18nextConfig from "../../../next-i18next.config";
+import PlayList from "../../../../components/PlayList/PlayList";
+import guideInfo from "../../../../data/guide-info";
+import nextI18nextConfig from "../../../../next-i18next.config";
 import { useTranslation } from "next-i18next";
-import { LanguageEnum } from "../../../types/global-types";
+import { LanguageEnum } from "../../../../types/global-types";
+import { exportAreaType } from "../../../../types/guide-ifno/expoArea-type";
+import { exhibitType } from "../../../../types/guide-ifno/exhibit-type";
 
 export default function Area() {
     const router = useRouter();
@@ -14,11 +16,11 @@ export default function Area() {
     // 檢查是否是有效的 LanguageEnum 值
     locale = locale ? locale : nextI18nextConfig.i18n.defaultLocale
     const { name } = query;
-    let spots: any[] = []
+    let exhibits: exportAreaType["exhibits"] = []
     let area: any;
-    guideInfo[locale as LanguageEnum.EN | LanguageEnum.ZH_TW].expoAreas.map((itm) => {
+    guideInfo[locale as LanguageEnum.EN | LanguageEnum.ZH_TW].expoAreas.map((itm: exportAreaType) => {
         if (itm.alias == name) {
-            spots = itm.spots
+            exhibits = itm.exhibits
             area = itm
         }
     })
@@ -34,8 +36,8 @@ export default function Area() {
                     {area.description}
                 </p>
             </div>
-            {spots.length > 0 ?
-                <PlayList data={spots} /> : null
+            {exhibits.length > 0 ?
+                <PlayList data={exhibits} /> : null
             }
         </BaseTemplate>
     );
@@ -53,7 +55,7 @@ export async function getStaticProps(context: any) {
 export async function getStaticPaths() {
     let paths: any[] = []
     let areas: string[] = guideInfo["zh-TW"].expoAreas.map((area) => { return area.alias })
-    let { i18n } = require("../../../next-i18next.config")
+    let { i18n } = require("../../../../next-i18next.config")
     let { locales } = i18n
     areas.map((area) => {
         locales.map((locale: string) => {

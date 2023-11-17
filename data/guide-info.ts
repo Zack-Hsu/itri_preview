@@ -3,7 +3,7 @@ import { LanguageEnum } from "../types/global-types"
 
 const guideInfoZh = {
     tourList: [],
-    expoAreas: [
+    expoAreas:[
         {
             language: LanguageEnum.ZH_TW,
             title: "A. 洞見：先鋒的視野",
@@ -109,10 +109,10 @@ const guideInfoZh = {
                     ],
                     audio_info: {
                         name: "",
-                        type: "",
-                        url: "",
-                        duration: 40,
-                        start: 0
+                        type: "mp3",
+                        url: "/assets/audios/test-voice.mp3",
+                        autoStart: false,
+                        startFrom: 0,
                     }
                 }, {
                     title: "Area-1 Spot-2",
@@ -137,8 +137,8 @@ const guideInfoZh = {
                         name: "",
                         type: "",
                         url: "",
-                        duration: 40,
-                        start: 0
+                        autoStart: false,
+                        startFrom: 40,
                     }
                 }
             ]

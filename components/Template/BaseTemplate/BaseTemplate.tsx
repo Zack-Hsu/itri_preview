@@ -9,7 +9,7 @@ export default function BaseTemplate(props: any) {
             <Head>
                 <meta charSet="utf-8" />
                 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"></meta>
-                <title>工研院史料文物館</title>
+                <title>test{/**工研院史料文物館*/}</title>
                 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossOrigin="anonymous" />
                 <link rel="stylesheet" href="/assets/magic-master/magic.css" />
                 <link

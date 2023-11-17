@@ -7,6 +7,7 @@ import "../../src/styles/spacing.css"
 import "../../src/styles/dropdown-menu.css"
 import "../../src/styles/color.css"
 import "../../src/styles/other.css"
+import "../../src/styles/sizing.css"
 function App({ Component, pageProps }: AppProps) {
   return <Component {...pageProps} />
 }
