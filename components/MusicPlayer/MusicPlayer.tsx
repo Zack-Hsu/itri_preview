@@ -69,23 +69,24 @@ function MusicPlayer(props: propsType) {
                 src={src}
                 onTimeUpdate={updateProgress}
             />
-            <div className="row align-items-center">
-                <div className="col-2">{useFormatTime(currentTime)}</div>
-                <div className="col-8 pd-0 audio-slider-container text-center align-items-center d-flex justify-content-center">
-                    <input
-                        type="range"
-                        className='col-12 audio-slider-controller'
-                        min={0}
-                        max={audioRef.current ? audioRef.current.duration : 0}
-                        step={5}
-                        value={currentTime}
-                        onChange={onProgressChange}
-                    />
+            <div className="col-12">
+                <div className="row align-items-center p-3">
+                    <div className="col-12 pd-0 audio-slider-container text-center align-items-center d-flex justify-content-center">
+                        <input
+                            type="range"
+                            className='col-12 audio-slider-controller'
+                            min={0}
+                            max={audioRef.current ? audioRef.current.duration : 0}
+                            step={5}
+                            value={currentTime}
+                            onChange={onProgressChange}
+                        />
+                    </div>
+                    <div className="col-6">{useFormatTime(currentTime)}</div>
+                    <div className="col-6 text-end">{useFormatTime(durationTime)}</div>
+
                 </div>
-                <div className="col-2">{useFormatTime(durationTime)}</div>
-
             </div>
-
             <div className="col-12 text-center mt-3">
                 <div className="row justify-content-center">
                     <img className='audio-control audio-control-prev' src="/assets/images/icon/iconoir_backward-15-seconds.svg" alt="" onClick={seekBackward} style={{ width: '75px', height: "auto" }} />

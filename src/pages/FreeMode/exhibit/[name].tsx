@@ -9,6 +9,7 @@ import Carousel from "../../../../components/Carousel/Carousel";
 import { LanguageEnum } from "../../../../types/global-types";
 import { MediaTypeEnum } from "../../../../types/project-types";
 import MusicPlayer from "../../../../components/MusicPlayer/MusicPlayer";
+import { exportAreaType } from "../../../../types/guide-ifno/expoArea-type";
 type exhibitType = {
     title: string;
     subtitle: string;
@@ -38,7 +39,7 @@ export default function Area() {
     const { name } = query;
 
     let actExhibit!: exhibitType
-    let actArea: Object
+    let actArea!: exportAreaType
     guideInfo["zh-TW"].expoAreas.map((area) => {
         area.exhibits.map((exhibit: any) => {
             if (exhibit.alias == name) {
@@ -50,7 +51,8 @@ export default function Area() {
     return (
         <BaseTemplate>
             <Carousel carouselItems={actExhibit.gallery} />
-            <br />
+            <h4 className="text-center mt-3">{actExhibit.title}</h4>
+            <h6 className="text-center">{actArea.title}</h6>
             <MusicPlayer src={actExhibit.audio_info.url} />
         </BaseTemplate>
     );
@@ -77,6 +79,7 @@ export async function getStaticPaths() {
     })
     let { i18n } = require("../../../../next-i18next.config")
     let { locales } = i18n
+    console.log(exhibits);
     exhibits.map((exhibit) => {
         locales.map((locale: string) => {
             paths.push({

@@ -10,12 +10,14 @@ import TourGuide from '../../components/TourGuide/TourGuide'
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations'
 import { useTranslation } from 'next-i18next'
 import HomeBanner from '../../components/Banner/HomeBanner'
+import Navigation from '../../components/Layout/Navigation/Navigation'
 const inter = Inter({ subsets: ['latin'] })
 
 export default function Home() {
   const { t } = useTranslation(["content-home", "language"])
   return (
     <BaseTemplate>
+      <Navigation />
       <Provider store={store}>
         <HomeBanner />
         <h3 className='text-center'>{t("title")}</h3>
@@ -24,16 +26,16 @@ export default function Home() {
           <small>{t("select-language")}</small>
         </div>
         <div className="w-100 text-center">
-          <button className="btn btn--secondary w-100">
+          <a className="btn btn--secondary w-100" href='/en/FreeMode/area'>
             <img src="/assets/images/icon/globe.svg" alt="" />
             {t("en")}
-          </button>
+          </a>
         </div>
         <div className="w-100 text-center mt-3">
-          <button className="btn btn--secondary w-100">
+          <a className="btn btn--secondary w-100" href='/zh-TW/FreeMode/area'>
             <img src="/assets/images/icon/globe.svg" alt="" />
             {t("zh-TW")}
-          </button>
+          </a>
         </div>
       </Provider>
     </BaseTemplate>

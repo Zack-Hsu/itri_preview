@@ -37,6 +37,17 @@
 }
 
 /** input range bar */
-input[type='range']{
-    background:#353535
+input[type='range'] {
+    background: #353535
+}
+
+/** nav-pills */
+.nav-pills .nav-link.active,
+.nav-pills .show>.nav-link {
+    background: var(--secondary-color);
+    color: var(--light-color)
+}
+
+.nav-pills .nav-link {
+    color: var(--light-color);
 }

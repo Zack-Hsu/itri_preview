@@ -2,6 +2,7 @@ import React, { ReactComponentElement, ReactNode } from "react";
 import Head from "next/head";
 import style from "./BaseTemplate.module.css"
 import Navigation from "../../Layout/Navigation/Navigation";
+import TopTabs from "../../TopTabs/TopTabs";
 
 export default function BaseTemplate(props: any) {
     return (
@@ -17,7 +18,7 @@ export default function BaseTemplate(props: any) {
                     href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
                 />
             </Head>
-            <Navigation />
+            <TopTabs />
             <div className="w-100" style={{ maxHeight: "calc(100vh - 80px)" }}>
                 {props.children}
             </div>

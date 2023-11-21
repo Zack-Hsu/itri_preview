@@ -27,8 +27,7 @@ export default function Area() {
     return (
         <BaseTemplate>
             <h3 className="text-center">{area.title}</h3>
-            <h6 className="text-center">{t("select-work")}</h6>
-            <div className="w-100">
+            <div className="w-100" style={{ height: 180, textAlign: 'center' }}>
                 <img className="img-fluid" src={area.featureImage} alt="" />
             </div>
             <div className="w-100 pd-1">
