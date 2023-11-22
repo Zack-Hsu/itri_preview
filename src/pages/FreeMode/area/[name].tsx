@@ -26,17 +26,17 @@ export default function Area() {
     })
     return (
         <BaseTemplate>
-            <h3 className="text-center">{area.title}</h3>
-            <div className="w-100" style={{ height: 180, textAlign: 'center' }}>
-                <img className="img-fluid" src={area.featureImage} alt="" />
+            <h4 className="text-center">{area.title}</h4>
+            <div className="col-12" style={{ width: '100%', textAlign: 'center' }}>
+                <img className="img-fluid" src={area.featureImage} alt="" style={{ height: '100%', width: 'auto' }} />
             </div>
-            <div className="w-100 pd-1">
+            <div className="col-12 mt-3">
                 <p className="bg--dark description">
                     {area.description}
                 </p>
             </div>
             {exhibits.length > 0 ?
-                <PlayList data={exhibits} /> : null
+                <PlayList title={area.title} data={exhibits} /> : null
             }
         </BaseTemplate>
     );

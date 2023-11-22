@@ -19,7 +19,7 @@ export default function BaseTemplate(props: any) {
                 />
             </Head>
             <TopTabs />
-            <div className="w-100" style={{ maxHeight: "calc(100vh - 80px)" }}>
+            <div className="container" style={{ maxHeight: "calc(100vh - 80px)" }}>
                 {props.children}
             </div>
             {/**
