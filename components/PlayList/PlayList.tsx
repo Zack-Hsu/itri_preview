@@ -22,8 +22,8 @@ export default function PlayList(props: props) {
                                 </div>
                             </div>
                             <div className="col-8 p-1">
-                                <h6>{title}</h6>
-                                <h5>{itm.title}</h5>
+                                <h6 className="text-12">{itm.subtitle}</h6>
+                                <h5 className="text-14">{itm.title}</h5>
                             </div>
                         </a>
                     </li>

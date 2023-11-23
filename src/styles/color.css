@@ -2,10 +2,15 @@
     --light-color: #EEEEEF;
     --secondary-color: #474747;
     --dark: #353535;
-
+    --primary-color: #0021F4;
 }
 
 /** Background */
+.bg--primary {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
+
 .bg--secondary {
     background-color: var(--secondary-color);
     color: var(--light-color)

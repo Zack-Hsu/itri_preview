@@ -1,4 +1,12 @@
-.img-fluid-by-height{
+.img-fluid-by-height {
     height: 100%;
     width: auto;
+}
+
+.text-12 {
+    font-size: 12px;
+}
+
+.text-14 {
+    font-size: 14px;
 }

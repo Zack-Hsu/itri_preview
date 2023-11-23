@@ -3,6 +3,7 @@ import Head from "next/head";
 import style from "./BaseTemplate.module.css"
 import Navigation from "../../Layout/Navigation/Navigation";
 import TopTabs from "../../TopTabs/TopTabs";
+import ExhibitSearchBar from "../../ExhibitSearchBar/ExhibitSearchBar";
 
 export default function BaseTemplate(props: any) {
     return (
@@ -22,6 +23,7 @@ export default function BaseTemplate(props: any) {
             <div className="container" style={{ maxHeight: "calc(100vh - 80px)" }}>
                 {props.children}
             </div>
+            <ExhibitSearchBar />
             {/**
              * 
             <script

@@ -50,10 +50,14 @@ export default function Area() {
     })
     return (
         <BaseTemplate>
-            <Carousel carouselItems={actExhibit.gallery} />
+            {actExhibit.gallery ?
+                <Carousel carouselItems={actExhibit.gallery} /> : null
+            }
             <h4 className="text-center mt-3">{actExhibit.title}</h4>
             <h6 className="text-center">{actArea.title}</h6>
-            <MusicPlayer src={actExhibit.audio_info.url} />
+            {actExhibit.audio_info ?
+                <MusicPlayer src={actExhibit.audio_info.url} /> : null
+            }
         </BaseTemplate>
     );
 }
@@ -79,7 +83,6 @@ export async function getStaticPaths() {
     })
     let { i18n } = require("../../../../next-i18next.config")
     let { locales } = i18n
-    console.log(exhibits);
     exhibits.map((exhibit) => {
         locales.map((locale: string) => {
             paths.push({
