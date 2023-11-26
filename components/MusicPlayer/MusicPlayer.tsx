@@ -89,9 +89,11 @@ function MusicPlayer(props: propsType) {
             </div>
             <div className="col-12 text-center mt-3">
                 <div className="row justify-content-center">
+                    <img className='audio-control prev-exhibit' src="/assets/images/icon/prev.svg" alt="" style={{ width: '75px', height: "auto" }} />
                     <img className='audio-control audio-control-prev' src="/assets/images/icon/iconoir_backward-15-seconds.svg" alt="" onClick={seekBackward} style={{ width: '75px', height: "auto" }} />
                     <img className='audio-control ' src={`/assets/images/icon/${!isPlaying ? 'play' : 'pause'}-btn.svg`} alt="" onClick={playPauseToggle} style={{ width: '75px', height: "auto" }} />
                     <img className='audio-control audio-control-next' src="/assets/images/icon/iconoir_forward-15-seconds.svg" alt="" onClick={seekForward} style={{ width: '75px', height: "auto" }} />
+                    <img className='audio-control prev-exhibit' src="/assets/images/icon/next.svg" alt="" style={{ width: '75px', height: "auto" }} />
                 </div>
             </div>
             <div dangerouslySetInnerHTML={{

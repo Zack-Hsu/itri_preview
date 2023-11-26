@@ -14,7 +14,7 @@ export default function PlayList(props: props) {
         <ul className="list-group list--group" style={{ maxWidth: "540px" }}>
             {data.map((itm: exhibitType) => {
                 return (
-                    <li className="list-group-item bg--secondary border--secondary p-0 mb-1"  >
+                    <li className="list-group-item bg--secondary border--secondary mb-1" style={{ padding: '0 .25rem' }}>
                         <a className="row align-items-center text-decoration-none text--light" href={`/FreeMode/exhibit/${itm.alias}`}>
                             <div className="col-4 pd-1 d-flex align-items-center justify-content-center">
                                 <div style={{ width: 55, height: 55 }}>

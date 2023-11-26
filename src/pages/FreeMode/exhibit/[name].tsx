@@ -10,6 +10,7 @@ import { LanguageEnum } from "../../../../types/global-types";
 import { MediaTypeEnum } from "../../../../types/project-types";
 import MusicPlayer from "../../../../components/MusicPlayer/MusicPlayer";
 import { exportAreaType } from "../../../../types/guide-ifno/expoArea-type";
+import { useEffect, useState } from "react";
 type exhibitType = {
     title: string;
     subtitle: string;
@@ -40,6 +41,8 @@ export default function Area() {
 
     let actExhibit!: exhibitType
     let actArea!: exportAreaType
+    let exhibits!: exhibitType[]
+    const [standByExhibit, setStandByExhibit] = useState()
     guideInfo["zh-TW"].expoAreas.map((area) => {
         area.exhibits.map((exhibit: any) => {
             if (exhibit.alias == name) {
@@ -47,17 +50,73 @@ export default function Area() {
                 actArea = area
             }
         })
+        area.exhibits.sort((a: any, b: any) => {
+            // Compare 'order' values
+            if (a.order < b.order) {
+                return -1;
+            } else if (a.order > b.order) {
+                return 1;
+            } else {
+                return 0;
+            }
+        })
     })
+    const nextExhibit = () => {
+        guideInfo["zh-TW"].expoAreas.map((area: any) => {
+            area.exhibits.map((itm: exhibitType) => {
+                if (itm.order == actExhibit.order + 1) {
+                    setStandByExhibit(itm)
+                }
+            })
+        })
+    }
+    const prevExhibit = () => {
+        guideInfo["zh-TW"].expoAreas.map((area: any) => {
+            area.exhibits.map((itm: exhibitType) => {
+                if (itm.order == actExhibit.order - 1) {
+                    setStandByExhibit(itm)
+                }
+            })
+        })
+    }
+    useEffect(() => {
+        if (standByExhibit) {
+            location.href = `/FreeMode/exhibit/${standByExhibit.alias}`
+        }
+    }, [standByExhibit])
     return (
         <BaseTemplate>
             {actExhibit.gallery ?
                 <Carousel carouselItems={actExhibit.gallery} /> : null
             }
-            <h4 className="text-center mt-3">{actExhibit.title}</h4>
-            <h6 className="text-center">{actArea.title}</h6>
-            {actExhibit.audio_info ?
-                <MusicPlayer src={actExhibit.audio_info.url} /> : null
+            {!actExhibit.audio_info ? <div className="row align-items-center">
+                <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />
+                <div className="col">
+                    <h4 className="text-center mt-3">{actExhibit.title}</h4>
+                    {/**<h6 className="text-center">{actArea.title}</h6>*/}
+                    <h6 className="text-center">{actExhibit.subtitle}</h6>
+                </div>
+                <img src="/assets/images/icon/next.svg" alt="" style={{ width: 75, height: "auto" }} onClick={nextExhibit} />
+            </div> :
+                <div className="w-100">
+                    <h4 className="text-center mt-3">{actExhibit.title}</h4>
+                    {/**<h6 className="text-center">{actArea.title}</h6>*/}
+                    <h6 className="text-center">{actExhibit.subtitle}</h6>
+                </div>
+
             }
+
+            {actExhibit.audio_info ?
+                <>
+                    <MusicPlayer src={actExhibit.audio_info.url} />
+                </> : null
+            }
+            <div className="col-12 text-14 mt-3">
+                <div className="exhibit-description bg--secondary pd-1 border-radius-5">
+                    <small className="text-gray">展品介紹</small>
+                    {actExhibit.description}
+                </div>
+            </div>
         </BaseTemplate>
     );
 }

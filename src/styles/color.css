@@ -3,6 +3,7 @@
     --secondary-color: #474747;
     --dark: #353535;
     --primary-color: #0021F4;
+    --gray: #B5B5B6;
 }
 
 /** Background */
@@ -22,6 +23,10 @@
 }
 
 /** Text Color*/
+.text--gray {
+    color: var(--gray);
+}
+
 .text--light {
     color: var(--light-color);
 }
