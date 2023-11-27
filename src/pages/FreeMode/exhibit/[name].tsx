@@ -40,9 +40,9 @@ export default function Area() {
     const { name } = query;
 
     let actExhibit!: exhibitType
-    let actArea!: exportAreaType
+    let actArea: exportAreaType
     let exhibits!: exhibitType[]
-    const [standByExhibit, setStandByExhibit] = useState()
+    const [standByExhibit, setStandByExhibit] = useState<exhibitType | null>()
     guideInfo["zh-TW"].expoAreas.map((area) => {
         area.exhibits.map((exhibit: any) => {
             if (exhibit.alias == name) {
@@ -62,22 +62,22 @@ export default function Area() {
         })
     })
     const nextExhibit = () => {
-        guideInfo["zh-TW"].expoAreas.map((area: any) => {
-            area.exhibits.map((itm: exhibitType) => {
-                if (itm.order == actExhibit.order + 1) {
-                    setStandByExhibit(itm)
+        if (actArea.exhibits) {
+            actArea.exhibits.map((exhibit) => {
+                if (exhibit.order == actExhibit.order + 1) {
+                    setStandByExhibit(exhibit)
                 }
             })
-        })
+        }
     }
     const prevExhibit = () => {
-        guideInfo["zh-TW"].expoAreas.map((area: any) => {
-            area.exhibits.map((itm: exhibitType) => {
-                if (itm.order == actExhibit.order - 1) {
-                    setStandByExhibit(itm)
+        if (actArea.exhibits) {
+            actArea.exhibits.map((exhibit) => {
+                if (exhibit.order == actExhibit.order - 1) {
+                    setStandByExhibit(exhibit)
                 }
             })
-        })
+        }
     }
     useEffect(() => {
         if (standByExhibit) {
