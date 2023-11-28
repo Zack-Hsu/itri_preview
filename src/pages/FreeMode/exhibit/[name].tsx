@@ -18,27 +18,32 @@ type exhibitType = {
     alias: string;
     order: number;
     language: LanguageEnum.ZH_TW | LanguageEnum.EN;
-    featureImage: string;
-    gallery: {
+    featureImage?: string;
+    featureImageFolder?: string;
+    featureImageFile?: string | number;
+    gallery?: {
         name: string,
         type: MediaTypeEnum.PHOTO,
         url: string
     }[];
-    audio_info: {
+    audio_info?: {
         name: string;
         type: string;
         url: string;
         autoStart: number;
         startFrom: number;
-    }
+    };
+    audioFileName: string;
 }
 export default function Area() {
     const router = useRouter();
     const { t } = useTranslation(["content-area"])
+    type imgFileExtType = ".png" | ".svg" | ".jpg" | ".PNG" | ".SVG" | ".JPG"
+    const imgExts: imgFileExtType[] = [".png", ".svg", ".jpg"]
+    const [imgFileExt, setImgFileExt] = useState<".png" | ".svg" | ".jpg" | ".PNG" | ".SVG" | ".JPG">(".png")
     let { locale, query } = router
-    locale = locale ? locale : nextI18nextConfig.i18n.defaultLocale
     const { name } = query;
-
+    locale = locale ? locale : nextI18nextConfig.i18n.defaultLocale
     let actExhibit!: exhibitType
     let actArea: exportAreaType
     let exhibits!: exhibitType[]
@@ -46,48 +51,76 @@ export default function Area() {
     guideInfo["zh-TW"].expoAreas.map((area) => {
         area.exhibits.map((exhibit: any) => {
             if (exhibit.alias == name) {
+                // 目前的展點
                 actExhibit = exhibit
+                // 目前的展區
                 actArea = area
             }
         })
-        area.exhibits.sort((a: any, b: any) => {
-            // Compare 'order' values
-            if (a.order < b.order) {
-                return -1;
-            } else if (a.order > b.order) {
-                return 1;
-            } else {
-                return 0;
-            }
-        })
     })
+    /** 前往下個展點 */
     const nextExhibit = () => {
         if (actArea.exhibits) {
-            actArea.exhibits.map((exhibit) => {
-                if (exhibit.order == actExhibit.order + 1) {
-                    setStandByExhibit(exhibit)
+            let actIdx: number = 0;
+            actArea.exhibits.map((exhibit, idx: number = 0) => {
+                if (exhibit.alias == actExhibit.alias) {
+                    actIdx = idx + 1
                 }
             })
+            setStandByExhibit(actArea.exhibits[actIdx])
         }
     }
+    /** 前往前個展點 */
     const prevExhibit = () => {
         if (actArea.exhibits) {
-            actArea.exhibits.map((exhibit) => {
-                if (exhibit.order == actExhibit.order - 1) {
-                    setStandByExhibit(exhibit)
+            let actIdx: number = 0;
+            actArea.exhibits.map((exhibit, idx: number = 0) => {
+                if (exhibit.alias == actExhibit.alias) {
+                    actIdx = idx - 1
                 }
             })
+            setStandByExhibit(actArea.exhibits[actIdx])
         }
     }
+    /** 切換展點時執行的事項 */
     useEffect(() => {
         if (standByExhibit) {
             location.href = `/FreeMode/exhibit/${standByExhibit.alias}`
         }
     }, [standByExhibit])
+    //
     return (
         <BaseTemplate>
             {actExhibit.gallery ?
                 <Carousel carouselItems={actExhibit.gallery} /> : null
+            }
+            {actExhibit.featureImageFile ?
+                <div className="w-100">
+                    <img
+                        src={`/assets/images/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}${imgExts[0]}`}
+                        alt=""
+                        className="img-fluid"
+                        onError={(e) => {
+                            e.currentTarget.remove()
+                        }}
+                    />
+                    <img
+                        src={`/assets/images/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}${imgExts[1]}`}
+                        alt=""
+                        className="img-fluid"
+                        onError={(e) => {
+                            e.currentTarget.remove()
+                        }}
+                    />
+                    <img
+                        src={`/assets/images/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}${imgExts[2]}`}
+                        alt=""
+                        className="img-fluid"
+                        onError={(e) => {
+                            e.currentTarget.remove()
+                        }}
+                    />
+                </div> : null
             }
             {!actExhibit.audio_info ? <div className="row align-items-center">
                 <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />
@@ -105,10 +138,17 @@ export default function Area() {
                 </div>
 
             }
-
+            {/** 舊版data type */}
             {actExhibit.audio_info ?
                 <>
                     <MusicPlayer src={actExhibit.audio_info.url} />
+                </> : null
+            }
+            {/** 新版data type */}
+
+            {actExhibit.audioFileName != "" ?
+                <>
+                    <MusicPlayer src={actExhibit.audioFileName} />
                 </> : null
             }
             <div className="col-12 text-14 mt-3">

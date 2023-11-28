@@ -11,6 +11,7 @@ import zhDataNO7 from "./zh-NO7"
 import zhDataB from "./zh-B"
 import exampleData from "./example"
 import zhTWAreaD from "../guide_data/zh-TW/zh-TW-area-D"
+import zhTWAreaB from "../guide_data/zh-TW/zh-TW-area-B"
 const guideInfoZh = {
     tourList: [],
     expoAreas: [
@@ -96,7 +97,7 @@ const guideInfoZh = {
                     url: "https://drive.google.com/uc?export=view&id=1WS45ByTh_e8QNJTeFMGI8TYpE4OYS2U4"
                 }
             ],
-            exhibits: exampleData
+            exhibits: zhTWAreaB
         },
         {
             language: LanguageEnum.ZH_TW,

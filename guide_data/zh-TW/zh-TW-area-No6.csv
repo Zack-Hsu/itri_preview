@@ -1,4 +1,4 @@
-area_no,subtitle,alias,title,order,isFeatureImage,description,isAudio,audioFileName
+area_no,subtitle,alias,title,featureImageFile,isFeatureImage,description,isAudio,audioFileName
 6, 守護：生命的健康─生醫產業,8-1,脊椎微創手術植入式醫材,-,無圖檔,"脊椎微創手術植入式醫材
 2009",X,
 6, 守護：生命的健康─生醫產業,8-2,泡沫式人工腦膜,1,有圖檔,"泡沫式人工腦膜

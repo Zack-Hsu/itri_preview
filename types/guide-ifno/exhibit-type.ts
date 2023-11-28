@@ -7,11 +7,13 @@ export type exhibitType = {
     description: string;
     alias: string;
     order: number;
-    language: LanguageEnum;
-    featureImage: string;
-    gallery: {
+    language: LanguageEnum.ZH_TW | LanguageEnum.EN;
+    featureImage?: string;
+    featureImageFolder?: string;
+    featureImageFile?: string | number;
+    gallery?: {
         name: string,
-        type: MediaTypeEnum,
+        type: MediaTypeEnum.PHOTO,
         url: string
     }[];
     audio_info?: {
@@ -20,5 +22,6 @@ export type exhibitType = {
         url: string;
         autoStart: number;
         startFrom: number;
-    }
+    };
+    audioFileName: string;
 }

@@ -1,4 +1,4 @@
-area_no,subtitle,alias,title,order,isFeatureImage,description,isAudio,audioFileName
+area_no,subtitle,alias,title,featureImageFile,isFeatureImage,description,isAudio,audioFileName
 7.1,繫起隱形的連結,7-9,線型馬達高速切削加工機微縮模型,1,有圖檔,"線型馬達高速切削加工機微縮模型
 本院典藏
 原始機械尺寸
