@@ -95,11 +95,11 @@ export default function Area() {
                 <Carousel carouselItems={actExhibit.gallery} /> : null
             }
             {actExhibit.featureImageFile ?
-                <div className="w-100">
+                <div className="w-100 text-center">
                     <img
                         src={`/assets/images/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}${imgExts[0]}`}
                         alt=""
-                        className="img-fluid"
+                        className="img-fluid exhibit-feature-img"
                         onError={(e) => {
                             e.currentTarget.remove()
                         }}
@@ -107,7 +107,7 @@ export default function Area() {
                     <img
                         src={`/assets/images/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}${imgExts[1]}`}
                         alt=""
-                        className="img-fluid"
+                        className="img-fluid exhibit-feature-img"
                         onError={(e) => {
                             e.currentTarget.remove()
                         }}
@@ -115,44 +115,54 @@ export default function Area() {
                     <img
                         src={`/assets/images/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}${imgExts[2]}`}
                         alt=""
-                        className="img-fluid"
+                        className="img-fluid exhibit-feature-img"
                         onError={(e) => {
                             e.currentTarget.remove()
                         }}
                     />
                 </div> : null
             }
-            {!actExhibit.audio_info ? <div className="row align-items-center">
+            {actExhibit.audioFileName == "" ? <div className="row align-items-center">
                 <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />
                 <div className="col">
-                    <h4 className="text-center mt-3">{actExhibit.title}</h4>
+                    <h4 className="text-center mt-3 text-20">{actExhibit.title}</h4>
                     {/**<h6 className="text-center">{actArea.title}</h6>*/}
-                    <h6 className="text-center">{actExhibit.subtitle}</h6>
+                    <h6 className="text-center text-12">{actExhibit.subtitle}</h6>
                 </div>
                 <img src="/assets/images/icon/next.svg" alt="" style={{ width: 75, height: "auto" }} onClick={nextExhibit} />
             </div> :
                 <div className="w-100">
-                    <h4 className="text-center mt-3">{actExhibit.title}</h4>
+                    <h4 className="text-center mt-3 text-20">{actExhibit.title}</h4>
                     {/**<h6 className="text-center">{actArea.title}</h6>*/}
-                    <h6 className="text-center">{actExhibit.subtitle}</h6>
+                    <h6 className="text-center text-12">{actExhibit.subtitle}</h6>
                 </div>
 
             }
             {/** 舊版data type */}
+            {/**
+             * 
             {actExhibit.audio_info ?
                 <>
-                    <MusicPlayer src={actExhibit.audio_info.url} />
+                    <MusicPlayer
+                        src={actExhibit.audio_info.url}
+                        prevExhibit={() => { prevExhibit() }}
+                        nextExhibit={() => { nextExhibit() }}
+                    />
                 </> : null
             }
+             */}
             {/** 新版data type */}
-
             {actExhibit.audioFileName != "" ?
                 <>
-                    <MusicPlayer src={actExhibit.audioFileName} />
+                    <MusicPlayer
+                        src={actExhibit.audioFileName}
+                        prevExhibit={() => { alert(); prevExhibit() }}
+                        nextExhibit={() => { nextExhibit() }}
+                    />
                 </> : null
             }
             <div className="col-12 text-14 mt-3">
-                <div className="exhibit-description bg--secondary pd-1 border-radius-5">
+                <div className="description exhibit-description bg--secondary pd-1 border-radius-5">
                     <small className="text-gray">展品介紹</small>
                     {actExhibit.description}
                 </div>

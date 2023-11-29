@@ -1,7 +1,7 @@
 import os
 import re
 
-folder_path = r"C:\\Users\\zackx\Downloads\\NO1.1.點燃，護國的矽金：半導體產業-20231128T103814Z-001\\NO1.1.點燃，護國的矽金：半導體產業"  # 請替換成你的實際文件夾路徑
+folder_path = r"public/assets/images/B"  # 請替換成你的實際文件夾路徑
 
 files = os.listdir(folder_path)
 

@@ -18,9 +18,9 @@ export default function PlayList(props: props) {
                         <a className="row align-items-center text-decoration-none text--light" href={`/FreeMode/exhibit/${itm.alias}`}>
                             <div className="col-4 pd-1 d-flex align-items-center justify-content-center">
                                 <div style={{ width: 55, height: 55 }}>
-                                    <img src={`/assets/images/${itm.featureImageFolder}/${itm.featureImageFile}.png`} alt="" className="img-fluid" />
-                                    <img src={`/assets/images/${itm.featureImageFolder}/${itm.featureImageFile}.svg`} alt="" className="img-fluid" />
-                                    <img src={`/assets/images/${itm.featureImageFolder}/${itm.featureImageFile}.jpg`} alt="" className="img-fluid" />
+                                    <img src={`/assets/images/${itm.featureImageFolder}/${itm.featureImageFile}.png`} alt="" style={{ width: 'auto', height: 55 }} />
+                                    <img src={`/assets/images/${itm.featureImageFolder}/${itm.featureImageFile}.svg`} alt="" style={{ width: 'auto', height: 55 }} />
+                                    <img src={`/assets/images/${itm.featureImageFolder}/${itm.featureImageFile}.jpg`} alt="" style={{ width: 'auto', height: 55 }} />
                                 </div>
                             </div>
                             <div className="col-8 p-1">
