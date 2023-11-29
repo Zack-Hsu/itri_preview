@@ -11,34 +11,40 @@ import { serverSideTranslations } from 'next-i18next/serverSideTranslations'
 import { useTranslation } from 'next-i18next'
 import HomeBanner from '../../components/Banner/HomeBanner'
 import Navigation from '../../components/Layout/Navigation/Navigation'
+import NoTopTabTemplate from '../../components/Template/NoTopTabTemplate/NoTopTabTemplate'
 const inter = Inter({ subsets: ['latin'] })
 
 export default function Home() {
   const { t } = useTranslation(["content-home", "language"])
   return (
-    <BaseTemplate>
+    <NoTopTabTemplate >
       <Navigation />
       <Provider store={store}>
-        <HomeBanner />
         <h3 className='text-center'>{t("title")}</h3>
         <h6 className='text-center'>{t("subtitle")}</h6>
         <div className="w-100 text-center">
-          <small>{t("select-language")}</small>
+          <small className='text--secondary'>{t("select-language")}</small>
         </div>
-        <div className="w-100 text-center">
-          <a className="btn btn--secondary w-100" href='/en/FreeMode/area'>
-            <img src="/assets/images/icon/globe.svg" alt="" />
-            {t("en")}
-          </a>
-        </div>
-        <div className="w-100 text-center mt-3">
-          <a className="btn btn--secondary w-100" href='/zh-TW/FreeMode/area'>
-            <img src="/assets/images/icon/globe.svg" alt="" />
-            {t("zh-TW")}
-          </a>
-        </div>
+        <br />
+        <a className="btn btn--secondary w-100" href='/en/FreeMode/area' >
+          <div className="row align-items-center " style={{ height: '60px' }}>
+            <div className='col-auto'>
+              <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
+            </div>
+            {t("language.en")}
+          </div>
+        </a>
+
+        <a className="btn btn--secondary w-100 mt-3" href='/zh-TW/FreeMode/area' >
+          <div className="row align-items-center" style={{ height: '60px' }}>
+            <div className='col-auto'>
+              <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
+            </div>
+            {t("language.zh-TW")}
+          </div>
+        </a>
       </Provider>
-    </BaseTemplate>
+    </NoTopTabTemplate>
   )
 }
 export async function getStaticProps(context: any) {

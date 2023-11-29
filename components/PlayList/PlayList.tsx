@@ -17,8 +17,8 @@ export default function PlayList(props: props) {
                     <li className="list-group-item bg--secondary border--secondary mb-1" style={{ padding: '0 .25rem' }}>
                         <a className="row align-items-center text-decoration-none text--light" href={`/FreeMode/exhibit/${itm.alias}`}>
                             <div className="col-4 pd-1 d-flex align-items-center justify-content-center">
-                                <div className="col-4 bg--secondary d-flex justify-content-center">
-                                    <img src={`/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png`} alt="" style={{ width: 'auto', height: 55 }} />
+                                <div className="w-100 bg--secondary d-flex justify-content-center" style={{ height: 55 }}>
+                                    <img src={`/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png`} alt="" className="cover-parent" />
                                 </div>
                             </div>
                             <div className="col-8 p-1">

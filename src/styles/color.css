@@ -13,8 +13,8 @@
 }
 
 .bg--secondary {
-    background-color: var(--secondary-color);
-    color: var(--light-color)
+    background-color: var(--secondary-color) !important;
+    color: var(--light-color) !important;
 }
 
 .bg--dark {

@@ -3,12 +3,14 @@ import re
 
 folder_path = r"public\\assets\\images\\FreeMode\\No1"  # 請替換成你的實際文件夾路徑
 folder_pathes = [
-    r'D:\\Web-Develop\\Next.js-Project\\audio-guide\\public\\assets\\images\\FreeMode\\No1',
-    r'D:\\Web-Develop\\Next.js-Project\\audio-guide\\public\\assets\\images\\FreeMode\\No2',
-    r'D:\\Web-Develop\\Next.js-Project\\audio-guide\\public\\assets\\images\\FreeMode\\No3',
-    r'D:\\Web-Develop\\Next.js-Project\\audio-guide\\public\\assets\\images\\FreeMode\\No5',
-    r'D:\\Web-Develop\\Next.js-Project\\audio-guide\\public\\assets\\images\\FreeMode\\No6',
-    r'D:\\Web-Develop\\Next.js-Project\\audio-guide\\public\\assets\\images\\FreeMode\\No7'
+    r'/Users/zack/audio-guide/public/assets/images/B',
+    r'/Users/zack/audio-guide/public/assets/images/No1',
+    r'/Users/zack/audio-guide/public/assets/images/No2',
+    r'/Users/zack/audio-guide/public/assets/images/No3',
+    r'/Users/zack/audio-guide/public/assets/images/No4',
+    r'/Users/zack/audio-guide/public/assets/images/No5',
+    r'/Users/zack/audio-guide/public/assets/images/No6',
+    r'/Users/zack/audio-guide/public/assets/images/No7',
 ]
 
 for folder in folder_pathes:

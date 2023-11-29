@@ -73,11 +73,11 @@ export default function Area() {
                 <Carousel carouselItems={actExhibit.gallery} /> : null
             }
             {actExhibit.featureImageFile ?
-                <div className="w-100 text-center">
+                <div className="w-100 text-center d-flex align-items-center justify-content-center" style={{ height: 325 }}>
                     <img
                         src={`/assets/images/FreeMode/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}.png`}
                         alt=""
-                        className="img-fluid exhibit-feature-img"
+                        className="exhibit-feature-img"
                         onError={(e) => {
                             e.currentTarget.remove()
                         }}

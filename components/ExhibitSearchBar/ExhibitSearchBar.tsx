@@ -24,7 +24,7 @@ export default function ExhibitSearchBar() {
         })
         let resExhibits: exhibitType[] = []
         exhibits.map((exhibit: exhibitType) => {
-            if (exhibit.title.indexOf(searchText) > -1) {
+            if (exhibit.title.toLocaleLowerCase().indexOf(searchText.toLocaleLowerCase()) > -1) {
                 resExhibits.push(exhibit)
             }
         })
@@ -32,29 +32,40 @@ export default function ExhibitSearchBar() {
     }, [searchText])
     return (
         <>
-            {(isSearch && searchText.length > 0) ?
-                <div className='bg--dark p-3' style={{ position: "fixed", top: '0px', left: '0px', width: "100vw", height: '100vh' }}>
-                    <h3 className='text-center'>Results</h3>
+            {(isSearch) ?
+                <div id='search-result' className='bg--dark p-3'>
+                    <div className="row align-items-center mt-1">
+                        <div className="col-8">
+                            <h6>{t("search_exhibit")}</h6>
+                        </div>
+                        <div className="col text-end">
+                            <img src="/assets/images/icon/close.svg" alt="" style={{ width: 35, height: 'auto' }} onClick={() => { setIsSearch(false) }} />
+                        </div>
+                    </div>
+                    <div className="col-12 bg--secondary border-radius-5 mt-1">
+                        <div className="row ">
+                            <div className="col-auto text-center">
+                                <button className="btn btn-sm btn--primary text-center">
+                                    <img src="/assets/images/icon/search.svg" alt="" style={{ width: 15, height: 15 }} />
+                                </button>
+                            </div>
+                            <input type="text" className='form-control form-control-sm bg--secondary col' style={{ border: "unset" }} onChange={(e) => { setSearchText(e.target.value) }} />
+                        </div>
+                    </div>
+                    <h6 className='text-start text-14 mt-3'>{t("suggestion_spot")}</h6>
                     <PlayList title='search' data={resultExhibits} />
                 </div> :
                 null
             }
-            <div className="col-12 bg--primary d-flex justify-content-center align-items-center" style={{ position: "fixed", bottom: "0px", height: 60 }} >
-                {!isSearch ?
+            {!isSearch ?
+                <div className="col-12 bg--primary d-flex justify-content-center align-items-center" style={{ position: "fixed", bottom: "0px", height: 60 }} >
                     <div className="col-auto" onClick={() => { setIsSearch(true) }}>
                         <img src="/assets/images/icon/search.svg" alt="" style={{ width: 15, height: 15 }} />
                         {t("search_exhibit")}
-                    </div> :
-                    <div className="d-flex">
-                        <div className="col-auto">
-                            <input type="text" className='form-control form-control-sm' onChange={(e) => { setSearchText(e.target.value) }} />
-                        </div>
-                        <button className="btn btn-sm btn--primary">
-                            <img src="/assets/images/icon/search.svg" alt="" style={{ width: 15, height: 15 }} />
-                        </button>
                     </div>
-                }
-            </div>
+                </div> :
+                null
+            }
         </>
     )
 }

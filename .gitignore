@@ -7,10 +7,11 @@
 
 # testing
 /coverage
+/public/assets/images/Area
 /public/assets/images/B
 /public/assets/images/FreeMode
 /public/assets/audios
-
+*.zip
 # next.js
 /.next/
 /out/

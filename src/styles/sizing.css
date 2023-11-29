@@ -15,7 +15,15 @@
     font-size: 20px;
 }
 
-.exhibit-feature-img {
-    height: 325px;
-    width: auto;
+.exhibit-feature-img,
+.feature-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+img.cover-parent {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }

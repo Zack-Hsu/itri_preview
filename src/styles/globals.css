@@ -15,3 +15,22 @@ body {
   font-size: 14px;
   letter-spacing: 0.05em;
 }
+
+#search-result {
+  position: fixed;
+  bottom: 0px;
+  left: 0px;
+  width: 100vw;
+  max-height: 60vh;
+  overflow-y: scroll;
+}
+
+#search-result::before {
+  content: " ";
+  width: 100vw;
+  height: 40vh;
+  background-color: rgba(25, 25, 25, 0.5);
+  position: fixed;
+  left: 0px;
+  top: 0px;
+}
