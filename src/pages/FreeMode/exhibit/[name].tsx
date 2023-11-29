@@ -11,30 +11,8 @@ import { MediaTypeEnum } from "../../../../types/project-types";
 import MusicPlayer from "../../../../components/MusicPlayer/MusicPlayer";
 import { exportAreaType } from "../../../../types/guide-ifno/expoArea-type";
 import { useEffect, useState } from "react";
-type exhibitType = {
-    title: string;
-    subtitle: string;
-    description: string;
-    alias: string;
-    order: number;
-    language: LanguageEnum.ZH_TW | LanguageEnum.EN;
-    featureImage?: string;
-    featureImageFolder?: string;
-    featureImageFile?: string | number;
-    gallery?: {
-        name: string,
-        type: MediaTypeEnum.PHOTO,
-        url: string
-    }[];
-    audio_info?: {
-        name: string;
-        type: string;
-        url: string;
-        autoStart: number;
-        startFrom: number;
-    };
-    audioFileName: string;
-}
+import { exhibitType } from "../../../../types/guide-ifno/exhibit-type";
+
 export default function Area() {
     const router = useRouter();
     const { t } = useTranslation(["content-area"])
@@ -139,7 +117,7 @@ export default function Area() {
             {actExhibit.audioFileName != "" ?
                 <>
                     <MusicPlayer
-                        src={actExhibit.audioFileName}
+                        src={`/assets/audios/40min-tour-${locale}/${actExhibit.audioFileName}.mp3`}
                         prevExhibit={() => { alert(); prevExhibit() }}
                         nextExhibit={() => { nextExhibit() }}
                     />

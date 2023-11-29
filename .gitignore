@@ -9,6 +9,7 @@
 /coverage
 /public/assets/images/B
 /public/assets/images/FreeMode
+/public/assets/audios
 
 # next.js
 /.next/
