@@ -12,6 +12,13 @@ import zhDataB from "./zh-B"
 import exampleData from "./example"
 import zhTWAreaD from "../guide_data/zh-TW/zh-TW-area-D"
 import zhTWAreaB from "../guide_data/zh-TW/zh-TW-area-B"
+import zhTWAreaNo1 from "../guide_data/zh-TW/zh-TW-area-No1"
+import zhTWAreaNo2 from "../guide_data/zh-TW/zh-TW-area-No2"
+import zhTWAreaNo3 from "../guide_data/zh-TW/zh-TW-area-No3"
+import zhTWAreaNo4 from "../guide_data/zh-TW/zh-TW-area-No4"
+import zhTWAreaNo5 from "../guide_data/zh-TW/zh-TW-area-No5"
+import zhTWAreaNo6 from "../guide_data/zh-TW/zh-TW-area-No6"
+import zhTWAreaNo7 from "../guide_data/zh-TW/zh-TW-area-No7"
 const guideInfoZh = {
     tourList: [],
     expoAreas: [
@@ -43,7 +50,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1JUKsZ2Wt7pQUGKmIQpybRekgj-Z3Pn33",
             gallery: [],
-            exhibits: zhDataNO1
+            exhibits: zhTWAreaNo1
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -55,7 +62,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1JGClkXkUmYYBWtjjcMoYKwNWdJM0tabQ",
             gallery: [],
-            exhibits: zhDataNO2
+            exhibits: zhTWAreaNo2
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -67,7 +74,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1JByOK3aA7jqd1dyp4RTNEIsasJxbX90l",
             gallery: [],
-            exhibits: zhDataNO3
+            exhibits: zhTWAreaNo3
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -79,7 +86,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1J4UeYjIEqiyJ4UoB69kz_TCLJe9tNfi8",
             gallery: [],
-            exhibits: zhDataNO4
+            exhibits: zhTWAreaNo4
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -109,7 +116,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1J2pimyDypfGnGhUljHvPqwyI_6fkz5bg",
             gallery: [],
-            exhibits: zhDataNO5
+            exhibits: zhTWAreaNo5
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -121,7 +128,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1J0MFIhr10C3W5ZNuUwdcZHJ7LCDFdw2C",
             gallery: [],
-            exhibits: zhDataNO6
+            exhibits: zhTWAreaNo6
         },
         {
             language: LanguageEnum.ZH_TW,
@@ -133,7 +140,7 @@ const guideInfoZh = {
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "https://drive.google.com/uc?export=view&id=1J-G7O3bU2xTolgaP8WnaiO9_JMSKil4S",
             gallery: [],
-            exhibits: zhDataNO7
+            exhibits: zhTWAreaNo7
         },
         {
             language: LanguageEnum.ZH_TW,

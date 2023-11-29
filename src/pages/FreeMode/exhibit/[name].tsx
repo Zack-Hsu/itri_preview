@@ -97,23 +97,7 @@ export default function Area() {
             {actExhibit.featureImageFile ?
                 <div className="w-100 text-center">
                     <img
-                        src={`/assets/images/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}${imgExts[0]}`}
-                        alt=""
-                        className="img-fluid exhibit-feature-img"
-                        onError={(e) => {
-                            e.currentTarget.remove()
-                        }}
-                    />
-                    <img
-                        src={`/assets/images/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}${imgExts[1]}`}
-                        alt=""
-                        className="img-fluid exhibit-feature-img"
-                        onError={(e) => {
-                            e.currentTarget.remove()
-                        }}
-                    />
-                    <img
-                        src={`/assets/images/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}${imgExts[2]}`}
+                        src={`/assets/images/FreeMode/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}.png`}
                         alt=""
                         className="img-fluid exhibit-feature-img"
                         onError={(e) => {
