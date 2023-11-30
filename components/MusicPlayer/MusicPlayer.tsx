@@ -5,6 +5,8 @@ interface propsType {
     src: string;
     prevExhibit?: any;
     nextExhibit?: any;
+    isAutoPlay?: boolean
+    isAutoNext?: boolean
 }
 
 function MusicPlayer(props: propsType) {
@@ -70,12 +72,17 @@ function MusicPlayer(props: propsType) {
                 className='w-100'
                 src={src}
                 onTimeUpdate={updateProgress}
-                autoPlay={true}
+                autoPlay={props.isAutoPlay != null ? props.isAutoPlay : false}
                 onLoadedData={(e) => {
                     setDurationTime(Number(audioRef.current?.duration))
                 }}
                 onPlay={() => {
                     setIsPlaying(true)
+                }}
+                onEnded={() => {
+                    if (props.isAutoNext) {
+                        props.nextExhibit()
+                    }
                 }}
             />
             <div className="col-12">

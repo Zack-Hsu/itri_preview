@@ -12,6 +12,7 @@ import Link from "next/link";
 import { TourDataType } from "../../../../types/guide-ifno/TourMode/tour-data-type";
 import { exhibitType } from "../../../../types/guide-ifno/exhibit-type";
 import MusicPlayer from "../../../../components/MusicPlayer/MusicPlayer";
+import TourTemplate from "../../../../components/Template/TourTemplate/TourTemplate";
 
 export default function TourMode() {
     const { t } = useTranslation(["content-TourMode-TourAlias", "language", "content-home"])
@@ -21,6 +22,8 @@ export default function TourMode() {
     const [isShowAreaPosition, setIsShowAreaPosition] = useState<boolean>(false)
     const [actExhibitIdx, setActExhibitIdx] = useState<number>(0)
     const [actExhibit, setActExhibit] = useState<TourDataType>()
+    const [countDown, setCountDown] = useState(30)
+
     /** 前往下個展點 */
     const nextExhibit = () => {
         if (activeTour) {
@@ -36,9 +39,23 @@ export default function TourMode() {
         }
     }
     useEffect(() => {
+        setTimeout(() => {
+            setIsShowAreaPosition(false)
+        }, 30 * 1000);
         setActExhibit(activeTour?.tourData[actExhibitIdx]);
         setIsShowAreaPosition(true)
     }, [actExhibitIdx])
+    useEffect(() => {
+        if (isShowAreaPosition) {
+            const countDownFunc = setInterval(() => {
+                setCountDown((prevCount) => prevCount - 1)
+            }, 1000)
+            if (countDown <= 1) {
+                clearInterval(countDownFunc)
+                setCountDown(30)
+            }
+        }
+    }, [isShowAreaPosition])
     useEffect(() => {
         let actTour!: TourType
         guideInfo[locale as "zh-TW" | "en"].tourList.map((tour: TourType) => {
@@ -50,25 +67,24 @@ export default function TourMode() {
         setActExhibit(actTour?.tourData[actExhibitIdx]);
     }, [])
     return (
-        <BaseTemplate>
+        <TourTemplate>
             <Provider store={store}>
                 {isShowAreaPosition ?
-                    <div className="w-100">
-                        <h6>
+                    <div className="w-100 mt-3 text-center">
+                        <h4>
                             請移動至此位置
-                        </h6>
-                        <h6>
+                        </h4>
+                        <h6 className="text-14">
                             雙指可放大看
                         </h6>
                         <img
                             src={`/assets/images/TourMode/${TourAlias}/area_no/${actExhibit?.map_no}.png`}
-                            alt="" className="img-fluid"
-                            onLoadStart={() => {
-                                setTimeout(() => {
-                                    setIsShowAreaPosition(false)
-                                }, 25 * 1000);
-                            }}
+                            alt="" className="img-fluid mt-3"
                         />
+                        <h6 className="text-14 text-center mt-3">
+                            <small id="countdown">{countDown}</small>
+                            {t("coutdown_notice")}
+                        </h6>
                         <button className="btn btn--primary col-12 " onClick={() => { setIsShowAreaPosition(false) }}>我已經到達</button>
                     </div> :
                     <>
@@ -102,14 +118,16 @@ export default function TourMode() {
                             <>
                                 <MusicPlayer
                                     src={`/assets/audios/${TourAlias}-tour-${locale}/${actExhibit?.audioFileName}.mp3`}
+                                    isAutoPlay={true}
+                                    isAutoNext={true}
                                     prevExhibit={() => { prevExhibit() }}
                                     nextExhibit={() => { nextExhibit() }}
                                 />
                             </> : null
                         }
                         <div className="col-12 text-14 mt-3">
+                            <small className="text-gray">{t("exhibit_intro")}</small>
                             <div className="description exhibit-description bg--secondary pd-1 border-radius-5">
-                                <small className="text-gray">{t("exhibit_intro")}</small>
                                 {actExhibit?.description}
                             </div>
                         </div>
@@ -117,7 +135,7 @@ export default function TourMode() {
                 }
 
             </Provider>
-        </BaseTemplate>
+        </TourTemplate>
     )
 }
 

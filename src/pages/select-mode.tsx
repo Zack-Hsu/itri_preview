@@ -36,21 +36,16 @@ export default function Home() {
                 <br />
                 {tourList.map((tour: TourType) => {
                     return (
-                        <Link className="btn btn--secondary w-100" href={`/${locale}/TourMode/${tour.tourIntro.alias}`} >
-                            <div className="row align-items-center " style={{ height: '60px' }}>
-                                <div className='col-auto'>
-                                    <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
-                                </div>
+                        <Link className="btn btn--secondary w-100 mb-3" href={`/${locale}/TourMode/${tour.tourIntro.alias}`} >
+                            <div className="row align-items-center justify-content-center" style={{ height: '60px' }}>
+
                                 {tour.tourIntro.title}
                             </div>
                         </Link>
                     )
                 })}
-                <Link className="btn btn--secondary w-100 mt-3" href={`/${locale}/FreeMode/area`} >
-                    <div className="row align-items-center" style={{ height: '60px' }}>
-                        <div className='col-auto'>
-                            <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
-                        </div>
+                <Link className="btn btn-outline-light w-100" href={`/${locale}/FreeMode/area`} >
+                    <div className="row align-items-center justify-content-center" style={{ height: '60px' }}>
                         {t("freeMode")}
                     </div>
                 </Link>
