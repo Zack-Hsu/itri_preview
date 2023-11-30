@@ -45,7 +45,10 @@
     background-color: var(--secondary-color);
     color: var(--light-color)
 }
-
+.btn--primary{
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
 /** input range bar */
 input[type='range'] {
     background: #353535

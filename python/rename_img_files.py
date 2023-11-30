@@ -1,16 +1,9 @@
 import os
 import re
 
-folder_path = r"public\\assets\\images\\FreeMode\\No1"  # 請替換成你的實際文件夾路徑
 folder_pathes = [
-    r'/Users/zack/audio-guide/public/assets/images/B',
-    r'/Users/zack/audio-guide/public/assets/images/No1',
-    r'/Users/zack/audio-guide/public/assets/images/No2',
-    r'/Users/zack/audio-guide/public/assets/images/No3',
-    r'/Users/zack/audio-guide/public/assets/images/No4',
-    r'/Users/zack/audio-guide/public/assets/images/No5',
-    r'/Users/zack/audio-guide/public/assets/images/No6',
-    r'/Users/zack/audio-guide/public/assets/images/No7',
+    r'D:\\Web-Develop\\Next.js-Project\\audio-guide\\public\\assets\\images\\TourMode\\40min',
+    r'D:\\Web-Develop\\Next.js-Project\\audio-guide\\public\\assets\\images\\TourMode\\20min'
 ]
 
 for folder in folder_pathes:

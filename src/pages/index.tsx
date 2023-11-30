@@ -12,9 +12,12 @@ import { useTranslation } from 'next-i18next'
 import HomeBanner from '../../components/Banner/HomeBanner'
 import Navigation from '../../components/Layout/Navigation/Navigation'
 import NoTopTabTemplate from '../../components/Template/NoTopTabTemplate/NoTopTabTemplate'
+import { useRouter } from 'next/router'
+import Link from 'next/link'
 const inter = Inter({ subsets: ['latin'] })
 
 export default function Home() {
+  const { locale } = useRouter()
   const { t } = useTranslation(["content-home", "language"])
   return (
     <NoTopTabTemplate >
@@ -26,23 +29,23 @@ export default function Home() {
           <small className='text--secondary'>{t("select-language")}</small>
         </div>
         <br />
-        <a className="btn btn--secondary w-100" href='/en/FreeMode/area' >
+        <Link className="btn btn--secondary w-100" href={`/${locale}/select-mode/`} >
           <div className="row align-items-center " style={{ height: '60px' }}>
             <div className='col-auto'>
               <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
             </div>
             {t("language.en")}
           </div>
-        </a>
+        </Link>
 
-        <a className="btn btn--secondary w-100 mt-3" href='/zh-TW/FreeMode/area' >
+        <Link className="btn btn--secondary w-100 mt-3" href={`/${locale}/select-mode/`} >
           <div className="row align-items-center" style={{ height: '60px' }}>
             <div className='col-auto'>
               <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
             </div>
             {t("language.zh-TW")}
           </div>
-        </a>
+        </Link>
       </Provider>
     </NoTopTabTemplate>
   )

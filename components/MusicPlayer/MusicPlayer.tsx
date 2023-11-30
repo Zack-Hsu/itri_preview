@@ -70,6 +70,13 @@ function MusicPlayer(props: propsType) {
                 className='w-100'
                 src={src}
                 onTimeUpdate={updateProgress}
+                autoPlay={true}
+                onLoadedData={(e) => {
+                    setDurationTime(Number(audioRef.current?.duration))
+                }}
+                onPlay={() => {
+                    setIsPlaying(true)
+                }}
             />
             <div className="col-12">
                 <div className="row align-items-center p-3">

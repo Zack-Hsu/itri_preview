@@ -19,8 +19,10 @@ export default function BaseTemplate(props: any) {
                     href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
                 />
             </Head>
-            <TopTabs />
-            <div className="container" style={{ maxHeight: "calc(100vh - 80px)" }}>
+            <div style={{ height: 55, display: "flex", alignItems: "center", justifyContent: "center" }}>
+                <TopTabs />
+            </div>
+            <div className="container" style={{ maxHeight: "calc(100vh - 115px)", paddingBottom: "100px", overflowY: "scroll" }}>
                 {props.children}
             </div>
             <ExhibitSearchBar />

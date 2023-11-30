@@ -11,8 +11,26 @@ export default function ExhibitSearchBar() {
     const { t, i18n } = useTranslation(["component-ExhibitSearchBar"]);
     const [isSearch, setIsSearch] = useState<boolean>(false)
     const [searchText, setSearchText] = useState<string>("")
-    const [allExhibits, setAllExhibits] = useState<exhibitType[]>([])
+    const [allExhibits, setAllExhibits] = useState<exhibitType[]>()
     const [resultExhibits, setResultExhibits] = useState<exhibitType[]>([])
+    useEffect(() => {
+        /*
+        let exhibits: exhibitType[] = []
+        guideInfo[locale as "zh-TW" | "en"].expoAreas.map((area: exportAreaType) => {
+            if (area.exhibits?.length != 0) {
+                area.exhibits?.map((exhibit: exhibitType) => {
+                    exhibits.push(exhibit)
+                })
+            }
+        })*/
+        let resExhibits: exhibitType[] = []
+        allExhibits?.map((exhibit: exhibitType) => {
+            if (exhibit.title.toLocaleLowerCase().indexOf(searchText.toLocaleLowerCase()) > -1) {
+                resExhibits.push(exhibit)
+            }
+        })
+        setResultExhibits(resExhibits)
+    }, [searchText])
     useEffect(() => {
         let exhibits: exhibitType[] = []
         guideInfo[locale as "zh-TW" | "en"].expoAreas.map((area: exportAreaType) => {
@@ -22,14 +40,8 @@ export default function ExhibitSearchBar() {
                 })
             }
         })
-        let resExhibits: exhibitType[] = []
-        exhibits.map((exhibit: exhibitType) => {
-            if (exhibit.title.toLocaleLowerCase().indexOf(searchText.toLocaleLowerCase()) > -1) {
-                resExhibits.push(exhibit)
-            }
-        })
-        setResultExhibits(resExhibits)
-    }, [searchText])
+        setAllExhibits(exhibits)
+    }, [])
     return (
         <>
             {(isSearch) ?

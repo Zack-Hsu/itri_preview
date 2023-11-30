@@ -15,7 +15,7 @@ import { exhibitType } from "../../../../types/guide-ifno/exhibit-type";
 
 export default function Area() {
     const router = useRouter();
-    const { t } = useTranslation(["content-area"])
+    const { t } = useTranslation(["content-exhibit"])
     type imgFileExtType = ".png" | ".svg" | ".jpg" | ".PNG" | ".SVG" | ".JPG"
     const imgExts: imgFileExtType[] = [".png", ".svg", ".jpg"]
     const [imgFileExt, setImgFileExt] = useState<".png" | ".svg" | ".jpg" | ".PNG" | ".SVG" | ".JPG">(".png")
@@ -100,19 +100,6 @@ export default function Area() {
                 </div>
 
             }
-            {/** 舊版data type */}
-            {/**
-             * 
-            {actExhibit.audio_info ?
-                <>
-                    <MusicPlayer
-                        src={actExhibit.audio_info.url}
-                        prevExhibit={() => { prevExhibit() }}
-                        nextExhibit={() => { nextExhibit() }}
-                    />
-                </> : null
-            }
-             */}
             {/** 新版data type */}
             {actExhibit.audioFileName != "" ?
                 <>
@@ -125,7 +112,7 @@ export default function Area() {
             }
             <div className="col-12 text-14 mt-3">
                 <div className="description exhibit-description bg--secondary pd-1 border-radius-5">
-                    <small className="text-gray">展品介紹</small>
+                    <small className="text-gray">{t("exhibit_intro")}</small>
                     {actExhibit.description}
                 </div>
             </div>
