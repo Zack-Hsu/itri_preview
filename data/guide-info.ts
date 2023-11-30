@@ -21,10 +21,18 @@ import zhTWAreaNo6 from "../guide_data/zh-TW/zh-TW-area-No6"
 import zhTWAreaNo7 from "../guide_data/zh-TW/zh-TW-area-No7"
 import TourMode40MinIntro_zhTW from "../guide_data/TourMode/zh-TW/40min/TourMode40MinIntro_zhTW"
 import TourMode40MinData_zhTW from "../guide_data/TourMode/zh-TW/40min/TourMode40MinData_zhTW"
+import TourMode20MinIntro_zhTW from "../guide_data/TourMode/zh-TW/20min/TourMode20MinIntro_zhTW"
+import TourMode20MinData_zhTW from "../guide_data/TourMode/zh-TW/20min/TourMode20MinData_zhTW"
 const guideInfoZh = {
     tourList: [
         {
             id:1,
+            tourIntro:TourMode20MinIntro_zhTW,
+            tourData:TourMode20MinData_zhTW
+        }
+        ,
+        {
+            id:2,
             tourIntro:TourMode40MinIntro_zhTW,
             tourData:TourMode40MinData_zhTW
         }

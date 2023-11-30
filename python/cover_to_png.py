@@ -21,10 +21,10 @@ def convert_images_to_png(input_folder, output_folder):
                 print(f"Converted {filename} to PNG")
 
 # 輸入資料夾的路徑
-input_folder_path = "D:\\Web-Develop\\Next.js-Project\\audio-guide\\public\\assets\\images\\TourMode\\40min"
+input_folder_path = "D:\\Web-Develop\\Next.js-Project\\audio-guide\\public\\assets\\images\\TourMode\\20min"
 
 # 輸出資料夾的路徑
-output_folder_path = "D:\\Web-Develop\\Next.js-Project\\audio-guide\\public\\assets\\images\\TourMode\\40min"
+output_folder_path = "D:\\Web-Develop\\Next.js-Project\\audio-guide\\public\\assets\\images\\TourMode\\20min"
 
 # 執行轉換
 convert_images_to_png(input_folder_path, output_folder_path)
