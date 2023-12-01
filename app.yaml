@@ -1,0 +1,13 @@
+runtime: nodejs18 # 指定你的運行環境，這裡是Node.js 14，請根據你的代碼運行環境選擇合適的版本
+
+entrypoint: npm start # 定義應用程序的入口點，通常是啟動應用程序的命令
+
+env_variables:
+  MY_ENV_VAR: my-value # 定義應用程序所需的環境變數，例如數據庫密碼等
+
+handlers:
+  - url: /.* # 此處配置路由規則，可以將所有請求導向你的應用程序入口點
+    script: auto
+
+automatic_scaling:
+  target_cpu_utilization: 0.65

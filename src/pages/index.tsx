@@ -22,31 +22,29 @@ export default function Home() {
   return (
     <NoTopTabTemplate >
       <Navigation />
-      <Provider store={store}>
-        <h3 className='text-center'>{t("title")}</h3>
-        <h6 className='text-center'>{t("subtitle")}</h6>
-        <div className="w-100 text-center">
-          <small className='text--secondary'>{t("select-language")}</small>
+      <h3 className='text-center'>{t("title")}</h3>
+      <h6 className='text-center'>{t("subtitle")}</h6>
+      <div className="w-100 text-center">
+        <small className='text--secondary'>{t("select-language")}</small>
+      </div>
+      <br />
+      <Link className="btn btn--secondary w-100" href={`/${locale}/select-mode/`} >
+        <div className="row align-items-center " style={{ height: '60px' }}>
+          <div className='col-auto'>
+            <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
+          </div>
+          {t("language.en")}
         </div>
-        <br />
-        <Link className="btn btn--secondary w-100" href={`/${locale}/select-mode/`} >
-          <div className="row align-items-center " style={{ height: '60px' }}>
-            <div className='col-auto'>
-              <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
-            </div>
-            {t("language.en")}
-          </div>
-        </Link>
+      </Link>
 
-        <Link className="btn btn--secondary w-100 mt-3" href={`/${locale}/select-mode/`} >
-          <div className="row align-items-center" style={{ height: '60px' }}>
-            <div className='col-auto'>
-              <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
-            </div>
-            {t("language.zh-TW")}
+      <Link className="btn btn--secondary w-100 mt-3" href={`/${locale}/select-mode/`} >
+        <div className="row align-items-center" style={{ height: '60px' }}>
+          <div className='col-auto'>
+            <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
           </div>
-        </Link>
-      </Provider>
+          {t("language.zh-TW")}
+        </div>
+      </Link>
     </NoTopTabTemplate>
   )
 }

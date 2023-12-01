@@ -12,10 +12,16 @@ import MusicPlayer from "../../../../components/MusicPlayer/MusicPlayer";
 import { exportAreaType } from "../../../../types/guide-ifno/expoArea-type";
 import { useEffect, useState } from "react";
 import { exhibitType } from "../../../../types/guide-ifno/exhibit-type";
+import { Provider, useDispatch, useSelector } from "react-redux";
+import { setActiveExhibitAlias } from "../../../../store/slices/exhibit";
+import { RootState } from "../../../../store";
 
 export default function Area() {
     const router = useRouter();
     const { t } = useTranslation(["content-exhibit"])
+    const selector = useSelector((state: RootState) => state.exhibit);
+    const dispatch = useDispatch()
+
     type imgFileExtType = ".png" | ".svg" | ".jpg" | ".PNG" | ".SVG" | ".JPG"
     const imgExts: imgFileExtType[] = [".png", ".svg", ".jpg"]
     const [imgFileExt, setImgFileExt] = useState<".png" | ".svg" | ".jpg" | ".PNG" | ".SVG" | ".JPG">(".png")
@@ -63,10 +69,10 @@ export default function Area() {
     /** 切換展點時執行的事項 */
     useEffect(() => {
         if (standByExhibit) {
+            dispatch(setActiveExhibitAlias(standByExhibit?.alias))
             location.href = `/FreeMode/exhibit/${standByExhibit.alias}`
         }
     }, [standByExhibit])
-    //
     return (
         <BaseTemplate>
             {actExhibit.gallery ?

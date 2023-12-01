@@ -13,7 +13,7 @@ const slice = createSlice({
             state,//previous state
             action
         ) => {
-            state.spot_id = action.payload
+            //state.spot_id = action.payload
             return state
         },
     },
