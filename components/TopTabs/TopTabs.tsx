@@ -16,6 +16,7 @@ export default function TopTabs() {
                 setActiveTab("list")
                 break;
         }
+
     }, [])
     return (
         <div className="container mt-3 mb-3">

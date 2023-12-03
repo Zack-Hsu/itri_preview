@@ -1,0 +1,29 @@
+.marquee {
+    white-space: nowrap;
+    overflow: hidden;
+    width: fit-content;
+    animation: marquee 7s linear infinite;
+    -webkit-animation: marquee 7s linear infinite;
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(20%);
+        /*起始位置在右邊超過100%寬度*/
+        -webkit-transform: translateX(100%);
+        -moz-transform: translateX(20%);
+        -ms-transform: translateX(20%);
+        -o-transform: translateX(20%);
+        -webkit-transform: translateX(20%);
+    }
+
+    to {
+        transform: translateX(-100%);
+        /*結束位置在左邊超過100%寬度*/
+        -webkit-transform: translateX(-100%);
+        -moz-transform: translateX(-100%);
+        -ms-transform: translateX(-100%);
+        -o-transform: translateX(-100%);
+        -webkit-transform: translateX(-100%);
+    }
+}

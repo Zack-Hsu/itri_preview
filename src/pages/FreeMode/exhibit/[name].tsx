@@ -73,21 +73,29 @@ export default function Area() {
                 <Carousel carouselItems={actExhibit.gallery} /> : null
             }
             {actExhibit.featureImageFile ?
-                <div className="w-100 text-center d-flex align-items-center justify-content-center" style={{ height: 325 }}>
-                    <img
-                        src={`/assets/images/FreeMode/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}.png`}
-                        alt=""
-                        className="exhibit-feature-img"
-                        onError={(e) => {
-                            e.currentTarget.remove()
-                        }}
-                    />
+                <div
+                    className="w-100 text-center d-flex align-items-center justify-content-center"
+                    style={{
+                        height: 325
+                    }}
+                >
+                    <div style={{ width: 325, height: 325 }}>
+                        <img
+                            src={`/assets/images/FreeMode/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}.png`}
+                            alt=""
+                            className="exhibit-feature-img"
+                            onError={(e) => {
+                                e.currentTarget.remove()
+                            }}
+
+                        />
+                    </div>
                 </div> : null
             }
             {actExhibit.audioFileName == "" ? <div className="row align-items-center">
                 <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />
-                <div className="col">
-                    <h4 className="text-center mt-3 text-20">{actExhibit.title}</h4>
+                <div className="col" style={{ overflow: "hidden", position: "relative" }}>
+                    <h4 className="text-center mt-3 text-20 marquee">{actExhibit.title}</h4>
                     {/**<h6 className="text-center">{actArea.title}</h6>*/}
                     <h6 className="text-center text-12">{actExhibit.subtitle}</h6>
                 </div>
@@ -111,8 +119,9 @@ export default function Area() {
                 </> : null
             }
             <div className="col-12 text-14 mt-3">
-                <div className="description exhibit-description bg--secondary pd-1 border-radius-5">
+                <div className="bg--secondary pd-1 border-radius-5 white-space-pre">
                     <small className="text-gray">{t("exhibit_intro")}</small>
+                    <br />
                     {actExhibit.description}
                 </div>
             </div>

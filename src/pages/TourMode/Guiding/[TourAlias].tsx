@@ -125,12 +125,6 @@ export default function TourMode() {
                                 />
                             </> : null
                         }
-                        <div className="col-12 text-14 mt-3">
-                            <small className="text-gray">{t("exhibit_intro")}</small>
-                            <div className="description exhibit-description bg--secondary pd-1 border-radius-5">
-                                {actExhibit?.description}
-                            </div>
-                        </div>
                     </>
                 }
 

@@ -5,7 +5,7 @@ import { useTranslation } from 'next-i18next';
 export default function TwoTabs() {
     const router = useRouter()
     const { locale, pathname } = router
-    const { t, i18n } = useTranslation(["component-TopTabs"]);
+    const { t, i18n } = useTranslation(["component-TwoTabs"]);
     const [activeTab, setActiveTab] = useState<string>("all")
     useEffect(() => {
         switch (pathname) {
@@ -21,7 +21,7 @@ export default function TwoTabs() {
         <div className="container mt-3 mb-3">
             <ul className="nav nav-pills nav-justified">
                 <li className="nav-item">
-                    <a className={`nav-link ${activeTab == 'all' ? 'active' : ""}`} aria-current="page" href={`/${locale}/FreeMode/area`}>{t("overview")}</a>
+                    <a className={`nav-link ${activeTab == 'all' ? 'active' : ""}`} aria-current="page" href={`/${locale}/FreeMode/area`}>{t("list")}</a>
                 </li>
                 <li className="nav-item">
                     <a className={`nav-link ${activeTab == 'detail' ? 'active' : ""}`} href="#">{t("detail")}</a>

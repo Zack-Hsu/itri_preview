@@ -21,32 +21,40 @@ export default function Home() {
   const { t } = useTranslation(["content-home", "language"])
   return (
     <NoTopTabTemplate >
-      <Navigation />
-      <Provider store={store}>
-        <h3 className='text-center'>{t("title")}</h3>
-        <h6 className='text-center'>{t("subtitle")}</h6>
-        <div className="w-100 text-center">
-          <small className='text--secondary'>{t("select-language")}</small>
-        </div>
-        <br />
-        <Link className="btn btn--secondary w-100" href={`/${locale}/select-mode/`} >
-          <div className="row align-items-center " style={{ height: '60px' }}>
-            <div className='col-auto'>
-              <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
-            </div>
+      <h3 className='text-center'>{t("title")}</h3>
+      <h6 className='text-center'>{t("subtitle")}</h6>
+      <div className="w-100 text-center">
+        <small className='text--secondary'>{t("select-language")}</small>
+      </div>
+      <br />
+      <Link className="btn btn--secondary w-100" href={`/en/select-mode/`} >
+        <div className="row align-items-center " style={{ height: '60px' }}>
+          <div className='col-5 text-end'>
+            <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
+          </div>
+          <div className="col text-start">
             {t("language.en")}
           </div>
-        </Link>
-
-        <Link className="btn btn--secondary w-100 mt-3" href={`/${locale}/select-mode/`} >
-          <div className="row align-items-center" style={{ height: '60px' }}>
-            <div className='col-auto'>
-              <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
-            </div>
+        </div>
+      </Link>
+      <Link className="btn btn--secondary w-100 mt-3" href={`/zh-TW/select-mode/`} >
+        <div className="row align-items-center" style={{ height: '60px' }}>
+          <div className='col-5 text-end'>
+            <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
+          </div>
+          <div className="col-7 text-start">
             {t("language.zh-TW")}
           </div>
+        </div>
+      </Link>
+      <div className="row justify-content-center mt-3">
+        <Link className='col-auto p-1' href="/">
+          <div className="circle-point active"></div>
         </Link>
-      </Provider>
+        <Link className='col-auto p-1' href={`/${locale}/select-mode`}>
+          <div className="circle-point"></div>
+        </Link>
+      </div>
     </NoTopTabTemplate>
   )
 }

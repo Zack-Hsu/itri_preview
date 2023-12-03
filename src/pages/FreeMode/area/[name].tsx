@@ -29,7 +29,7 @@ export default function Area() {
             <br />
             <h4 className="text-center">{area.title}</h4>
             <br />
-            <div className="col-12" style={{ width: '100%', textAlign: 'center' }}>
+            <div className="row">
                 <img className="img-fluid" src={area.featureImage} alt="" />
             </div>
             <div className="col-12 mt-3">

@@ -10,6 +10,7 @@ import { TourType } from "../../../types/guide-ifno/TourMode/tour-typs";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import TourTemplate from "../../../components/Template/TourTemplate/TourTemplate";
+import NoTopTabTemplate from "../../../components/Template/NoTopTabTemplate/NoTopTabTemplate";
 
 export default function TourMode() {
     const { t } = useTranslation(["content-TourMode-TourAlias", "language", "content-home"])
@@ -26,22 +27,20 @@ export default function TourMode() {
         setActiveTour(actTour)
     }, [])
     return (
-        <TourTemplate>
-            <Provider store={store}>
-                <div className="row p-1">
-                    <h4 className="mt-3">{activeTour?.tourIntro.title}</h4>
-                    <p className="text-12 text-center">
-                        {activeTour?.tourIntro.intro}
-                    </p>
-                    <div className="w-100 text-center mt-3">
-                        <small>{t("notice")}</small>
-                    </div>
-                    <div className="col-12 text-center mt-1">
-                        <Link className="btn btn--primary col-8" href={`/${locale}/TourMode/Guiding/${TourAlias}`}>{t("start_btn")}</Link>
-                    </div>
+        <NoTopTabTemplate>
+            <div className="row p-1">
+                <h4 className="mt-3 text-center">{activeTour?.tourIntro.title}</h4>
+                <p className="text-12 text-center">
+                    {activeTour?.tourIntro.intro}
+                </p>
+                <div className="w-100 text-center mt-3">
+                    <small>{t("notice")}</small>
                 </div>
-            </Provider>
-        </TourTemplate>
+                <div className="col-12 text-center mt-1">
+                    <Link className="btn btn--primary col-8" href={`/${locale}/TourMode/Guiding/${TourAlias}`}>{t("start_btn")}</Link>
+                </div>
+            </div>
+        </NoTopTabTemplate>
     )
 }
 export async function getStaticProps(context: any) {

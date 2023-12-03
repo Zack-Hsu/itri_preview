@@ -8,17 +8,15 @@ export default function LanguageSelector() {
     const { locales } = i18nConf
     //const [pathname, setPathname] = useState("")
     const { t, i18n } = useTranslation(["language"]);
-    let { pathname, query, locale } = useRouter();
+    let { pathname, query, locale, asPath } = useRouter();
 
     useEffect(() => {
-        //setPathname(pathname)
-
     }, [])
     return (
-        <ul className="dropdown-menu">
+        <ul className="dropdown-menu" style={{ position: "absolute", right: 0 }}>
             {locales.map((itm: string, idx: number) => {
                 if (locale == itm) {
-                    return <li className="dropdown-item" key={idx}>
+                    return <li className="dropdown-item text-center" key={idx}>
                         <img src="/assets/images/icon/check.svg" alt="" />
                         {t(itm)}
                     </li>
@@ -26,10 +24,12 @@ export default function LanguageSelector() {
                 }
                 return (
                     <li
-                        className="dropdown-item"
+                        className="dropdown-item text-center"
                         key={idx}
                         onClick={() => {
                             i18n.changeLanguage(itm)
+
+                            location.href = `/${itm}/${asPath}`
                         }}>
                         {t(itm)}
                     </li>

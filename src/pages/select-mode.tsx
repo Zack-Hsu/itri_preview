@@ -26,30 +26,35 @@ export default function Home() {
     let tourList = useTourGuide()
     return (
         <NoTopTabTemplate >
-            <Navigation />
-            <Provider store={store}>
-                <h3 className='text-center'>{t("title")}</h3>
-                <h6 className='text-center'>{t("subtitle")}</h6>
-                <div className="w-100 text-center">
-                    <small className='text--secondary'>{t("select-guide-mode")}</small>
-                </div>
-                <br />
-                {tourList.map((tour: TourType) => {
-                    return (
-                        <Link className="btn btn--secondary w-100 mb-3" href={`/${locale}/TourMode/${tour.tourIntro.alias}`} >
-                            <div className="row align-items-center justify-content-center" style={{ height: '60px' }}>
+            <h3 className='text-center'>{t("title")}</h3>
+            <h6 className='text-center'>{t("subtitle")}</h6>
+            <div className="w-100 text-center">
+                <small className='text--secondary'>{t("select-guide-mode")}</small>
+            </div>
+            <br />
+            {tourList.map((tour: TourType) => {
+                return (
+                    <Link className="btn btn--secondary w-100 mb-3" href={`/${locale}/TourMode/${tour.tourIntro.alias}`} >
+                        <div className="row align-items-center justify-content-center" style={{ height: '60px' }}>
 
-                                {tour.tourIntro.title}
-                            </div>
-                        </Link>
-                    )
-                })}
-                <Link className="btn btn-outline-light w-100" href={`/${locale}/FreeMode/area`} >
-                    <div className="row align-items-center justify-content-center" style={{ height: '60px' }}>
-                        {t("freeMode")}
-                    </div>
+                            {tour.tourIntro.title}
+                        </div>
+                    </Link>
+                )
+            })}
+            <Link className="btn btn-outline-light w-100" href={`/${locale}/FreeMode/area`} >
+                <div className="row align-items-center justify-content-center" style={{ height: '60px' }}>
+                    {t("freeMode")}
+                </div>
+            </Link>
+            <div className="row justify-content-center mt-3">
+                <Link className='col-auto p-1' href="/">
+                    <div className="circle-point "></div>
                 </Link>
-            </Provider>
+                <Link className='col-auto p-1' href={`/${locale}/select-mode`}>
+                    <div className="circle-point active"></div>
+                </Link>
+            </div>
         </NoTopTabTemplate>
     )
 }

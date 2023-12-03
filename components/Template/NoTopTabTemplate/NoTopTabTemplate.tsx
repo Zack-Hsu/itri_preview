@@ -19,10 +19,11 @@ export default function NoTopTabTemplate(props: any) {
                     href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
                 />
             </Head>
-            <div className="container" style={{ maxHeight: "calc(100vh - 80px)" }}>
-                {props.children}
+            <div className="row align-items-center" style={{ height: "100vh" }}>
+                <div className="u-container animate__animated animate__flipInY">
+                    {props.children}
+                </div>
             </div>
-            <ExhibitSearchBar />
             {/**
              * 
             <script

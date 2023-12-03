@@ -5,15 +5,15 @@ import LanguageSelector from '../LanguageSelector/LanguageSelector';
 export default function Navigation() {
     const { t } = useTranslation(["common"]);
     return (
-        <div className="container">
-            <header className="d-flex flex-wrap justify-content-center align-items-center py-3 mb-4">
-                <div className='col-auto'>
+        <div className="container mb-1" style={{ boxShadow: "rgba(0, 0, 0, 0.8) 0px 0px 5px 2px" }}>
+            <header className="d-flex flex-wrap justify-content-center align-items-center py-3">
+                <div className='col text-center'>
                     <Link href="/">
                         <img src="/assets/images/icon/home.svg" alt="" />
                     </Link>
                 </div>
                 <div className="col-8 text-center text-light">{t("project-name")}</div>
-                <div className="col-auto">
+                <div className="col d-flex justify-content-center">
                     <div className="dropdown">
                         <div className="dropdown-target">
                             <img src="/assets/images/icon/globe.svg" alt="" />

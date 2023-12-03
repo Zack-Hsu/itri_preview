@@ -19,11 +19,17 @@
 .feature-image {
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    object-fit: cover;
 }
 
 img.cover-parent {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    background-position: center;
+}
+
+.u-container {
+    max-width: 335px;
+    margin: 0 auto;
 }
