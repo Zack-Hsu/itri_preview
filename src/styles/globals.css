@@ -1,3 +1,11 @@
+:root {
+  --light-color: #EEEEEF;
+  --secondary-color: #474747;
+  --dark: #353535;
+  --primary-color: #0021F4;
+  --gray: #B5B5B6;
+}
+
 body {
   background: rgba(33, 24, 22, 1);
   color: #fff;
@@ -52,4 +60,13 @@ body {
 
 .white-space-pre {
   white-space: pre-wrap !important;
+}
+
+#tour-mode-list {
+  position: absolute;
+  top: calc(55px + 60px);
+  left: 0px;
+  width: 100vw;
+  height: calc(100vh - 115px);
+  background: var(--dark);
 }

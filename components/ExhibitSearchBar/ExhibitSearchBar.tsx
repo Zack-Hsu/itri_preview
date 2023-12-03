@@ -5,14 +5,42 @@ import guideInfo from '../../data/guide-info';
 import { useRouter } from 'next/router';
 import { exportAreaType } from '../../types/guide-ifno/expoArea-type';
 import { exhibitType } from '../../types/guide-ifno/exhibit-type';
+import { LanguageEnum } from '../../types/global-types';
+import { MediaTypeEnum } from '../../types/project-types';
+
+type ResExhibitType = {
+    title: string;
+    subtitle: string;
+    description: string;
+    alias: string;
+    order: number;
+    language: LanguageEnum.ZH_TW | LanguageEnum.EN;
+    featureImage?: string;
+    featureImageFolder?: string;
+    featureImageFile?: string | number;
+    gallery?: {
+        name: string,
+        type: MediaTypeEnum.PHOTO,
+        url: string
+    }[];
+    audio_info?: {
+        name: string;
+        type: string;
+        url: string;
+        autoStart: number;
+        startFrom: number;
+    };
+    audioFileName: string;
+    areaAlias: string
+}
 
 export default function ExhibitSearchBar() {
     const { pathname, locale } = useRouter()
     const { t, i18n } = useTranslation(["component-ExhibitSearchBar"]);
     const [isSearch, setIsSearch] = useState<boolean>(false)
     const [searchText, setSearchText] = useState<string>("")
-    const [allExhibits, setAllExhibits] = useState<exhibitType[]>()
-    const [resultExhibits, setResultExhibits] = useState<exhibitType[]>([])
+    const [allExhibits, setAllExhibits] = useState<ResExhibitType[]>()
+    const [resultExhibits, setResultExhibits] = useState<ResExhibitType[]>([])
     useEffect(() => {
         /*
         let exhibits: exhibitType[] = []
@@ -23,8 +51,8 @@ export default function ExhibitSearchBar() {
                 })
             }
         })*/
-        let resExhibits: exhibitType[] = []
-        allExhibits?.map((exhibit: exhibitType) => {
+        let resExhibits: ResExhibitType[] = []
+        allExhibits?.map((exhibit: ResExhibitType) => {
             if (exhibit.title.toLocaleLowerCase().indexOf(searchText.toLocaleLowerCase()) > -1) {
                 resExhibits.push(exhibit)
             }
@@ -32,11 +60,12 @@ export default function ExhibitSearchBar() {
         setResultExhibits(resExhibits)
     }, [searchText])
     useEffect(() => {
-        let exhibits: exhibitType[] = []
+        let exhibits: ResExhibitType[] = []
         guideInfo[locale as "zh-TW" | "en"].expoAreas.map((area: exportAreaType) => {
             if (area.exhibits?.length != 0) {
                 area.exhibits?.map((exhibit: exhibitType) => {
-                    exhibits.push(exhibit)
+                    let nExibit: ResExhibitType = { ...exhibit, areaAlias: area.alias }
+                    exhibits.push(nExibit)
                 })
             }
         })

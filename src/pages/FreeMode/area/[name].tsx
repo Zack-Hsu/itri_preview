@@ -38,7 +38,7 @@ export default function Area() {
                 </p>
             </div>
             {exhibits.length > 0 ?
-                <PlayList title={area.title} data={exhibits} /> : null
+                <PlayList title={area.title} data={exhibits} area={area} /> : null
             }
         </BaseTemplate>
     );

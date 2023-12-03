@@ -22,9 +22,7 @@ export default function TourTemplate(props: any) {
                 />
             </Head>
             <Navigation />
-            <div style={{ height: 55, display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <TwoTabs />
-            </div>
+
             <div className="container" style={{ maxHeight: "calc(100vh - 115px)", paddingBottom: "100px", overflowY: "scroll" }}>
                 {props.children}
             </div>

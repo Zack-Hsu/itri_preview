@@ -4,15 +4,16 @@ import { useTranslation } from 'next-i18next';
 
 export default function TopTabs() {
     const router = useRouter()
-    const { locale, pathname } = router
+    const { locale, pathname, query } = router
     const { t, i18n } = useTranslation(["component-TopTabs"]);
     const [activeTab, setActiveTab] = useState<string>("all")
     const [exhibitLink, setExhibitLink] = useState<string | null>()
     const [areaLink, setAreaLink] = useState<string | null>()
     useEffect(() => {
         switch (pathname) {
-            case "/FreeMode/exhibit/[name]":
+            case "/FreeMode/exhibit/[area]/[name]":
                 setActiveTab("detail")
+                setAreaLink(`/${locale}/FreeMode/area/${query.area}/`)
                 break;
             case "/FreeMode/area/[name]":
                 setActiveTab("list")
@@ -21,7 +22,7 @@ export default function TopTabs() {
         //activeExhibit
         //activeArea
         if (localStorage.getItem("activeExhibit")) {
-            setExhibitLink(`/${locale}/FreeMode/exhibit/${localStorage.getItem("activeExhibit")}`)
+            setExhibitLink(`/${locale}/FreeMode/exhibit/${JSON.parse(localStorage.getItem("activeExhibit"))}`)
         }
         if (localStorage.getItem("activeArea")) {
             setExhibitLink(`/${locale}/FreeMode/area/${localStorage.getItem("activeArea")}`)
@@ -34,7 +35,7 @@ export default function TopTabs() {
                 <li className="nav-item">
                     <a className={`nav-link ${activeTab == 'all' ? 'active' : ""}`} aria-current="page" href={`/${locale}/FreeMode/area`}>{t("overview")}</a>
                 </li>
-                <li className="nav-item">
+                <li className="nav-item cursor-pointer">
                     <a className={`nav-link ${activeTab == 'list' ? 'active' : ""}`}
                         onClick={() => {
                             if (areaLink) {
