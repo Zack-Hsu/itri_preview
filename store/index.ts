@@ -2,10 +2,12 @@ import { configureStore } from '@reduxjs/toolkit';
 import { useDispatch } from 'react-redux';
 import expoRoute from './slices/expo-route';
 import audio from './slices/audio';
+import exhibit from './slices/exhibit';
 const store = configureStore({
   reducer: {
     expoRoute,
-    audio
+    audio,
+    exhibit
   },
   devTools: process.env.NEXT_ENV === 'development',
 });
