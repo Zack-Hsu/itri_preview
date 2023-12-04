@@ -1,6 +1,7 @@
 import { useRouter } from "next/router"
 import { useEffect, useState } from "react"
 import { useTranslation } from 'next-i18next';
+import useActiveExhibit from "../../utils/localStorage/useActiveExhibit";
 
 export default function TopTabs() {
     const router = useRouter()
@@ -19,14 +20,12 @@ export default function TopTabs() {
                 setActiveTab("list")
                 break;
         }
-        //activeExhibit
-        //activeArea
-        if (localStorage.getItem("activeExhibit")) {
-            setExhibitLink(`/${locale}/FreeMode/exhibit/${JSON.parse(localStorage.getItem("activeExhibit"))}`)
+        let { activeExhibit, activeArea } = useActiveExhibit()
+        if (activeExhibit && activeArea) {
+            setExhibitLink(`/${locale}/FreeMode/exhibit/${activeArea}/${activeExhibit}`)
         }
-        if (localStorage.getItem("activeArea")) {
-            setExhibitLink(`/${locale}/FreeMode/area/${localStorage.getItem("activeArea")}`)
-
+        if (activeArea) {
+            setAreaLink(`/${locale}/FreeMode/area/${activeArea}`)
         }
     }, [])
     return (

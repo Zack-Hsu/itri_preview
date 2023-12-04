@@ -35,7 +35,8 @@ const slice = createSlice({
 });
 
 export const {
-    setActiveExhibitAlias
+    setActiveExhibitAlias,
+    setActiveArea
 } = slice.actions;
 
 export default slice.reducer;

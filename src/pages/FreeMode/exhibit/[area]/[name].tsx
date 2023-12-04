@@ -13,7 +13,7 @@ import { exportAreaType } from "../../../../../types/guide-ifno/expoArea-type";
 import { useEffect, useState } from "react";
 import { exhibitType } from "../../../../../types/guide-ifno/exhibit-type";
 import { Provider, useDispatch, useSelector } from "react-redux";
-import { setActiveExhibitAlias } from "../../../../../store/slices/exhibit";
+import { setActiveArea, setActiveExhibitAlias } from "../../../../../store/slices/exhibit";
 import { RootState } from "../../../../../store";
 import { useParams } from "next/navigation";
 
@@ -71,9 +71,15 @@ export default function Area() {
     useEffect(() => {
         if (standByExhibit) {
             dispatch(setActiveExhibitAlias(standByExhibit?.alias))
+            dispatch(setActiveArea(area))
             location.href = `/FreeMode/exhibit/${area}/${standByExhibit.alias}`
         }
     }, [standByExhibit])
+    /** 儲存當前點位 */
+    useEffect(() => {
+        dispatch(setActiveExhibitAlias(name))
+        dispatch(setActiveArea(area))
+    }, [])
     return (
         <BaseTemplate>
             {actExhibit.gallery ?

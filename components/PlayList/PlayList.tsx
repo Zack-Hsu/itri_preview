@@ -4,6 +4,9 @@ import { useSelector } from "react-redux"
 import { RootState } from "../../store"
 import Link from "next/link"
 import { exportAreaType } from "../../types/guide-ifno/expoArea-type"
+import { useEffect, useState } from "react"
+import useActiveExhibit from "../../utils/localStorage/useActiveExhibit"
+import Image from "next/image"
 
 interface props {
     title: string
@@ -13,16 +16,44 @@ interface props {
 
 export default function PlayList(props: props) {
     let { data, area } = props
+    const [activeArea, setActiveArea] = useState<string | null>()
+    const [activeExhibit, setActiveExhibit] = useState<string | null>()
+    useEffect(() => {
+        const { activeArea, activeExhibit } = useActiveExhibit()
+        setActiveArea(activeArea)
+        setActiveExhibit(activeExhibit)
+        console.log(activeArea, activeExhibit)
+    }, [])
     if (area) {
         return (
             <ul className="list-group list--group" style={{ maxWidth: "540px" }}>
                 {data.map((itm: exhibitType) => {
+                    let isActive: boolean = `/${area?.alias}/${itm.alias}` == `/${activeArea}/${activeExhibit}` ? true : false
                     return (
-                        <li className="list-group-item bg--secondary border--secondary mb-1" style={{ padding: '0 .25rem' }}>
-                            <Link className="row align-items-center text-decoration-none text--light pd-1" href={`/FreeMode/exhibit/${area?.alias}/${itm.alias}`}>
+                        <li className={`list-group-item ${isActive ? "bg--primary" : "bg--secondary"} border--secondary mb-1`} style={{ padding: '0 .25rem' }}>
+                            <Link
+                                className={`row align-items-center text-decoration-none text--light pd-1`}
+                                href={`/FreeMode/exhibit/${area?.alias}/${itm.alias}`}
+                            >
                                 <div className="col-3 d-flex align-items-center justify-content-center">
                                     <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
-                                        <img src={`/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png`} alt="" className="cover-parent border-radius-5" />
+                                        {/**
+                                         * 
+                                        <img
+                                            src={`/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png`}
+                                            alt=""
+                                            className="cover-parent border-radius-5"
+                                        />
+                                         */}
+                                        <Image
+                                            src={`/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png`}
+                                            width={55}
+                                            height={55}
+                                            fill={false}
+                                            alt=""
+                                            className="cover-parent border-radius-5"
+                                            loading="lazy"
+                                        />
                                     </div>
                                 </div>
                                 <div className="col p-1">

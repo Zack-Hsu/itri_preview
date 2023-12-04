@@ -15,6 +15,13 @@ import MusicPlayer from "../../../../components/MusicPlayer/MusicPlayer";
 import TourTemplate from "../../../../components/Template/TourTemplate/TourTemplate";
 import TwoTabs from "../../../../components/TwoTabs/TwoTabs";
 import PlayList from "../../../../components/PlayList/PlayList";
+import Image from "next/image";
+import useLocalStorage from "../../../../utils/localStorage/useLocalStorage";
+
+type saveTourToLocalStorageType = {
+    activeTourId?: number;
+    actExhibitIdx: number
+}
 
 export default function TourMode() {
     const { t } = useTranslation(["content-TourMode-TourAlias", "language", "content-home"])
@@ -48,16 +55,16 @@ export default function TourMode() {
         }, 30 * 1000);
         setActExhibit(activeTour?.tourData[actExhibitIdx]);
         setIsShowAreaPosition(true)
+        let saveTourToLocalStorage: saveTourToLocalStorageType = { activeTourId: activeTour?.id, actExhibitIdx: actExhibitIdx }
+        localStorage.setItem("TourMode", JSON.stringify(saveTourToLocalStorage))
     }, [actExhibitIdx])
     useEffect(() => {
         if (isShowAreaPosition) {
             const countDownFunc = setInterval(() => {
                 setCountDown((prevCount) => prevCount - 1)
             }, 1000)
-            if (countDown <= 1) {
-                clearInterval(countDownFunc)
-                setCountDown(30)
-            }
+            clearInterval(countDownFunc)
+            setCountDown(30)
         }
     }, [isShowAreaPosition])
     useEffect(() => {
@@ -67,7 +74,13 @@ export default function TourMode() {
                 actTour = tour
             }
         })
+        let savedTour: saveTourToLocalStorageType = useLocalStorage("TourMode")
         setActiveTour(actTour)
+        if (savedTour) {
+            if (savedTour.actExhibitIdx == actTour.id && savedTour.actExhibitIdx) {
+                //return setActExhibit(actTour?.tourData[savedTour.activeTourId]);
+            }
+        }
         setActExhibit(actTour?.tourData[actExhibitIdx]);
     }, [])
     return (
@@ -86,7 +99,7 @@ export default function TourMode() {
                             if (tour.tourIntro.alias == TourAlias) {
                                 return tour.tourData.map((data: TourDataType, idx: number) => {
                                     return (
-                                        <li className="list-group-item bg--secondary border--secondary mb-1" style={{ padding: '0 .25rem' }}>
+                                        <li className={`list-group-item ${idx == actExhibitIdx ? "bg--primary" : "bg--secondary"} border--secondary mb-1`} style={{ padding: '0 .25rem' }}>
                                             <a className="row align-items-center text-decoration-none text--light pd-1"
                                                 onClick={() => {
                                                     setActExhibitIdx(idx);
@@ -94,7 +107,14 @@ export default function TourMode() {
                                                 }}>
                                                 <div className="col-3 d-flex align-items-center justify-content-center">
                                                     <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
-                                                        <img src={`/assets/images/TourMode/${TourAlias}/${data?.featureImageFile}.png`} alt="" className="cover-parent border-radius-5" />
+                                                        <Image
+                                                            src={`/assets/images/TourMode/${TourAlias}/${data?.featureImageFile}.png`}
+                                                            alt=""
+                                                            className="cover-parent border-radius-5"
+                                                            width={55}
+                                                            height={55}
+                                                            loading="lazy"
+                                                        />
                                                     </div>
                                                 </div>
                                                 <div className="col p-1">
