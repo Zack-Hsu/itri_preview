@@ -6,14 +6,16 @@ import TopTabs from "../../TopTabs/TopTabs";
 import ExhibitSearchBar from "../../ExhibitSearchBar/ExhibitSearchBar";
 import { Provider } from "react-redux";
 import store from "../../../store";
+import { useTranslation } from 'next-i18next';
 
 export default function BaseTemplate(props: any) {
+    const { t, i18n } = useTranslation(["component-template"]);
     return (
         <React.Fragment>
             <Head>
                 <meta charSet="utf-8" />
                 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"></meta>
-                <title>test{/**工研院史料文物館*/}</title>
+                <title>{t("project_name")}</title>
                 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossOrigin="anonymous" />
                 <link rel="stylesheet" href="/assets/magic-master/magic.css" />
                 <link
@@ -22,6 +24,9 @@ export default function BaseTemplate(props: any) {
                 />
             </Head>
             <Navigation />
+            <div className="u-container">
+
+            </div>
             <div style={{ height: 55, display: "flex", alignItems: "center", justifyContent: "center" }}>
                 <TopTabs />
             </div>
