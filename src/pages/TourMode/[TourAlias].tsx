@@ -29,15 +29,15 @@ export default function TourMode() {
     return (
         <NoTopTabTemplate>
             <div className="row" style={{ width: 280, margin: "0 auto" }}>
-                <h4 className="text-center text-20">{activeTour?.tourIntro.title}</h4>
+                <h4 className="text-center text-20 white-space-pre text--bold" style={{ lineHeight: '200%' }}>{activeTour?.tourIntro.title}</h4>
                 <p className="text-16 text-center text--gray">
                     {activeTour?.tourIntro.intro}
                 </p>
-                <div className="text-center mt-3 text--gray">
-                    <small>{t("notice")}</small>
+                <div className="text-center text--gray" style={{ marginTop: '10vh' }}>
+                    <small className="text-16">{t("notice")}</small>
                 </div>
                 <div className="col-12 text-center mt-1">
-                    <Link className="btn btn--primary col-8" href={`/${locale}/TourMode/Guiding/${TourAlias}`}>{t("start_btn")}</Link>
+                    <Link className="btn btn--primary w-100 d-flex align-items-center justify-content-center" style={{ height: 60 }} href={`/${locale}/TourMode/Guiding/${TourAlias}`}>{t("start_btn")}</Link>
                 </div>
             </div>
         </NoTopTabTemplate>

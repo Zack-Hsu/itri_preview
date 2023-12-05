@@ -108,16 +108,23 @@ export default function Area() {
             {actExhibit.audioFileName == "" ? <div className="row align-items-center">
                 <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />
                 <div className="col" style={{ overflow: "hidden", position: "relative" }}>
-                    <h4 className="text-center mt-3 text-20 marquee">{actExhibit.title}</h4>
+                    <div className="d-inline-flex">
+                        <h4 className="text-center mt-3 text-20 marquee">{actExhibit.title}</h4>
+                        <h4 className="text-center mt-3 text-20 marquee ml-3">{actExhibit.title}</h4>
+                    </div>
                     {/**<h6 className="text-center">{actArea.title}</h6>*/}
-                    <h6 className="text-center text-12">{actExhibit.subtitle}</h6>
+                    <h6 className="text-center text-14">{actExhibit.subtitle}</h6>
                 </div>
                 <img src="/assets/images/icon/next.svg" alt="" style={{ width: 75, height: "auto" }} onClick={nextExhibit} />
             </div> :
                 <div className="w-100">
-                    <h4 className="text-center mt-3 text-20">{actExhibit.title}</h4>
-                    {/**<h6 className="text-center">{actArea.title}</h6>*/}
-                    <h6 className="text-center text-12">{actExhibit.subtitle}</h6>
+                    <div style={{ maxWidth: 325, overflow: "hidden", position: "relative", margin: "0px auto" }}>
+                        <div className="d-inline-flex">
+                            <h4 className="text-center mt-3 text-20 marquee">{actExhibit.title}</h4>
+                            <h4 className="text-center mt-3 text-20 marquee ml-3">{actExhibit.title}</h4>
+                        </div>
+                    </div>
+                    <h6 className="text-center text-14">{actExhibit.subtitle}</h6>
                 </div>
 
             }
@@ -132,7 +139,7 @@ export default function Area() {
                 </> : null
             }
             <div className="col-12 text-14 mt-3">
-                <div className="bg--secondary pd-1 border-radius-5 white-space-pre">
+                <div className="bg--secondary text--subititle-gray text-14 pd-1 border-radius-5 white-space-pre" style={{ lineHeight: '150%' }}>
                     <small className="text-gray">{t("exhibit_intro")}</small>
                     <br />
                     {actExhibit.description}

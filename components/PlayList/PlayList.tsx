@@ -30,21 +30,13 @@ export default function PlayList(props: props) {
                 {data.map((itm: exhibitType) => {
                     let isActive: boolean = `/${area?.alias}/${itm.alias}` == `/${activeArea}/${activeExhibit}` ? true : false
                     return (
-                        <li className={`list-group-item ${isActive ? "bg--primary" : "bg--secondary"} border--secondary mb-1`} style={{ padding: '0 .25rem' }}>
+                        <li className={`list-group-item ${isActive ? "bg--primary" : "bg--none"} mb-1 border-radius-5`} style={{ padding: '0 .25rem', border: 'unset' }}>
                             <Link
                                 className={`row align-items-center text-decoration-none text--light pd-1`}
                                 href={`/FreeMode/exhibit/${area?.alias}/${itm.alias}`}
                             >
                                 <div className="col-3 d-flex align-items-center justify-content-center">
                                     <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
-                                        {/**
-                                         * 
-                                        <img
-                                            src={`/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png`}
-                                            alt=""
-                                            className="cover-parent border-radius-5"
-                                        />
-                                         */}
                                         <Image
                                             src={`/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png`}
                                             width={55}
@@ -57,8 +49,8 @@ export default function PlayList(props: props) {
                                     </div>
                                 </div>
                                 <div className="col p-1">
-                                    <h6 className="text-12">{itm.subtitle}</h6>
-                                    <h5 className="text-14">{itm.title}</h5>
+                                    <h6 className="text-14 text--light-white">{itm.subtitle}</h6>
+                                    <h5 className="text-16 ellipsis-two-line">{itm.title}</h5>
                                 </div>
                             </Link>
                         </li>
@@ -72,7 +64,7 @@ export default function PlayList(props: props) {
             <ul className="list-group list--group" style={{ maxWidth: "540px" }}>
                 {data.map((itm: any) => {
                     return (
-                        <li className="list-group-item bg--secondary border--secondary mb-1" style={{ padding: '0 .25rem' }}>
+                        <li className="list-group-item bg--none border--secondary mb-1 border-radius-5" style={{ padding: '0 .25rem', border: "unset" }}>
                             <Link className="row align-items-center text-decoration-none text--light pd-1" href={`/FreeMode/exhibit/${itm.areaAlias}/${itm.alias}`}>
                                 <div className="col-3 d-flex align-items-center justify-content-center">
                                     <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
