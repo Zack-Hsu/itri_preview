@@ -1,0 +1,110 @@
+export default [
+  {
+    area_no: "9.1",
+    subtitle: "Energy Borrowed from Nature",
+    alias: "9-1",
+    title: "穿隧氧化層鈍化接觸（TOPCon）太陽能電池",
+    featureImageFolder: "Tunnel oxide passivated contact (TOPCon) solar cells",
+    featureImageFile: "1",
+    isFeatureImage: "有圖檔",
+    description: "Tunnel oxide passivated contact (TOPCon) solar cells\n2020\nITRI collection",
+    isAudio: "X",
+    audioFileName: "7-2"
+  },
+  {
+    area_no: "9.2",
+    subtitle: "Methods for Restoring the World",
+    alias: "9-2",
+    title: "Qwater淨水技術",
+    featureImageFolder: "Qwater water purification technology",
+    featureImageFile: "2",
+    isFeatureImage: "有圖檔",
+    description: "Qwater water purification technology\n2009\nITRI collection",
+    isAudio: "X",
+    audioFileName: "7-3"
+  },
+  {
+    area_no: "9.3",
+    subtitle: "The Necessity of Making Manufacturing Clean",
+    alias: "9-7",
+    title: "鈣迴路捕獲二氧化碳技術",
+    featureImageFolder: "High-efficiency Calcium Looping Technology",
+    featureImageFile: "3",
+    isFeatureImage: "有圖檔",
+    description: "High-efficiency Calcium Looping Technology\n2011\nMade with 4D printing technology",
+    isAudio: "X",
+    audioFileName: "7-4"
+  },
+  {
+    area_no: "9.4",
+    subtitle: "The Potential of Daily Practices",
+    alias: "9-5",
+    title: "電動車充電站",
+    featureImageFolder: "Electric vehicle charging station",
+    featureImageFile: "4",
+    isFeatureImage: "有圖檔",
+    description: "Electric vehicle charging station\n2017\nDonated by eTreego Co., Ltd.",
+    isAudio: "X",
+    audioFileName: "7-6"
+  },
+  {
+    area_no: "9.4",
+    subtitle: "The Potential of Daily Practices",
+    alias: "9-6",
+    title: "智慧電表",
+    featureImageFolder: "Smart electricity meter",
+    featureImageFile: "5",
+    isFeatureImage: "有圖檔",
+    description: "Smart electricity meter\n2009\nITRI collection",
+    isAudio: "X",
+    audioFileName: "7-5"
+  },
+  {
+    area_no: "9.4",
+    subtitle: "The Potential of Daily Practices",
+    alias: "9-4-1",
+    title: "節能標章",
+    featureImageFolder: "Energy Conservation label",
+    featureImageFile: "6",
+    isFeatureImage: "有圖檔",
+    description: "Energy Conservation label\n2001\nITRI collection",
+    isAudio: "X",
+    audioFileName: ""
+  },
+  {
+    area_no: "9.4",
+    subtitle: "The Potential of Daily Practices",
+    alias: "9-4-3",
+    title: "普級省水標章",
+    featureImageFolder: "General grade water efficiency label",
+    featureImageFile: "7",
+    isFeatureImage: "有圖檔",
+    description: "General grade water efficiency label\n2014\nITRI collection",
+    isAudio: "X",
+    audioFileName: ""
+  },
+  {
+    area_no: "9.4",
+    subtitle: "The Potential of Daily Practices",
+    alias: "9-4-4",
+    title: "金級省水標章",
+    featureImageFolder: "Gold grade water efficiency label",
+    featureImageFile: "8",
+    isFeatureImage: "有圖檔",
+    description: "Gold grade water efficiency label\n2014\nITRI collection",
+    isAudio: "X",
+    audioFileName: ""
+  },
+  {
+    area_no: "9.5",
+    subtitle: "Technologies Born for Regeneration",
+    alias: "9-3",
+    title: "再生循環海洋廢塑膠材料及應用研發技術",
+    featureImageFolder: "Application and R&D technology for regenerative and recycling ocean waste plastic materials",
+    featureImageFile: "9",
+    isFeatureImage: "有圖檔",
+    description: "Application and R&D technology for regenerative and recycling ocean waste plastic materials\n2018\nITRI collection",
+    isAudio: "X",
+    audioFileName: "7-7"
+  }
+]

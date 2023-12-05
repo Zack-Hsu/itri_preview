@@ -38,5 +38,5 @@ def json_to_js_object(json_path):
     print(f'JavaScript object generated: {js_object_path}')
 
 if __name__ == "__main__":
-    target_directory = r'D:\\Web-Develop\\Next.js-Project\\audio-guide\\guide_data\\TourMode\\zh-TW\\20min'
+    target_directory = r'D:\\Web-Develop\\Next.js-Project\\audio-guide\\guide_data\\TourMode\\en\\40min'
     convert_files_in_directory(target_directory)

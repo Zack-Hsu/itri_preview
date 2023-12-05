@@ -20,9 +20,22 @@ import zhTWAreaNo5 from "../guide_data/zh-TW/zh-TW-area-No5"
 import zhTWAreaNo6 from "../guide_data/zh-TW/zh-TW-area-No6"
 import zhTWAreaNo7 from "../guide_data/zh-TW/zh-TW-area-No7"
 import TourMode40MinIntro_zhTW from "../guide_data/TourMode/zh-TW/40min/TourMode40MinIntro_zhTW"
+import TourMode20MinData_en from "../guide_data/TourMode/en/20min/TourMode20MinData_en"
 import TourMode40MinData_zhTW from "../guide_data/TourMode/zh-TW/40min/TourMode40MinData_zhTW"
 import TourMode20MinIntro_zhTW from "../guide_data/TourMode/zh-TW/20min/TourMode20MinIntro_zhTW"
 import TourMode20MinData_zhTW from "../guide_data/TourMode/zh-TW/20min/TourMode20MinData_zhTW"
+import enAreaNo1 from "../guide_data/en/en-area-No1"
+import enAreaNo2 from "../guide_data/en/en-area-No2"
+import enAreaNo3 from "../guide_data/en/en-area-No3"
+import enAreaNo4 from "../guide_data/en/en-area-No4"
+import enAreaNo5 from "../guide_data/en/en-area-No5"
+import enAreaB from "../guide_data/en/en-area-B"
+import enAreaNo6 from "../guide_data/en/en-area-No6"
+import enAreaNo7 from "../guide_data/en/en-area-No7"
+import enAreaD from "../guide_data/en/en-area-D"
+import TourMode40MinData_en from "../guide_data/TourMode/en/40min/TourMode40MinData_en"
+import TourMode20MinIntro_en from "../guide_data/TourMode/en/20min/TourMode20MinIntro_en"
+import TourMode40MinIntro_en from "../guide_data/TourMode/en/40min/TourMode40MinIntro_en"
 const guideInfoZh = {
     tourList: [
         {
@@ -185,9 +198,175 @@ const guideInfoZh = {
     ]
 }
 
+const guideInfoEn =  {
+    tourList: [
+        {
+            id:1,
+            tourIntro:TourMode20MinIntro_en,
+            tourData:TourMode20MinData_en
+        }
+        ,
+        {
+            id:2,
+            tourIntro:TourMode40MinIntro_en,
+            tourData:TourMode40MinData_en
+        }
+    ],
+    expoAreas: [
+        {
+            language: LanguageEnum.ZH_TW,
+            title: "Insight: Vision of Vanguards",
+            subtitle: "",
+            alias: "area-a",
+            description: `Taiwan's remarkable industrial development can be attributed to the pioneering spirit of ITRI, which has pursued progress without hesitation.\nAs we journey back through time to the beginning of ITRI's "initial intention," we witness the technological wave and steadfast philosophy that the organization has ignited, as well as the remarkable achievements that have been accomplished by its team of dedicated professionals.`,
+            order: 1,
+            LanguageEnum: LanguageEnum.ZH_TW,
+            featureImage: "/assets/images/Area/P-A.jpg",
+            gallery: [
+                {
+                    name: "area-1 img1",
+                    type: MediaTypeEnum.PHOTO,
+                    url: "/assets/images/Area/P-A.jpg"
+                }
+            ],
+            exhibits: []
+        },
+        {
+            language: LanguageEnum.ZH_TW,
+            title: "Burgeoning: The Guardian of Taiwan - Semiconductor Industry",
+            subtitle: "",
+            alias: "area-1",
+            description: " In the early 1970s, Taiwan faced political and economic instability from its withdrawal from the UN and the oil crisis. There was an urgent need for Taiwan to upgrade its labor-intensive economic structure and move towards a technology-intensive one.\nITRI ignited the flame of innovation through technology transfers, establishing spin-off companies such as UMC and TSMC. Today, Taiwan has become the cornerstone of the global semiconductor supply chain, thanks to the semiconductor industry chain facilitated by ITRI. Just like how the tiny ICs make a big impact on the world, ITRI, with its research and development advances in forward-looking technologies, has closely collaborated with private enterprises to create an impressive trillion NT dollar production value, shaping the future through close partnerships.",
+            order: 1,
+            LanguageEnum: LanguageEnum.ZH_TW,
+            featureImage: "/assets/images/Area/P-1.jpg",
+            gallery: [],
+            exhibits: enAreaNo1
+        },
+        {
+            language: LanguageEnum.ZH_TW,
+            title: "Sounding: Digital Horn - ICT Industry",
+            subtitle: "",
+            alias: "area-2",
+            description: `ITRI, like a skilled bugler, has been successful in gathering the industry together to respond promptly to global trends and navigate each digital wave.\nIn the 1980s, ITRI collaborated closely with the domestic industry to develop the first IBM PC/XT compatible PC, which featured the independently developed ERSO BIOS software. This breakthrough not only expanded export sales, but also established Taiwan's reputation as the "kingdom of computers." Building on this success, ITRI further invested in core technologies such as the internet, mobile networks, and communications. These efforts positioned Taiwan as an important region for global ICT products, encompassing R&D as well as supply.\nStepping into the 21st century, ITRI ventured into emerging fields such as mobile communications, big data, and AI. By embracing these technologies, ITRI has propelled Taiwan towards a new era of cross-domain intelligent transformation.`,
+            order: 1,
+            LanguageEnum: LanguageEnum.ZH_TW,
+            featureImage: "/assets/images/Area/P-2.jpg",
+            gallery: [],
+            exhibits: enAreaNo2
+        },
+        {
+            language: LanguageEnum.ZH_TW,
+            title: "Transforming: Key to Materialization - Material and Chemical Industry",
+            subtitle: "",
+            alias: "area-3",
+            description: "Confronted with fierce technological competition and a rapidly evolving global landscape, Taiwan, which heavily relies on exports, must continuously find ways to distinguish itself in the world's turbulent marketplace, given its limited natural resources and small domestic market. \nIn the early 1980s, ITRI recognized that Taiwan needed to control and independently develop key materials and established the field of materials science and technology to achieve high-tech development. By integrating chemical engineering technology and starting from seemingly insignificant molecules of matter, ITRI began a transformative process, converting basic raw materials into the key materials that enhance product value and provide the energy that supports Taiwan's industry.",
+            order: 1,
+            LanguageEnum: LanguageEnum.ZH_TW,
+            featureImage: "/assets/images/Area/P-3.jpg",
+            gallery: [],
+            exhibits: enAreaNo3
+        },
+        {
+            language: LanguageEnum.ZH_TW,
+            title: "Driving: Engine of the Century - Automobile Industry",
+            subtitle: "",
+            alias: "area-4",
+            description:`The internal combustion engine, comprising thousands of components, serves as the cornerstone of a vehicle's functionality. However, Taiwan had long lacked its own locally designed technology in this field. In 1989, ITRI collaborated with major automakers to introduce the "Shared Engine" program, which established engine technology on a shared system and jointly enhanced the core capabilities of component manufacturers. This marked a pivotal moment for the industry in the face of global competition.\nLeveraging its mastery of core technology, ITRI has successfully guided all industry players through the challenges of the WTO market and the energy crisis, driving people towards a future filled with hope.`,
+            order: 1,
+            LanguageEnum: LanguageEnum.ZH_TW,
+            featureImage: "/assets/images/Area/P-4.jpg",
+            gallery: [],
+            exhibits: enAreaNo4
+        },
+        {
+            language: LanguageEnum.ZH_TW,
+            title: "Creating:  Imprint of the Times",
+            subtitle: "",
+            alias: "area-b",
+            description: `Stepping into the timeline of significant events that have accumulated over time, we observe a series of technological advancements that reflect the intertwined history of global environmental changes and Taiwan's industrial development. Throughout the years, we have witnessed how ITRI has consistently taken a macroscopic view to lead industrial trends and foster emerging technologies, promote technology diffusion, and create innovative milestones. \nWith a forward-looking vision towards the future, ITRI remains a pioneer and a crucial force in driving industrial upgrading and has authored numerous splendid chapters for Taiwan's industries.`,
+            order: 1,
+            LanguageEnum: LanguageEnum.ZH_TW,
+            featureImage: "/assets/images/Area/P-5.jpg",
+            gallery: [
+                {
+                    name: "area-1 img1",
+                    type: MediaTypeEnum.PHOTO,
+                    url: "/assets/images/Area/P-5.jpg"
+                }
+            ],
+            exhibits: enAreaB
+        },
+        {
+            language: LanguageEnum.ZH_TW,
+            title: "Connecting: Cluster of Machine Tools - Precision Machinery Industry",
+            subtitle: "",
+            alias: "area-5",
+            description: `Taiwan's unique and comprehensive cluster of machinery industry plays a vital role in supporting Taiwan’s industrial output value, with machine tools as its primary product, since they are very competitive globally. In response to the needs of the machine tool manufacturers, ITRI entered Taichung's precision machinery industry cluster in 1995, introduced German technology, developed and launched Taiwan's first "high-speed cutting linear motor machine tool." In 2003, ITRI established the "Advanced Linear Tool Machine Industry R&D Alliance" to develop a series of high-end machine tools with linear motor technology. ITRI has since been actively promoting industry alliances and cooperation, opening up new opportunities for the high-speed and high-precision machining market.`,
+            order: 1,
+            LanguageEnum: LanguageEnum.ZH_TW,
+            featureImage: "https://drive.google.com/uc?export=view&id=1J2pimyDypfGnGhUljHvPqwyI_6fkz5bg",
+            gallery: [],
+            exhibits: enAreaNo5
+        },
+        {
+            language: LanguageEnum.ZH_TW,
+            title: "Guarding: Health of People - Biomedical Industry",
+            subtitle: "",
+            alias: "area-6",
+            description: `Taiwan's biomedical field has shifted from early-stage treatment of symptoms and diseases to today's emphasis on enhancing the quality of life. The range of care spans from infancy to old age, from treating specific parts to the whole body and from simply not being sick to living better. The meaning of medicine for the human life journey is continuously evolving and changing.\nAs times change, ITRI's concern for "people" remains unchanged. From prevention, detection, treatment, care, to health maintenance, ITRI integrates knowledge and experience from various fields, using stable and low-risk innovative technologies to develop biomedical and medical technologies and become a pillar of support for the development of the biomedicine industry, safeguarding the health of every individual.`,
+            order: 1,
+            LanguageEnum: LanguageEnum.ZH_TW,
+            featureImage: "/assets/images/Area/P-6.jpg",
+            gallery: [],
+            exhibits: enAreaNo6
+        },
+        {
+            language: LanguageEnum.ZH_TW,
+            title: "Sustainability: Philosophy of Coexistence - Sustainable Industry",
+            subtitle: "",
+            alias: "area-7",
+            description: `For the sake of sustainable development, ITRI has long invested in green energy and environmental technology research, constantly exploring the path of coexistence between environmental protection and economic development. 
+            \nCoexistence stems from a deep understanding of nature. ITRI transforms its ideas into a way of life that coexists with the Earth through technical research, covering aspects such as borrowing energy from nature, earth restoration methods, clean manufacturing, potential daily applications, and regenerative technologies.
+            \nThese achievements are the culmination of the Institute’s cross-domain expertise and experience accumulated over the years. In the future, ITRI will continue to advance and uphold the concepts of green energy, zero pollution, and sustainability.`,
+            order: 1,
+            LanguageEnum: LanguageEnum.ZH_TW,
+            featureImage: "/assets/images/Area/P-7.jpg",
+            gallery: [],
+            exhibits: enAreaNo7
+        },
+        {
+            language: LanguageEnum.ZH_TW,
+            title: "Co-creation: Leaders in Their Industries",
+            subtitle: "",
+            alias: "area-C",
+            description: `In the " Co-creation: Leaders in Their Industries" section, we use videos to render the contribution and influence of ITRI in various industries such as semiconductors, information and communications, materials and chemicals, vehicles, precision machinery, biomedicine, and sustainability.
+            \nThe film opens with vistas of the majestic mountains of Taiwan and tells the story of ITRI's commitment to building Taiwan's industrial mountains. Three large screens illustrate three levels of intertwined industrial diversity—"micro professional technology," "macro industrial scale," and "Taiwan's contemporary vitality". Together, they make up the beautiful picture that is Taiwan today; a scene that ITRI created in collaboration with countless businesses to build a better future for the nation and its citizens.`,
+            order: 1,
+            LanguageEnum: LanguageEnum.ZH_TW,
+            featureImage: "/assets/images/Area/P-C.jpg",
+            gallery: [],
+            exhibits: []
+        },
+        {
+            language: LanguageEnum.ZH_TW,
+            title: "Reforming: Way of Excellence",
+            subtitle: "",
+            alias: "area-D",
+            description: `ITRI, The Industrial Technology Research Institution, is a leading research institute in Taiwan, and has partnered with industries to develop cutting-edge technologies and assist in the establishment of new sectors, sparking trends of entrepreneurship. In the section of Reforming:  Way of Excellence, ITRI will share its unique insights and management wisdom it employs to inspire continued innovation.`,
+            order: 1,
+            LanguageEnum: LanguageEnum.ZH_TW,
+            featureImage: "/assets/images/Area/P-D.jpg",
+            gallery: [],
+            exhibits: enAreaD
+        }
+    ]
+}
+
+
 const guideInfo = {
     [LanguageEnum.ZH_TW]: guideInfoZh,
-    [LanguageEnum.EN]: guideInfoZh
+    [LanguageEnum.EN]: guideInfoEn
 }
 
 export default guideInfo

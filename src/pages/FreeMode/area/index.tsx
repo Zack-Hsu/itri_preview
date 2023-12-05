@@ -21,7 +21,7 @@ export default function Area() {
                 <small className="text-center mt-1">{t("select-area")}</small>
             </div>
             <div className="container mt-3">
-                <AreaList data={guideInfo['zh-TW'].expoAreas} />
+                <AreaList data={guideInfo[locale as "zh-TW" | "en"].expoAreas} />
             </div>
         </BaseTemplate>
     );

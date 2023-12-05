@@ -18,6 +18,7 @@ export default function Area() {
     const { name } = query;
     let exhibits: exportAreaType["exhibits"] = []
     let area: any;
+    console.log(locale)
     guideInfo[locale as LanguageEnum.EN | LanguageEnum.ZH_TW].expoAreas.map((itm: exportAreaType) => {
         if (itm.alias == name) {
             exhibits = itm.exhibits

@@ -33,7 +33,7 @@ export default function Area() {
     let actArea: exportAreaType
     let exhibits!: exhibitType[]
     const [standByExhibit, setStandByExhibit] = useState<exhibitType | null>()
-    guideInfo["zh-TW"].expoAreas.map((area) => {
+    guideInfo[router.locale as "zh-TW" | "en"].expoAreas.map((area) => {
         area.exhibits.map((exhibit: any) => {
             if (exhibit.alias == name) {
                 // 目前的展點

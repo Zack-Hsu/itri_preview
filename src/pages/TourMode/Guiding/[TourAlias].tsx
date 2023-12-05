@@ -144,7 +144,7 @@ export default function TourMode() {
                         })}
                     </ul>
                 </div> : null}
-            {isShowAreaPosition && (actExhibitIdx < activeTour?.tourData.length) ?
+            {isShowAreaPosition && activeTour && (actExhibitIdx < activeTour?.tourData.length) ?
                 <div className="d-flex align-items-center" style={{ height: 'calc(100vh - 115px)' }}>
                     <div className="w-100 mt-3 text-center">
                         <h4 className="text-20">
@@ -166,7 +166,7 @@ export default function TourMode() {
                     </div>
                 </div>
                 :
-                actExhibitIdx < activeTour?.tourData.length ?
+                activeTour && actExhibitIdx < activeTour?.tourData.length ?
                     <>
                         {actExhibit?.featureImageFile ?
                             <div className="w-100 text-center d-flex align-items-center justify-content-center" style={{ height: 325 }}>
