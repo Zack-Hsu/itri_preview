@@ -1,12 +1,20 @@
 :root {
+    --body-dark: rgba(33, 24, 22, 1);
     --light-color: #EEEEEF;
     --secondary-color: #474747;
     --dark: #353535;
     --primary-color: #0021F4;
     --gray: #B5B5B6;
+    --subtitle-gray: #D4D4D5;
+    --dark-gray: #8B8888;
+    --light-white: #C7C7C8
 }
 
 /** Background */
+.bg--none {
+    background-color: transparent !important;
+}
+
 .bg--primary {
     background-color: var(--primary-color);
     color: var(--light-color);
@@ -22,9 +30,25 @@
     color: var(--light-color);
 }
 
+.bg--body-dark {
+    background: rgba(33, 24, 22, 1);
+}
+
 /** Text Color*/
+.text--light-white {
+    color: var(--light-white);
+}
+
 .text--gray {
     color: var(--gray);
+}
+
+.text--subtitle-gray {
+    color: var(--subtitle-gray);
+}
+
+.text--dark-gray {
+    color: var(--dark-gray);
 }
 
 .text--light {
@@ -45,10 +69,12 @@
     background-color: var(--secondary-color);
     color: var(--light-color)
 }
-.btn--primary{
+
+.btn--primary {
     background-color: var(--primary-color);
     color: var(--light-color);
 }
+
 /** input range bar */
 input[type='range'] {
     background: #353535

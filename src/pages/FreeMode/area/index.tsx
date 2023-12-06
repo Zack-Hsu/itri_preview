@@ -16,9 +16,9 @@ export default function Area() {
             <div className="w-100">
                 <img src="/assets/images/guide-map.png" alt="" className="img-fluid" />
             </div>
-            <h4 className="text-center mt-3">- {t("self-guide")} -</h4>
+            <h4 className="text-center mt-3 text-20">- {t("self-guide")} -</h4>
             <div className="w-100 text-center">
-                <small className="text-center mt-1">{t("select-area")}</small>
+                <small className="text-center mt-1 text-14 text--dark-gray">{t("select-area")}</small>
             </div>
             <div className="container mt-3">
                 <AreaList data={guideInfo[locale as "zh-TW" | "en"].expoAreas} />

@@ -28,13 +28,13 @@ export default function Area() {
     return (
         <BaseTemplate>
             <br />
-            <h4 className="text-center">{area.title}</h4>
+            <h4 className="text-center text-16">{area.title}</h4>
             <br />
             <div className="row">
                 <img className="img-fluid" src={area.featureImage} alt="" />
             </div>
             <div className="col-12 mt-3">
-                <p className="bg--dark description">
+                <p className="bg--dark description text--subtitle-gray white-space-pre" style={exhibits.length == 0 ? { maxHeight: 'unset' } : {}}>
                     {area.description}
                 </p>
             </div>

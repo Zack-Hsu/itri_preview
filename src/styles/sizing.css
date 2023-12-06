@@ -11,12 +11,25 @@
     font-size: 14px;
 }
 
+.text-15 {
+    font-size: 15px;
+}
+
 .text-16 {
     font-size: 16px;
 }
 
+
 .text-20 {
     font-size: 20px;
+}
+
+.text-22 {
+    font-size: 22px;
+}
+
+.text--bold {
+    font-weight: bold;
 }
 
 .exhibit-feature-img,
@@ -36,4 +49,16 @@ img.cover-parent {
 .u-container {
     max-width: 335px;
     margin: 0 auto;
+}
+
+.ellipsis-two-line {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    /* 设置最大显示行数为2 */
+    max-height: 3em;
+    text-overflow: ellipsis;
+    /* 显示省略号 */
+    /* 控制显示的高度，可以根据需要调整 */
 }

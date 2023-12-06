@@ -148,7 +148,7 @@ export default function TourMode() {
                 <div className="d-flex align-items-center" style={{ height: 'calc(100vh - 115px)' }}>
                     <div className="w-100 mt-3 text-center">
                         <h4 className="text-20">
-                            請移動至此位置
+                            請移動至此區域
                         </h4>
                         <h6 className="text-16 text--gray mt-1">{actExhibit?.unit}</h6>
 
@@ -162,7 +162,7 @@ export default function TourMode() {
                             <small id="countdown">{countDown}</small>
                             {t("coutdown_notice")}
                         </h6>
-                        <button className="btn btn--primary col-12 " onClick={() => { setIsShowAreaPosition(false) }}>我已經到達</button>
+                        <button className="btn btn--primary col-12 d-flex align-items-center justify-content-center" style={{ height: 60 }} onClick={() => { setIsShowAreaPosition(false) }}>我已經到達</button>
                     </div>
                 </div>
                 :

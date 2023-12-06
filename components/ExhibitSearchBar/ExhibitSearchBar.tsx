@@ -76,7 +76,7 @@ export default function ExhibitSearchBar() {
             {(isSearch) ?
                 <>
                     <div id="search-res-bg"></div>
-                    <div id='search-result' className='bg--dark p-3 animate__animated animate__slideInUp'>
+                    <div id='search-result' className='bg--body-dark p-3 animate__animated animate__slideInUp'>
                         <div className="row align-items-center mt-1">
                             <div className="col-8">
                                 <h6>{t("search_exhibit")}</h6>
@@ -104,8 +104,8 @@ export default function ExhibitSearchBar() {
             }
             {!isSearch ?
                 <div className="col-12 bg--primary d-flex justify-content-center align-items-center" style={{ position: "fixed", bottom: "0px", height: 60 }} >
-                    <div className="col-auto" onClick={() => { setIsSearch(true) }}>
-                        <img src="/assets/images/icon/search.svg" alt="" style={{ width: 15, height: 15 }} />
+                    <div className="col-auto text-14 text--bold" onClick={() => { setIsSearch(true) }}>
+                        <img src="/assets/images/icon/search.svg" alt="" style={{ width: 15, height: 15, marginRight: 5 }} />
                         {t("search_exhibit")}
                     </div>
                 </div> :

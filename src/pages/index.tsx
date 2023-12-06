@@ -21,13 +21,13 @@ export default function Home() {
   const { t } = useTranslation(["content-home", "language"])
   return (
     <NoTopTabTemplate >
-      <h3 className='text-center'>{t("title")}</h3>
-      <h6 className='text-center'>{t("subtitle")}</h6>
-      <div className="w-100 text-center">
-        <small className='text--secondary'>{t("select-language")}</small>
-      </div>
+      <h3 className='text-center text-22 text--bold'>{t("title")}</h3>
+      <h6 className='text-center text-16 text--subtitle-gray'>{t("subtitle")}</h6>
       <br />
-      <Link className="btn btn--secondary w-100" href={`/en/select-mode/`} >
+      <div className="w-100 text-center">
+        <small className='text--dark-gray'>{t("select-language")}</small>
+      </div>
+      <Link className="btn btn--secondary w-100 mt-1" href={`/en/select-mode/`} >
         <div className="row align-items-center " style={{ height: '60px' }}>
           <div className='col-5 text-end'>
             <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />

@@ -26,18 +26,17 @@ export default function Home() {
     let tourList = useTourGuide()
     return (
         <NoTopTabTemplate >
-            <h3 className='text-center'>{t("title")}</h3>
-            <h6 className='text-center'>{t("subtitle")}</h6>
-            <div className="w-100 text-center">
-                <small className='text--secondary'>{t("select-guide-mode")}</small>
-            </div>
+            <h3 className='text-center text-22 text--bold'>{t("title")}</h3>
+            <h6 className='text-center text-16 text--subtitle-gray'>{t("subtitle")}</h6>
             <br />
+            <div className="w-100 text-center mb-1">
+                <small className='text--dark-gray'>{t("select-guide-mode")}</small>
+            </div>
             {tourList.map((tour: TourType) => {
                 return (
                     <Link className="btn btn--secondary w-100 mb-3" href={`/${locale}/TourMode/${tour.tourIntro.alias}`} >
                         <div className="row align-items-center justify-content-center" style={{ height: '60px' }}>
-
-                            {tour.tourIntro.title}
+                            {tour.tourIntro.linkText}
                         </div>
                     </Link>
                 )
