@@ -25,7 +25,7 @@ type saveTourToLocalStorageType = {
 }
 
 export default function TourMode() {
-    const { t } = useTranslation(["content-TourMode-TourAlias", "language", "content-home"])
+    const { t } = useTranslation(["content-TourMode-Guiding", "language", "global"])
     const { pathname, query, locale } = useRouter()
     const { TourAlias } = query
     const [activeTour, setActiveTour] = useState<TourType>()
@@ -107,112 +107,138 @@ export default function TourMode() {
                     }}
                 />
             </div>
-            {isShowGuideList ?
-                <div id="tour-mode-list">
-                    <ul className="list-group list--group" style={{ maxWidth: "540px" }}>
-                        {guideInfo[locale as "zh-TW" | "en"].tourList.map((tour: TourType) => {
-                            if (tour.tourIntro.alias == TourAlias) {
-                                return tour.tourData.map((data: TourDataType, idx: number) => {
-                                    return (
-                                        <li className={`list-group-item ${idx == actExhibitIdx ? "bg--primary" : "bg--secondary"} border--secondary mb-1`} style={{ padding: '0 .25rem' }}>
-                                            <a className="row align-items-center text-decoration-none text--light pd-1"
-                                                onClick={() => {
-                                                    setActExhibitIdx(idx);
-                                                    (document.querySelector("#tab-detail") as HTMLElement).click()
-                                                }}>
-                                                <div className="col-3 d-flex align-items-center justify-content-center">
-                                                    <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
-                                                        <Image
-                                                            src={`/assets/images/TourMode/${TourAlias}/${data?.featureImageFile}.png`}
-                                                            alt=""
-                                                            className="cover-parent border-radius-5"
-                                                            width={55}
-                                                            height={55}
-                                                            loading="lazy"
-                                                        />
+            {/** 判斷使否開啟導覽清單 */}
+            {
+                isShowGuideList ?
+                    <div id="tour-mode-list">
+                        <ul className="list-group list--group" style={{ maxWidth: "540px" }}>
+                            {guideInfo[locale as "zh-TW" | "en"].tourList.map((tour: TourType) => {
+                                if (tour.tourIntro.alias == TourAlias) {
+                                    return tour.tourData.map((data: TourDataType, idx: number) => {
+                                        return (
+                                            <li className={`list-group-item ${idx == actExhibitIdx ? "bg--primary" : "bg--secondary"} border--secondary mb-1`} style={{ padding: '0 .25rem' }}>
+                                                <a className="row align-items-center text-decoration-none text--light pd-1"
+                                                    onClick={() => {
+                                                        setActExhibitIdx(idx);
+                                                        (document.querySelector("#tab-detail") as HTMLElement).click()
+                                                    }}>
+                                                    <div className="col-3 d-flex align-items-center justify-content-center">
+                                                        <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
+                                                            <Image
+                                                                src={`/assets/images/TourMode/${TourAlias}/${data?.featureImageFile}.png`}
+                                                                alt=""
+                                                                className="cover-parent border-radius-5"
+                                                                width={55}
+                                                                height={55}
+                                                                loading="lazy"
+                                                            />
+                                                        </div>
                                                     </div>
-                                                </div>
-                                                <div className="col p-1">
-                                                    <h6 className="text-12">{data.subtitle}</h6>
-                                                    <h5 className="text-14">{data.title}</h5>
-                                                </div>
-                                            </a>
-                                        </li>
-                                    )
-                                })
-                            }
-                        })}
-                    </ul>
-                </div> : null}
-            {isShowAreaPosition && activeTour && (actExhibitIdx < activeTour?.tourData.length) ?
-                <div className="d-flex align-items-center" style={{ height: 'calc(100vh - 115px)' }}>
-                    <div className="w-100 mt-3 text-center">
-                        <h4 className="text-20">
-                            請移動至此區域
-                        </h4>
-                        <h6 className="text-16 text--gray mt-1">{actExhibit?.unit}</h6>
-
-                        <h6 className="text-16 text--gray mt-1">{actExhibit?.subtitle}</h6>
-                        <img
-                            src={`/assets/images/TourMode/${TourAlias}/area_no/${actExhibit?.map_no}.png`}
-                            alt="" className="img-fluid mt-3"
-                        />
-                        <h6 className="text-14 mt-1">雙指可放大看</h6>
-                        <h6 className="text-14 text-center mt-3">
-                            <small id="countdown">{countDown}</small>
-                            {t("coutdown_notice")}
-                        </h6>
-                        <button className="btn btn--primary col-12 d-flex align-items-center justify-content-center" style={{ height: 60 }} onClick={() => { setIsShowAreaPosition(false) }}>我已經到達</button>
+                                                    <div className="col p-1">
+                                                        <h6 className="text-12">{data.subtitle}</h6>
+                                                        <h5 className="text-14">{data.title}</h5>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        )
+                                    })
+                                }
+                            })}
+                        </ul>
                     </div>
-                </div>
-                :
-                activeTour && actExhibitIdx < activeTour?.tourData.length ?
-                    <>
-                        {actExhibit?.featureImageFile ?
-                            <div className="w-100 text-center d-flex align-items-center justify-content-center" style={{ height: 325 }}>
+                    : null
+            }
+            {
+                isShowAreaPosition && activeTour && (actExhibitIdx < activeTour?.tourData.length) ?// 打開導覽地圖
+                    (
+                        <div className="d-flex align-items-center" style={{ height: 'calc(100vh - 115px)' }}>
+                            <div className="w-100 mt-3 text-center">
+                                <h4 className="text-20">
+                                    {t("move_to_area")}
+                                </h4>
+                                <h6 className="text-16 text--gray mt-1">{actExhibit?.unit}</h6>
+
+                                <h6 className="text-16 text--gray mt-1">{actExhibit?.subtitle}</h6>
                                 <img
-                                    src={`/assets/images/TourMode/${TourAlias}/${actExhibit?.featureImageFile}.png`}
-                                    alt=""
-                                    className="exhibit-feature-img"
+                                    src={`/assets/images/TourMode/${TourAlias}/area_no/${actExhibit?.map_no}.png`}
+                                    alt="" className="img-fluid mt-3"
                                 />
-                            </div> : null
-                        }
-                        {actExhibit?.audioFileName == "" ? <div className="row align-items-center">
-                            <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />
-                            <div className="col">
-                                <h4 className="text-center mt-3 text-20">{actExhibit?.title}</h4>
-                                {/**<h6 className="text-center">{actArea.title}</h6>*/}
-                                <h6 className="text-center text-12">{actExhibit.subtitle}</h6>
+                                <h6 className="text-14 mt-1">{t("pinch_to_zoom")}</h6>
+                                <h6 className="text-14 text-center mt-3">
+                                    <small id="countdown">{countDown}</small>
+                                    {t("countdown_notice")}
+                                </h6>
+                                <button className="btn btn--primary col-12 d-flex align-items-center justify-content-center" style={{ height: 60 }} onClick={() => { setIsShowAreaPosition(false) }}>我已經到達</button>
                             </div>
-                            <img src="/assets/images/icon/next.svg" alt="" style={{ width: 75, height: "auto" }} onClick={nextExhibit} />
-                        </div> :
-                            <div className="w-100">
-                                <h4 className="text-center mt-3 text-20">{actExhibit?.title}</h4>
-                                {/**<h6 className="text-center">{actArea.title}</h6>*/}
-                                <h6 className="text-center text-12">{actExhibit?.subtitle}</h6>
-                            </div>
-
-                        }
-                        {/** 新版data type */}
-                        {actExhibit?.audioFileName != "" ?
-                            <>
-                                <MusicPlayer
-                                    src={`/assets/audios/${TourAlias}-tour-${locale}/${actExhibit?.audioFileName}.mp3`}
-                                    isAutoPlay={true}
-                                    isAutoNext={true}
-                                    prevExhibit={() => { prevExhibit() }}
-                                    nextExhibit={() => { nextExhibit() }}
-                                />
-                            </> : null
-                        }
-                    </> :
-                    <div className="w-100">
-                        <h6 className="text-center text-20">已完成</h6>
-                        <h6 className="text-center text-20">{activeTour?.tourIntro.title}</h6>
-                        <h6 className="text-center text-12 text--gray">請選擇導覽模式</h6>
-                        <button className="btn btn--primary w-100">Another TourGuide</button>
-                        <a className="btn btn--primary w-100 mt-1" href={`/${locale}/FreeMode/`}>自助導覽</a>
-                    </div>
+                        </div>
+                    )
+                    :
+                    (activeTour && actExhibitIdx < activeTour?.tourData.length) ? //顯示播放內容
+                        <>
+                            {actExhibit?.featureImageFile ?
+                                <div className="w-100 text-center d-flex align-items-center justify-content-center" style={{ height: 325 }}>
+                                    <img
+                                        src={`/assets/images/TourMode/${TourAlias}/${actExhibit?.featureImageFile}.png`}
+                                        alt=""
+                                        className="exhibit-feature-img"
+                                    />
+                                </div> : null
+                            }
+                            {
+                                actExhibit?.audioFileName == "" ?
+                                    <div className="row align-items-center">
+                                        <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />
+                                        <div className="col">
+                                            <h4 className="text-center mt-3 text-20">{actExhibit?.title}</h4>
+                                            {/**<h6 className="text-center">{actArea.title}</h6>*/}
+                                            <h6 className="text-center text-12">{actExhibit.subtitle}</h6>
+                                        </div>
+                                        <img src="/assets/images/icon/next.svg" alt="" style={{ width: 75, height: "auto" }} onClick={nextExhibit} />
+                                    </div>
+                                    :
+                                    <div className="w-100">
+                                        <h4 className="text-center mt-3 text-20">{actExhibit?.title}</h4>
+                                        {/**<h6 className="text-center">{actArea.title}</h6>*/}
+                                        <h6 className="text-center text-12">{actExhibit?.subtitle}</h6>
+                                    </div>
+                            }
+                            {actExhibit?.audioFileName != "" ?
+                                <>
+                                    <MusicPlayer
+                                        src={`/assets/audios/${TourAlias}-tour-${locale}/${actExhibit?.audioFileName}.mp3`}
+                                        isAutoPlay={true}
+                                        isAutoNext={true}
+                                        prevExhibit={() => { prevExhibit() }}
+                                        nextExhibit={() => { nextExhibit() }}
+                                    />
+                                </> : null
+                            }
+                        </> :
+                        <div className="w-100">{/** 完成目前這個TourMode */}
+                            <h6 className="text-center text-20 ">{t("global.complete")}</h6>
+                            <h6 className="text-center text-20 white-space-pre mt-3">{activeTour?.tourIntro.title}</h6>
+                            <h6 className="text-center text-12 text--gray">{t("global.select_mode")}</h6>
+                            {guideInfo[locale as 'zh-TW' | 'en'].tourList.map((tour: TourType) => {
+                                let isComplete = false
+                                return (
+                                    <Link
+                                        className={`btn ${isComplete ? 'btn--primary' : 'btn--secondary'} w-100 mt-1 btn-height-60`}
+                                        href={`/${locale}/TourMode/${tour.tourIntro.alias}`}
+                                        onClick={() => {
+                                            let savedToLocalStorageTourMode: saveTourToLocalStorageType = {
+                                                activeTourId: tour.id,
+                                                actExhibitIdx: 0,
+                                                isComplete: false
+                                            }
+                                            localStorage[`TourMode-${tour.id}`] = JSON.stringify(savedToLocalStorageTourMode)
+                                        }}
+                                    >
+                                        {tour.tourIntro.linkText}
+                                    </Link>
+                                )
+                            })}
+                            <Link className="btn btn--primary w-100 mt-1 btn-height-60" href={`/${locale}/FreeMode/`}>{t("global.free_mode")}</Link>
+                        </div>
             }
         </TourTemplate>
     )

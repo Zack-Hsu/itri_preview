@@ -22,7 +22,6 @@ export default function PlayList(props: props) {
         const { activeArea, activeExhibit } = useActiveExhibit()
         setActiveArea(activeArea)
         setActiveExhibit(activeExhibit)
-        console.log(activeArea, activeExhibit)
     }, [])
     if (area) {
         return (

@@ -56,9 +56,13 @@ img.cover-parent {
     -webkit-box-orient: vertical;
     overflow: hidden;
     -webkit-line-clamp: 2;
-    /* 设置最大显示行数为2 */
     max-height: 3em;
     text-overflow: ellipsis;
-    /* 显示省略号 */
-    /* 控制显示的高度，可以根据需要调整 */
+}
+
+.btn-height-60{
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
