@@ -50,7 +50,7 @@ export default [
   {
     area_no: "4.1",
     subtitle: "Hearing the Call of Technology",
-    alias: "4-6\n",
+    alias: "4-6",
     title: "Domestically-produced notebook computer",
     featureImageFolder: "No2",
     featureImageFile: "5",
