@@ -125,14 +125,7 @@ const guideInfoZh = {
             description: "「締造：時代的印記」，以展示平臺配合浪潮意象的多媒體數位影像，呈現「時代浪潮向前流動的時間軸」作為空間中軸，貫穿全球環境與臺灣產業發展及工研院所扮演的創新角色。平臺展示自1970年迄今的產業大事紀年表，以每十年為區間，共5個區間。從最遠端等高線上陳列下來的實體3D列印模型，展示全球性趨勢和臺灣產業歷史事件等大環境，接近我們下方的實體與數位展品則是工研院在該時代研發的里程碑代表作",
             order: 1,
             LanguageEnum: LanguageEnum.ZH_TW,
-            featureImage: "/assets/images/Area/P-5.jpg",
-            gallery: [
-                {
-                    name: "area-1 img1",
-                    type: MediaTypeEnum.PHOTO,
-                    url: "/assets/images/Area/P-5.jpg"
-                }
-            ],
+            featureImage: "/assets/images/Area/P-B.jpg",
             exhibits: zhTWAreaB
         },
         {
@@ -143,7 +136,7 @@ const guideInfoZh = {
             description: "臺灣獨特而完整的機械產業聚落，以工具機為主力產品，極具全球競爭力，是創造工業產值的重要推手。為了貼近工具機業者產業需求，工研院於1995年進駐臺中精密機械產業聚落，同時引進德國技術，自行研發推出臺灣首台「高速切削線型馬達工具機」，並於2003年組成「先進線型工具機產業研發聯盟」，開發一系列線型馬達高階工具機；其後更乘勝追擊，持續推動業者聯盟合作，開啟高速高精切削加工新藍海。",
             order: 1,
             LanguageEnum: LanguageEnum.ZH_TW,
-            featureImage: "https://drive.google.com/uc?export=view&id=1J2pimyDypfGnGhUljHvPqwyI_6fkz5bg",
+            featureImage: "/assets/images/Area/P-5.jpg",
             gallery: [],
             exhibits: zhTWAreaNo5
         },
@@ -287,14 +280,7 @@ const guideInfoEn =  {
             description: `Stepping into the timeline of significant events that have accumulated over time, we observe a series of technological advancements that reflect the intertwined history of global environmental changes and Taiwan's industrial development. Throughout the years, we have witnessed how ITRI has consistently taken a macroscopic view to lead industrial trends and foster emerging technologies, promote technology diffusion, and create innovative milestones. \nWith a forward-looking vision towards the future, ITRI remains a pioneer and a crucial force in driving industrial upgrading and has authored numerous splendid chapters for Taiwan's industries.`,
             order: 1,
             LanguageEnum: LanguageEnum.ZH_TW,
-            featureImage: "/assets/images/Area/P-5.jpg",
-            gallery: [
-                {
-                    name: "area-1 img1",
-                    type: MediaTypeEnum.PHOTO,
-                    url: "/assets/images/Area/P-5.jpg"
-                }
-            ],
+            featureImage: "/assets/images/Area/P-B.jpg",
             exhibits: enAreaB
         },
         {
@@ -305,7 +291,7 @@ const guideInfoEn =  {
             description: `Taiwan's unique and comprehensive cluster of machinery industry plays a vital role in supporting Taiwan’s industrial output value, with machine tools as its primary product, since they are very competitive globally. In response to the needs of the machine tool manufacturers, ITRI entered Taichung's precision machinery industry cluster in 1995, introduced German technology, developed and launched Taiwan's first "high-speed cutting linear motor machine tool." In 2003, ITRI established the "Advanced Linear Tool Machine Industry R&D Alliance" to develop a series of high-end machine tools with linear motor technology. ITRI has since been actively promoting industry alliances and cooperation, opening up new opportunities for the high-speed and high-precision machining market.`,
             order: 1,
             LanguageEnum: LanguageEnum.ZH_TW,
-            featureImage: "https://drive.google.com/uc?export=view&id=1J2pimyDypfGnGhUljHvPqwyI_6fkz5bg",
+            featureImage: "/assets/images/Area/P-5.jpg",
             gallery: [],
             exhibits: enAreaNo5
         },

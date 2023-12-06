@@ -9,6 +9,7 @@ import "../../src/styles/color.css"
 import "../../src/styles/other.css"
 import "../../src/styles/sizing.css"
 import "../../src/styles/marquee.css"
+import "../../src/styles/u-animation.css"
 import { Provider } from 'react-redux';
 import store from '../../store';
 function App({ Component, pageProps }: AppProps) {

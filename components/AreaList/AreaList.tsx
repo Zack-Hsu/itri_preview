@@ -1,6 +1,8 @@
 import { useRouter } from "next/router"
 import { useTranslation } from 'next-i18next';
+import { useEffect, useState } from "react"
 import Link from "next/link";
+import Image from "next/image";
 
 
 interface props {
@@ -11,12 +13,15 @@ export default function AreaList(props: props) {
     const { locale } = useRouter()
     const { data } = props
     const { t, i18n } = useTranslation();
+    const [isImgOk, setIsImgOk] = useState<boolean>(false)
     return (
         <ul className="list-group list--group" style={{ maxWidth: "540px" }}>
-            {data.map((itm: any) => {
+            {data.map((itm: any, idx: number) => {
+                //${isImgOk ? "" : "place-holder-shimmer"}
                 return (
                     <li
-                        className="list-group-item radius-5px bg--secondary border--secondary p-0 mb-2 cursor-pointer"
+                        key={idx}
+                        className={`list-group-item radius-5px bg--secondary border--secondary p-0 mb-2 cursor-pointer `}
                         onClick={() => {
                             //i18n.changeLanguage(locale)
                             //location.href = `/FreeMode/area/${itm.alias}`
@@ -26,7 +31,16 @@ export default function AreaList(props: props) {
                             <div className="row align-items-center">
                                 <div className="col-auto">
                                     <div style={{ width: 60, height: 60 }}>
-                                        <img src={itm.featureImage || "/assets/images/test.png"} alt="" className="cover-parent" />
+                                        <img
+                                            src={itm.featureImage || "/assets/images/test.png"}
+                                            width={60}
+                                            height={60}
+                                            alt=""
+                                            className="cover-parent"
+                                            onLoad={() => {
+                                                setIsImgOk(true)
+                                            }}
+                                        />
                                     </div>
                                 </div>
                                 <div className="col-8" style={{ padding: '.5rem' }} >

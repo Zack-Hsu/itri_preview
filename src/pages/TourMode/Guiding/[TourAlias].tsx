@@ -214,30 +214,53 @@ export default function TourMode() {
                                 </> : null
                             }
                         </> :
-                        <div className="w-100">{/** 完成目前這個TourMode */}
-                            <h6 className="text-center text-20 ">{t("global.complete")}</h6>
-                            <h6 className="text-center text-20 white-space-pre mt-3">{activeTour?.tourIntro.title}</h6>
-                            <h6 className="text-center text-12 text--gray">{t("global.select_mode")}</h6>
-                            {guideInfo[locale as 'zh-TW' | 'en'].tourList.map((tour: TourType) => {
-                                let isComplete = false
-                                return (
-                                    <Link
-                                        className={`btn ${isComplete ? 'btn--primary' : 'btn--secondary'} w-100 mt-1 btn-height-60`}
-                                        href={`/${locale}/TourMode/${tour.tourIntro.alias}`}
-                                        onClick={() => {
-                                            let savedToLocalStorageTourMode: saveTourToLocalStorageType = {
-                                                activeTourId: tour.id,
-                                                actExhibitIdx: 0,
-                                                isComplete: false
-                                            }
-                                            localStorage[`TourMode-${tour.id}`] = JSON.stringify(savedToLocalStorageTourMode)
-                                        }}
-                                    >
-                                        {tour.tourIntro.linkText}
-                                    </Link>
-                                )
-                            })}
-                            <Link className="btn btn--primary w-100 mt-1 btn-height-60" href={`/${locale}/FreeMode/`}>{t("global.free_mode")}</Link>
+                        <div className="d-flex align-items-center justify-content-center" style={{ height: 'calc(100vh - 115px)' }}>{/** 完成目前這個TourMode */}
+                            <div className="w-100">
+                                <h6 className="text-center text-20 text--light">{t("global.complete")}</h6>
+                                <h6 className="text-center text-20 white-space-pre mt-3">{activeTour?.tourIntro.title}</h6>
+                                <h6 className="text-center text-12 text--gray">{t("global.select_mode")}</h6>
+                                {guideInfo[locale as 'zh-TW' | 'en'].tourList.map((tour: TourType) => {
+                                    if (tour.tourIntro.alias == TourAlias) return null
+                                    return (
+                                        <Link
+                                            className={`btn btn--primary w-100 mt-1 btn-height-60`}
+                                            href={`/${locale}/TourMode/${tour.tourIntro.alias}`}
+                                            onClick={() => {
+                                                let savedToLocalStorageTourMode: saveTourToLocalStorageType = {
+                                                    activeTourId: tour.id,
+                                                    actExhibitIdx: 0,
+                                                    isComplete: false
+                                                }
+                                                localStorage[`TourMode-${tour.id}`] = JSON.stringify(savedToLocalStorageTourMode)
+                                            }}
+                                        >
+                                            {tour.tourIntro.linkText}
+                                        </Link>
+                                    )
+                                })}
+                                <Link className="btn btn--primary w-100 mt-2 btn-height-60" href={`/${locale}/FreeMode/`}>{t("global.free_mode")}</Link>
+                                <small className="text-14 mt-3 mb-3 text-center" style={{ color: "#C4C4C4" }}>{t("one_more_time")}</small>
+                                {guideInfo[locale as 'zh-TW' | 'en'].tourList.map((tour: TourType) => {
+                                    if (tour.tourIntro.alias == TourAlias) {
+                                        return (
+                                            <Link
+                                                className={`btn btn--secondary w-100 mt-1 btn-height-60`}
+                                                href={`/${locale}/TourMode/${tour.tourIntro.alias}`}
+                                                onClick={() => {
+                                                    let savedToLocalStorageTourMode: saveTourToLocalStorageType = {
+                                                        activeTourId: tour.id,
+                                                        actExhibitIdx: 0,
+                                                        isComplete: false
+                                                    }
+                                                    localStorage[`TourMode-${tour.id}`] = JSON.stringify(savedToLocalStorageTourMode)
+                                                }}
+                                            >
+                                                {tour.tourIntro.linkText}
+                                            </Link>
+                                        )
+                                    }
+                                })}
+                            </div>
                         </div>
             }
         </TourTemplate>
