@@ -19,7 +19,7 @@ export default [
   },
   {
     unit: "單元1、點燃：護國的矽金─半導體產業",
-    map_no: "",
+    map_no: "map02",
     subtitle: "在地扎根",
     title: "臺灣第一座六吋超大型積體電路(VLSI)實驗工廠動工，\n1987年衍生成立「台灣積體電路製造公司(台積電)」",
     audioFileName: "1-3",

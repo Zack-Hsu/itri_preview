@@ -44,7 +44,7 @@ export default function AreaList(props: props) {
                                     </div>
                                 </div>
                                 <div className="col-8" style={{ padding: '.5rem' }} >
-                                    <h6 className="text-15 ellipsis-two-line">{itm.title}</h6>
+                                    <h6 className="text-15 ellipsis-two-line mb-0">{itm.title}</h6>
                                 </div>
                             </div>
                         </Link>

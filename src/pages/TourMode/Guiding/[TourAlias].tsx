@@ -35,7 +35,7 @@ export default function TourMode() {
     const [actExhibit, setActExhibit] = useState<TourDataType>()
     const [actTab, setActTab] = useState<string>("detail")
     const [countDown, setCountDown] = useState(30)
-
+    const [isDomLoad, setIsDomLoad] = useState(false)
     /** 前往下個展點 */
     const nextExhibit = () => {
         if (activeTour) {
@@ -97,6 +97,7 @@ export default function TourMode() {
         } else {
             setActExhibit(actTour?.tourData[actExhibitIdx]);
         }
+
     }, [])
     return (
         <TourTemplate>
@@ -111,35 +112,57 @@ export default function TourMode() {
             {
                 isShowGuideList ?
                     <div id="tour-mode-list">
-                        <ul className="list-group list--group" style={{ maxWidth: "540px" }}>
+                        <ul className="list-group list--group p-3" style={{ maxWidth: "540px" }}>
                             {guideInfo[locale as "zh-TW" | "en"].tourList.map((tour: TourType) => {
                                 if (tour.tourIntro.alias == TourAlias) {
+                                    let units: string[] = []
+                                    let ids: number[] = []
+                                    tour.tourData.map((data: TourDataType, idx: number) => {
+                                        if (units.indexOf(data.unit) == -1) {
+                                            units.push(data.unit)
+                                            ids.push(idx)
+                                        }
+                                    })
                                     return tour.tourData.map((data: TourDataType, idx: number) => {
                                         return (
-                                            <li className={`list-group-item ${idx == actExhibitIdx ? "bg--primary" : "bg--secondary"} border--secondary mb-1`} style={{ padding: '0 .25rem' }}>
-                                                <a className="row align-items-center text-decoration-none text--light pd-1"
-                                                    onClick={() => {
-                                                        setActExhibitIdx(idx);
-                                                        (document.querySelector("#tab-detail") as HTMLElement).click()
-                                                    }}>
-                                                    <div className="col-3 d-flex align-items-center justify-content-center">
-                                                        <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
-                                                            <Image
-                                                                src={`/assets/images/TourMode/${TourAlias}/${data?.featureImageFile}.png`}
-                                                                alt=""
-                                                                className="cover-parent border-radius-5"
-                                                                width={55}
-                                                                height={55}
-                                                                loading="lazy"
-                                                            />
+                                            <>
+                                                {ids.includes(idx) ?
+                                                    <h6 className="text-16 text--light list-unit mt-2" style={{ padding: "0 1rem" }}>{data.unit}</h6>
+                                                    : null
+                                                }
+                                                <li className={`list-group-item ${idx == actExhibitIdx ? "bg--primary" : "bg--body-dark"} border--secondary border-unset border-radius-5 mb-1`} >
+                                                    <a className="row align-items-center text-decoration-none text--light"
+                                                        onClick={() => {
+                                                            setActExhibitIdx(idx);
+                                                            (document.querySelector("#tab-detail") as HTMLElement).click()
+                                                        }}>
+                                                        <div className="col-3 d-flex align-items-center justify-content-center">
+                                                            <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
+                                                                <Image
+                                                                    src={`/assets/images/TourMode/${TourAlias}/${data?.featureImageFile}.png`}
+                                                                    alt=""
+                                                                    className="cover-parent border-radius-5"
+                                                                    width={55}
+                                                                    height={55}
+                                                                    loading="lazy"
+                                                                />
+                                                            </div>
                                                         </div>
-                                                    </div>
-                                                    <div className="col p-1">
-                                                        <h6 className="text-12">{data.subtitle}</h6>
-                                                        <h5 className="text-14">{data.title}</h5>
-                                                    </div>
-                                                </a>
-                                            </li>
+                                                        {
+                                                            idx == actExhibitIdx ?
+                                                                <div className="col p-1">
+                                                                    <h6 className="text-12 ellipsis-two-line">{data.subtitle}</h6>
+                                                                    <h5 className="text-14 ellipsis-two-line">{data.title}</h5>
+                                                                </div> :
+                                                                <div className="col p-1">
+                                                                    <h6 className="text-12 ellipsis-two-line text--dark-gray">{data.subtitle}</h6>
+                                                                    <h5 className="text-14 ellipsis-two-line text--dark-gray">{data.title}</h5>
+                                                                </div>
+
+                                                        }
+                                                    </a>
+                                                </li>
+                                            </>
                                         )
                                     })
                                 }
@@ -176,12 +199,14 @@ export default function TourMode() {
                     (activeTour && actExhibitIdx < activeTour?.tourData.length) ? //顯示播放內容
                         <>
                             {actExhibit?.featureImageFile ?
-                                <div className="w-100 text-center d-flex align-items-center justify-content-center" style={{ height: 325 }}>
-                                    <img
-                                        src={`/assets/images/TourMode/${TourAlias}/${actExhibit?.featureImageFile}.png`}
-                                        alt=""
-                                        className="exhibit-feature-img"
-                                    />
+                                <div className="w-100 text-center d-flex align-items-center justify-content-center" >
+                                    <div style={{ height: 325, width: 325 }}>
+                                        <img
+                                            src={`/assets/images/TourMode/${TourAlias}/${actExhibit?.featureImageFile}.png`}
+                                            alt=""
+                                            className="exhibit-feature-img"
+                                        />
+                                    </div>
                                 </div> : null
                             }
                             {
@@ -189,16 +214,19 @@ export default function TourMode() {
                                     <div className="row align-items-center">
                                         <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />
                                         <div className="col">
-                                            <h4 className="text-center mt-3 text-20">{actExhibit?.title}</h4>
-                                            {/**<h6 className="text-center">{actArea.title}</h6>*/}
+                                            <h4 className="text-center mt-3 text-20 marquee">{actExhibit?.title}</h4>
                                             <h6 className="text-center text-12">{actExhibit.subtitle}</h6>
                                         </div>
                                         <img src="/assets/images/icon/next.svg" alt="" style={{ width: 75, height: "auto" }} onClick={nextExhibit} />
                                     </div>
                                     :
                                     <div className="w-100">
-                                        <h4 className="text-center mt-3 text-20">{actExhibit?.title}</h4>
-                                        {/**<h6 className="text-center">{actArea.title}</h6>*/}
+                                        <div style={{ maxWidth: 325, overflow: "hidden", position: "relative", margin: "0px auto" }}>
+                                            <div className="d-inline-flex">
+                                                <h4 className="text-center mt-3 text-20 marquee">{actExhibit?.title}</h4>
+                                                <h4 className="text-center mt-3 text-20 marquee ml-3">{actExhibit?.title}</h4>
+                                            </div>
+                                        </div>
                                         <h6 className="text-center text-12">{actExhibit?.subtitle}</h6>
                                     </div>
                             }

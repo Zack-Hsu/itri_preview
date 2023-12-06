@@ -34,6 +34,10 @@
     margin-right: 3rem;
 }
 
+.mb-0 {
+    margin-bottom: 0px;
+}
+
 /** Padding **/
 .pd-0 {
     padding: 0px !important;
@@ -73,6 +77,11 @@
 
 .pr-3 {
     padding-right: 3rem;
+}
+
+.p-side-1_5 {
+    padding-right: 1.5rem;
+    padding-left: 1.5rem;
 }
 
 /** Border Radius */
