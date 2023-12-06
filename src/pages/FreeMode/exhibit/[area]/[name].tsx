@@ -72,7 +72,7 @@ export default function Area() {
         if (standByExhibit) {
             dispatch(setActiveExhibitAlias(standByExhibit?.alias))
             dispatch(setActiveArea(area))
-            location.href = `/FreeMode/exhibit/${area}/${standByExhibit.alias}`
+            location.href = `/${locale}/FreeMode/exhibit/${area}/${standByExhibit.alias}`
         }
     }, [standByExhibit])
     /** 儲存當前點位 */
@@ -133,7 +133,7 @@ export default function Area() {
                 <>
                     <MusicPlayer
                         src={`/assets/audios/40min-tour-${locale}/${actExhibit.audioFileName}.mp3`}
-                        prevExhibit={() => { alert(); prevExhibit() }}
+                        prevExhibit={() => { prevExhibit() }}
                         nextExhibit={() => { nextExhibit() }}
                     />
                 </> : null
