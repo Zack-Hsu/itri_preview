@@ -31,9 +31,11 @@ function App({ Component, pageProps }: AppProps) {
       document.removeEventListener("touchmove", touchMove)
     }
   }, [])
-  return <Provider store={store}>
-    <Component {...pageProps} />
-  </Provider>
+  return (
+    <Provider store={store}>
+      <Component {...pageProps} />
+    </Provider>
+  )
 }
 
 

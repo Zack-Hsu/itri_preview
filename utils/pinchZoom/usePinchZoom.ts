@@ -37,6 +37,5 @@ export default function usePinchZoom(cssSelector:string='.pinchable',callback=()
         myDiv.addEventListener("touchstart", handleTouchStart);
         myDiv.addEventListener("touchmove", handleTouchMove);
         myDiv.addEventListener("touchend", handleTouchEnd);
-        //myDiv.addEventListener("on")
         callback()
 }
