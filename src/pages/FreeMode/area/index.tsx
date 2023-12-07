@@ -7,7 +7,7 @@ import { useTranslation } from "next-i18next";
 import AreaList from "../../../../components/AreaList/AreaList";
 import { useEffect } from "react";
 import Draggable from "react-draggable";
-import usePinchZoom from "../../../../utils/usePinchZoom";
+import usePinchZoom from "../../../../utils/pinchZoom/usePinchZoom";
 
 export default function Area() {
     const router = useRouter();

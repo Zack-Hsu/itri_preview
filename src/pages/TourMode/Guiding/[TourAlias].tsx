@@ -18,7 +18,8 @@ import PlayList from "../../../../components/PlayList/PlayList";
 import Image from "next/image";
 import useLocalStorage from "../../../../utils/localStorage/useLocalStorage";
 import Draggable from "react-draggable";
-import usePinchZoom from "../../../../utils/usePinchZoom";
+import usePinchZoom from "../../../../utils/pinchZoom/usePinchZoom";
+import removePinchZoomEventListener from "../../../../utils/pinchZoom/removePinchZoomEventListener";
 
 type saveTourToLocalStorageType = {
     activeTourId?: number;
@@ -55,6 +56,8 @@ export default function TourMode() {
     /** 當展點切換時 */
     useEffect(() => {
         if (activeTour) {
+            //removePinchZoomEventListener(".pinchable")
+            //usePinchZoom(".pinchable")
             setTimeout(() => {
                 setIsShowAreaPosition(false)
             }, 30 * 1000);

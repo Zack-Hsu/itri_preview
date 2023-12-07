@@ -1,11 +1,13 @@
-export default function usePinchZoom(cssSelector:string='.pinchable',callback=()=>{}){
+export default function removePinchZoomEventListener(cssSelector=".pinchable"){
     let fullMap = document.querySelector(cssSelector) as HTMLElement;
+    if(!fullMap) return 
         fullMap.style.scale = "1";
         let initialDistance = 0;
         let currentScale = 1;
         let lastScale = 1;
         const myDiv = fullMap;
-        function getDistance(touches: any) {
+        if(!myDiv) return 
+        const getDistance =(touches: any) =>{
             const [touch1, touch2] = touches;
             const x1 = touch1.clientX;
             const y1 = touch1.clientY;
@@ -14,14 +16,14 @@ export default function usePinchZoom(cssSelector:string='.pinchable',callback=()
             return Math.sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2);
         }
 
-        function handleTouchStart(e: any) {
+        const handleTouchStart =(e: any) =>{
             if (e.touches.length === 2) {
                 initialDistance = getDistance(e.touches);
                 lastScale = currentScale;
             }
         }
 
-        function handleTouchMove(e: any) {
+        const handleTouchMove = (e: any) =>{
             if (e.touches.length === 2) {
                 const currentDistance = getDistance(e.touches);
                 const scale = currentDistance / initialDistance;
@@ -30,12 +32,10 @@ export default function usePinchZoom(cssSelector:string='.pinchable',callback=()
             }
         }
 
-        function handleTouchEnd() {
+        const handleTouchEnd = () =>{
             initialDistance = 0;
         }
-        myDiv.addEventListener("touchstart", handleTouchStart);
-        myDiv.addEventListener("touchmove", handleTouchMove);
-        myDiv.addEventListener("touchend", handleTouchEnd);
-        //myDiv.addEventListener("on")
-        callback()
+        myDiv.removeEventListener("touchstart", handleTouchStart);
+        myDiv.removeEventListener("touchmove", handleTouchMove);
+        myDiv.removeEventListener("touchend", handleTouchEnd);
 }
