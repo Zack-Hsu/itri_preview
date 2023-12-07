@@ -21,8 +21,8 @@ export default function Home() {
   const { t } = useTranslation(["content-home", "language"])
   return (
     <NoTopTabTemplate >
-      <h3 className='text-center text-22 text--bold'>{t("title")}</h3>
-      <h6 className='text-center text-16 text--subtitle-gray'>{t("subtitle")}</h6>
+      <h3 className='text-center text-22 text--bold white-space-pre'>{t("title")}</h3>
+      <h6 className='text-center text-16 text--subtitle-gray white-space-pre'>{t("subtitle")}</h6>
       <br />
       <div className="w-100 text-center">
         <small className='text--dark-gray'>{t("select-language")}</small>

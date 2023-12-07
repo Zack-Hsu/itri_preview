@@ -42,15 +42,6 @@ export default function ExhibitSearchBar() {
     const [allExhibits, setAllExhibits] = useState<ResExhibitType[]>()
     const [resultExhibits, setResultExhibits] = useState<ResExhibitType[]>([])
     useEffect(() => {
-        /*
-        let exhibits: exhibitType[] = []
-        guideInfo[locale as "zh-TW" | "en"].expoAreas.map((area: exportAreaType) => {
-            if (area.exhibits?.length != 0) {
-                area.exhibits?.map((exhibit: exhibitType) => {
-                    exhibits.push(exhibit)
-                })
-            }
-        })*/
         let resExhibits: ResExhibitType[] = []
         allExhibits?.map((exhibit: ResExhibitType) => {
             if (exhibit.title.toLocaleLowerCase().indexOf(searchText.toLocaleLowerCase()) > -1) {
@@ -75,7 +66,7 @@ export default function ExhibitSearchBar() {
         <>
             {(isSearch) ?
                 <>
-                    <div id="search-res-bg"></div>
+                    <div id="search-res-bg" onClick={() => { setIsSearch(false) }}></div>
                     <div id='search-result' className='bg--body-dark p-3 animate__animated animate__slideInUp'>
                         <div className="row align-items-center mt-1">
                             <div className="col-8">
@@ -103,7 +94,7 @@ export default function ExhibitSearchBar() {
                 null
             }
             {!isSearch ?
-                <div className="col-12 bg--primary d-flex justify-content-center align-items-center" style={{ position: "fixed", bottom: "0px", height: 60 }} >
+                <div className="col-12 bg--primary d-flex justify-content-center align-items-center animate__animated animate__fadeInUp" style={{ position: "fixed", bottom: "0px", height: 60 }} >
                     <div className="col-auto text-14 text--bold" onClick={() => { setIsSearch(true) }}>
                         <img src="/assets/images/icon/search.svg" alt="" style={{ width: 15, height: 15, marginRight: 5 }} />
                         {t("search_exhibit")}

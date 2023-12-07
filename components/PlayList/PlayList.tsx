@@ -37,7 +37,7 @@ export default function PlayList(props: props) {
                                 <div className="col-3 d-flex align-items-center justify-content-center">
                                     <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
                                         <Image
-                                            src={`/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png`}
+                                            src={itm.featureImageFile != "-" ? `/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png` : "/assets/images/no-img.png"}
                                             width={55}
                                             height={55}
                                             fill={false}

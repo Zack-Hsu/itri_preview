@@ -58,9 +58,9 @@ export default function TourMode() {
         if (activeTour) {
             //removePinchZoomEventListener(".pinchable")
             //usePinchZoom(".pinchable")
-            setTimeout(() => {
-                setIsShowAreaPosition(false)
-            }, 30 * 1000);
+            const showAreaPos = () => { setIsShowAreaPosition(false); clearTimeout(setup) }
+            let setup = setTimeout(showAreaPos, 30 * 1000);
+
             setActExhibit(activeTour?.tourData[actExhibitIdx]);
             setIsShowAreaPosition(true)
             let saveTourToLocalStorage: saveTourToLocalStorageType = { activeTourId: activeTour?.id, actExhibitIdx: actExhibitIdx, isComplete: false }
@@ -115,7 +115,7 @@ export default function TourMode() {
             {/** 判斷使否開啟導覽清單 */}
             {
                 isShowGuideList ?
-                    <div id="tour-mode-list">
+                    <div id="tour-mode-list" style={locale == 'en' ? { top: "135px" } : {}}>
                         <ul className="list-group list--group p-3" style={{ maxWidth: "540px" }}>
                             {guideInfo[locale as "zh-TW" | "en"].tourList.map((tour: TourType) => {
                                 if (tour.tourIntro.alias == TourAlias) {
@@ -142,14 +142,24 @@ export default function TourMode() {
                                                         }}>
                                                         <div className="col-3 d-flex align-items-center justify-content-center">
                                                             <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
-                                                                <Image
-                                                                    src={`/assets/images/TourMode/${TourAlias}/${data?.featureImageFile}.png`}
-                                                                    alt=""
-                                                                    className="cover-parent border-radius-5"
-                                                                    width={55}
-                                                                    height={55}
-                                                                    loading="lazy"
-                                                                />
+                                                                {data.featureImageFile != "" ?
+                                                                    <Image
+                                                                        src={`/assets/images/TourMode/${TourAlias}/${data?.featureImageFile}.png`}
+                                                                        alt=""
+                                                                        className="cover-parent border-radius-5"
+                                                                        width={55}
+                                                                        height={55}
+                                                                        loading="lazy"
+                                                                    /> :
+                                                                    <Image
+                                                                        src={`/assets/images/no-img.png`}
+                                                                        alt=""
+                                                                        className="cover-parent border-radius-5"
+                                                                        width={55}
+                                                                        height={55}
+                                                                        loading="lazy"
+                                                                    />
+                                                                }
                                                             </div>
                                                         </div>
                                                         {
@@ -175,11 +185,11 @@ export default function TourMode() {
                     </div>
                     : null
             }
-            {/*** 顯示播放內容 */}
+            {/*** 播放內容 or 導覽地圖 */}
             {
                 isShowAreaPosition && activeTour && (actExhibitIdx < activeTour?.tourData.length) ?// 打開導覽地圖
                     (
-                        <div className="d-flex align-items-center" style={{ height: 'calc(100vh - 115px)' }}>
+                        <div className="d-flex align-items-center animate__animated animate__flipInY" style={{ height: 'calc(100vh - 115px)' }}>
                             <div className="w-100 mt-3 text-center">
                                 <h4 className="text-20">
                                     {t("move_to_area")}
@@ -188,6 +198,9 @@ export default function TourMode() {
 
                                 <h6 className="text-16 text--gray mt-1">{actExhibit?.subtitle}</h6>
                                 <div className="overflow-hidden d-flex justify-content-center" style={{ width: "100vw", margin: "0 -1rem" }} >
+                                    <img src={`/assets/images/TourMode/${TourAlias}/area_no/${actExhibit?.map_no}.png`} alt="" className="img-fluid" />
+                                    {/**
+                                     * 
                                     <Draggable>
                                         <div
                                             key={actExhibitIdx}
@@ -201,20 +214,25 @@ export default function TourMode() {
                                             }}
                                         />
                                     </Draggable>
+                                     */}
                                 </div>
-                                <h6 className="text-14 mt-1">{t("pinch_to_zoom")}</h6>
+                                <h6 className="text-14 mt-3">{t("pinch_to_zoom")}</h6>
                                 <h6 className="text-14 text-center mt-3">
                                     <small id="countdown">{countDown}</small>
                                     {t("countdown_notice")}
                                 </h6>
-                                <button className="btn btn--primary col-12 d-flex align-items-center justify-content-center" style={{ height: 60 }} onClick={() => { setIsShowAreaPosition(false) }}>我已經到達</button>
+                                <button className="btn btn--primary col-12 d-flex align-items-center justify-content-center" style={{ height: 60 }} onClick={() => { setIsShowAreaPosition(false) }}>{t("arrived")}</button>
                             </div>
                         </div>
                     )
                     :
                     (activeTour && actExhibitIdx < activeTour?.tourData.length) ? //顯示播放內容
-                        <>
-                            {actExhibit?.featureImageFile ?
+                        <div className="animate__animated animate__flipInY">
+                            <h6 className="text-14 pl-1 mb-3" onClick={() => { setIsShowAreaPosition(true) }}>
+                                <img src="/assets/images/icon/Arrow-Left.svg" alt="" width={16} height={16} className="mr-1" />
+                                {t("back_to_map")}
+                            </h6>
+                            {actExhibit?.featureImageFile != "" ?
                                 <div className="w-100 text-center d-flex align-items-center justify-content-center" >
                                     <div style={{ height: 325, width: 325 }}>
                                         <img
@@ -223,7 +241,16 @@ export default function TourMode() {
                                             className="exhibit-feature-img"
                                         />
                                     </div>
-                                </div> : null
+                                </div> :
+                                <div className="w-100 text-center d-flex align-items-center justify-content-center" >
+                                    <div style={{ height: 325, width: 325 }}>
+                                        <img
+                                            src={`/assets/images/no-img.png`}
+                                            alt=""
+                                            className="exhibit-feature-img"
+                                        />
+                                    </div>
+                                </div>
                             }
                             {
                                 actExhibit?.audioFileName == "" ?
@@ -257,7 +284,7 @@ export default function TourMode() {
                                     />
                                 </> : null
                             }
-                        </> :
+                        </div> :
                         <div className="d-flex align-items-center justify-content-center" style={{ height: 'calc(100vh - 115px)' }}>{/** 完成目前這個TourMode */}
                             <div className="w-100">
                                 <h6 className="text-center text-20 text--light">{t("global.complete")}</h6>

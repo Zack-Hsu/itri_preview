@@ -14,7 +14,7 @@ export default function Navigation() {
                         <img src="/assets/images/icon/home.svg" alt="" />
                     </Link>
                 </div>
-                <div className="col-8 text-center text-light" >{t("project-name")}</div>
+                <div className="col-8 text-center text-light white-space-pre" >{t("project-name")}</div>
                 <div className="col d-flex justify-content-center">
                     <div className="dropdown" onClick={() => { }}>
                         <div className="dropdown-target">

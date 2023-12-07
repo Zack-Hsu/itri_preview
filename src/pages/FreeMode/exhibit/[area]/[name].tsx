@@ -82,10 +82,7 @@ export default function Area() {
     }, [])
     return (
         <BaseTemplate>
-            {actExhibit.gallery ?
-                <Carousel carouselItems={actExhibit.gallery} /> : null
-            }
-            {actExhibit.featureImageFile ?
+            {actExhibit.featureImageFile != "-" ?
                 <div
                     className="w-100 text-center d-flex align-items-center justify-content-center"
                     style={{
@@ -103,7 +100,24 @@ export default function Area() {
 
                         />
                     </div>
-                </div> : null
+                </div> : <div
+                    className="w-100 text-center d-flex align-items-center justify-content-center"
+                    style={{
+                        height: 325
+                    }}
+                >
+                    <div style={{ width: 325, height: 325 }}>
+                        <img
+                            src={`/assets/images/no-img.png`}
+                            alt=""
+                            className="exhibit-feature-img"
+                            onError={(e) => {
+                                e.currentTarget.remove()
+                            }}
+
+                        />
+                    </div>
+                </div>
             }
             {actExhibit.audioFileName == "" ? <div className="row align-items-center">
                 <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />

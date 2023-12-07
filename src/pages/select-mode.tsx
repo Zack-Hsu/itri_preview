@@ -26,8 +26,8 @@ export default function Home() {
     let tourList = useTourGuide()
     return (
         <NoTopTabTemplate >
-            <h3 className='text-center text-22 text--bold'>{t("title")}</h3>
-            <h6 className='text-center text-16 text--subtitle-gray'>{t("subtitle")}</h6>
+            <h3 className='text-center text-22 text--bold white-space-pre'>{t("title")}</h3>
+            <h6 className='text-center text-16 text--subtitle-gray white-space-pre'>{t("subtitle")}</h6>
             <br />
             <div className="w-100 text-center mb-1">
                 <small className='text--dark-gray'>{t("select-guide-mode")}</small>

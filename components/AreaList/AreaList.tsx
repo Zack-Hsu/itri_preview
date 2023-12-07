@@ -26,6 +26,7 @@ export default function AreaList(props: props) {
                             //i18n.changeLanguage(locale)
                             //location.href = `/FreeMode/area/${itm.alias}`
                         }}
+                        style={{ height: 60 }}
                     >
                         <Link className="col-12 text-light text-decoration-none" href={`/${locale}/FreeMode/area/${itm.alias}`}>
                             <div className="row align-items-center">

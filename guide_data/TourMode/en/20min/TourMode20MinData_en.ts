@@ -1,6 +1,6 @@
 export default [
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 – Burgeoning – The Guardian of Taiwan – Semiconductor Industry",
     map_no: "map01",
     subtitle: "The Beginning of a Miracle",
     title: "ITRI sent representatives to receive training at RCA in the US",
@@ -9,7 +9,7 @@ export default [
     featureImageFile: "1-1"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 – Burgeoning – The Guardian of Taiwan – Semiconductor Industry",
     map_no: "map02",
     subtitle: "Rooted in the Local Enterprises",
     title: "Establishment of \"UMC\", Taiwan's first semiconductor company",
@@ -18,7 +18,7 @@ export default [
     featureImageFile: "1-2"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 – Burgeoning – The Guardian of Taiwan – Semiconductor Industry",
     map_no: "map02",
     subtitle: "Rooted in the Local Enterprises",
     title: "Groundbreaking ceremony of Taiwan's first 6” large-scale VLSI experimental plant  and spun off  \"TSMC\"",
@@ -27,7 +27,7 @@ export default [
     featureImageFile: "1-3"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "Section 2 - Sounding: - Digital Horn - ICT Industry",
     map_no: "map03",
     subtitle: "Hearing the Call of Technology",
     title: "Taiwan's first personal computer, the IBM PC/XT-compatible PC",
@@ -36,7 +36,7 @@ export default [
     featureImageFile: "2-1"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "Section 2 - Sounding: - Digital Horn - ICT Industry",
     map_no: "map17",
     subtitle: "Hearing the Call of Technology",
     title: "Domestically-produced notebook computer",
@@ -45,7 +45,7 @@ export default [
     featureImageFile: "2-2"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "Section 2 - Sounding: - Digital Horn - ICT Industry",
     map_no: "map04",
     subtitle: "The Desire for Connection",
     title: "10 Mbps Ethernet Switch",
@@ -54,7 +54,7 @@ export default [
     featureImageFile: "2-3"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "Section 3 - Transforming: Key to Materialization - Material and Chemical Industry",
     map_no: "map05",
     subtitle: "Combining Flexible and Rigid PCB to Co-create Value ",
     title: "2-layer flexible copper clad laminate ",
@@ -63,7 +63,7 @@ export default [
     featureImageFile: "3-1"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "Section 3 - Transforming: Key to Materialization - Material and Chemical Industry",
     map_no: "map06",
     subtitle: "Lighter than Aluminum, Stronger than Steel",
     title: "Bicycle frame created using Giant’s TCR carbon fiber composite materials",
@@ -72,7 +72,7 @@ export default [
     featureImageFile: "3-2"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "Section 3 - Transforming: Key to Materialization - Material and Chemical IndustrySection 3 - Transforming",
     map_no: "map07",
     subtitle: "Softer and More Flexible than Genuine Leather",
     title: "Ultra-fine fiber synthetic leather football shoe manufactured by San Fang Chemical Industry CO., LTD",
@@ -81,7 +81,7 @@ export default [
     featureImageFile: "3-3"
   },
   {
-    unit: "單元4、驅動：世紀的引擎─車輛產業",
+    unit: "Section 4 - Driving: Engine of the Century - Automobile Industry",
     map_no: "map08",
     subtitle: "4. Driving: Engine of the Century - Automobile Industry",
     title: "Overview",
@@ -90,16 +90,16 @@ export default [
     featureImageFile: "4-1"
   },
   {
-    unit: "單元B：締造：時代的印記",
+    unit: "Zone D Reforming:  Way of Excellence",
     map_no: "map09",
     subtitle: "B.  Creating: Imprint of the Times",
     title: "Overview",
     audioFileName: "B-1",
-    description: "Zone B - Creating: Imprint of the Times\nIn Creating:  Imprint of the Times, the exhibition platform uses multimedia and digital images with a wave motif to present a timeline of the eras flowing forward as the spatial axis, which runs through the global environment, Taiwan's industrial development, and ITRI's role as an innovator. The platform displays a chronicle of significant industrial events and milestones from 1970 to the present day, divided into five decades. \n\tFor instance, in the 1970s, the top of the central axis contains a 3D printed model of the United Nations flag. This feature is intended is to convey that Taiwan faced a series of severe international challenges at that time after its withdrawal from the United Nations. The then-Minister of Economic Affairs, Sun Yun-suan, felt that a change was needed. His concerted efforts culminated in the establishment of ITRI in 1973. In the digital image corresponding to the 3D printed model of ITRI in the lower right corner, we can see the Industrial Technology Research Institute Establishment Act by the order of the President. Moving forward, we can see a 3D printed model of oil drilling, which represents the first global oil crisis. In 1974, in response to the economic recession caused by the oil crisis, the Taiwanese government, led by then-Premier Chiang Ching-kuo, proposed ten major infrastructure projects to accelerate economic development. On the platform, we can see a 3D printed model of National Highway No. 1. At this time, ITRI also shouldered the heavy responsibility of driving the transformation and upgrading of Taiwan's industries. In 1976, ITRI successfully signed a technology transfer agreement with RCA Corporation of the U.S. On the platform, we can view a 3D model of the signed agreement. In the glass display cabinet below, we can also see relevant artifacts from the semiconductor industry of the 1970s.",
+    description: "Zone D Reforming:  Way of Excellence\nIn Creating:  Imprint of the Times, the exhibition platform uses multimedia and digital images with a wave motif to present a timeline of the eras flowing forward as the spatial axis, which runs through the global environment, Taiwan's industrial development, and ITRI's role as an innovator. The platform displays a chronicle of significant industrial events and milestones from 1970 to the present day, divided into five decades. \n\tFor instance, in the 1970s, the top of the central axis contains a 3D printed model of the United Nations flag. This feature is intended is to convey that Taiwan faced a series of severe international challenges at that time after its withdrawal from the United Nations. The then-Minister of Economic Affairs, Sun Yun-suan, felt that a change was needed. His concerted efforts culminated in the establishment of ITRI in 1973. In the digital image corresponding to the 3D printed model of ITRI in the lower right corner, we can see the Industrial Technology Research Institute Establishment Act by the order of the President. Moving forward, we can see a 3D printed model of oil drilling, which represents the first global oil crisis. In 1974, in response to the economic recession caused by the oil crisis, the Taiwanese government, led by then-Premier Chiang Ching-kuo, proposed ten major infrastructure projects to accelerate economic development. On the platform, we can see a 3D printed model of National Highway No. 1. At this time, ITRI also shouldered the heavy responsibility of driving the transformation and upgrading of Taiwan's industries. In 1976, ITRI successfully signed a technology transfer agreement with RCA Corporation of the U.S. On the platform, we can view a 3D model of the signed agreement. In the glass display cabinet below, we can also see relevant artifacts from the semiconductor industry of the 1970s.",
     featureImageFile: "B-1"
   },
   {
-    unit: "單元5、串連：黑手的聚落─精密機械產業",
+    unit: "Section 5 - Connecting: Cluster of Machine Tools - Precision Machinery Industry",
     map_no: "map10",
     subtitle: "Tying Invisible Links",
     title: "Linear motor drive high-speed machining center miniature model",
@@ -108,7 +108,7 @@ export default [
     featureImageFile: "5-1"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "Section 6 - Guarding: Health of People - Biomedical Industry ",
     map_no: "map11",
     subtitle: "How can we detect health problems?",
     title: "iPMx Molecular Rapid Test System",
@@ -117,7 +117,7 @@ export default [
     featureImageFile: "6-1"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "Section 6 - Guarding: Health of People - Biomedical Industry ",
     map_no: "map12",
     subtitle: "How can we heal the body?",
     title: "Integrated Ophthalmic Technologies for Glaucoma and Age-Related Macular Degeneration",
@@ -126,7 +126,7 @@ export default [
     featureImageFile: ""
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "Section 7 Sustainability: Philosophy of Coexistence - Sustainable Industry",
     map_no: "map13",
     subtitle: "Energy Borrowed from Nature",
     title: "Tunnel oxide passivated contact (TOPCon) solar cells",
@@ -135,7 +135,7 @@ export default [
     featureImageFile: "7-1"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "Section 7 Sustainability: Philosophy of Coexistence - Sustainable Industry",
     map_no: "map14",
     subtitle: "The Necessity of Making Manufacturing Clean",
     title: "High-efficiency Calcium Looping Technology",
@@ -144,7 +144,7 @@ export default [
     featureImageFile: "7-2"
   },
   {
-    unit: "單元C、共創：產業的群山",
+    unit: "Zone C - Co-creation: Leaders in Their Industries",
     map_no: "map15",
     subtitle: "C. Co-creation: Leaders in Their Industries",
     title: "Overview",
@@ -153,7 +153,7 @@ export default [
     featureImageFile: "C-1"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "Zone D - Reforming - Way of Excellence",
     map_no: "map16",
     subtitle: "D. Reforming - Way of Excellence",
     title: "Overview",

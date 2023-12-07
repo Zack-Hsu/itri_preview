@@ -1,6 +1,6 @@
 export default [
   {
-    unit: "A洞見：先鋒的視野",
+    unit: "Zone A    Insight",
     map_no: "map1",
     subtitle: " A    Insight: Vision of Vanguards",
     title: "Overview",
@@ -9,7 +9,7 @@ export default [
     featureImageFile: "A-1"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 Burgeoning - The Guardian of Taiwan - Semiconductor Industry",
     map_no: "map2",
     subtitle: "Creating History over Breakfast",
     title: "Overview",
@@ -18,7 +18,7 @@ export default [
     featureImageFile: "1-1"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 Burgeoning - The Guardian of Taiwan - Semiconductor Industry",
     map_no: "map2",
     subtitle: "Creating History over Breakfast",
     title: "The starting point of the semiconductor industry: the miniature model of the 7-person breakfast meeting",
@@ -27,7 +27,7 @@ export default [
     featureImageFile: "1-2"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 Burgeoning - The Guardian of Taiwan - Semiconductor Industry",
     map_no: "map3",
     subtitle: "The Beginning of a Miracle",
     title: "ITRI sent representatives to receive training at RCA in the USA",
@@ -36,7 +36,7 @@ export default [
     featureImageFile: "1-3"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 Burgeoning - The Guardian of Taiwan - Semiconductor Industry",
     map_no: "map3",
     subtitle: "The Beginning of a Miracle",
     title: "Taiwan's first commercial IC-based electronic watch",
@@ -45,7 +45,7 @@ export default [
     featureImageFile: "1-4"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 Burgeoning - The Guardian of Taiwan - Semiconductor Industry",
     map_no: "map4",
     subtitle: "Rooted in the Local Enterprises",
     title: "Establishment of \"UMC\", Taiwan's first semiconductor company ",
@@ -54,7 +54,7 @@ export default [
     featureImageFile: "1-5"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 Burgeoning - The Guardian of Taiwan - Semiconductor Industry",
     map_no: "map4",
     subtitle: "Rooted in the Local Enterprises",
     title: "Groundbreaking ceremony of Taiwan's first 6” large-scale VLSI experimental plant  and spun off  \"TSMC\" ",
@@ -63,7 +63,7 @@ export default [
     featureImageFile: "1-6"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 Burgeoning - The Guardian of Taiwan - Semiconductor Industry",
     map_no: "map5",
     subtitle: "Expanding into Optoelectronics",
     title: "Development of 2” red LED chips and spun off \"Epistar Corporation\" ",
@@ -72,7 +72,7 @@ export default [
     featureImageFile: "1-7"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 Burgeoning - The Guardian of Taiwan - Semiconductor Industry",
     map_no: "map5",
     subtitle: "Expanding into Optoelectronics",
     title: "Cholesteric Liquid Crystal",
@@ -81,7 +81,7 @@ export default [
     featureImageFile: "1-8"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 Burgeoning - The Guardian of Taiwan - Semiconductor Industry",
     map_no: "map6",
     subtitle: "Endeavoring to Make SoC",
     title: "Parallel Architecture Core Digital Signal Processor (PAC DSP)",
@@ -90,7 +90,7 @@ export default [
     featureImageFile: "1-9"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 Burgeoning - The Guardian of Taiwan - Semiconductor Industry",
     map_no: "map7",
     subtitle: "Envisioning the Future of Intelligence",
     title: "Spin Orbit Torque Magnetic RAM (SOT-MRAM) wafer",
@@ -99,7 +99,7 @@ export default [
     featureImageFile: "1-10"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "Section 1 Burgeoning - The Guardian of Taiwan - Semiconductor Industry",
     map_no: "map7",
     subtitle: "Envisioning the Future of Intelligence",
     title: "Supply Chain of the Semiconductor Industry",
@@ -108,7 +108,7 @@ export default [
     featureImageFile: "1-11"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "Section 2 Sounding - Digital Horn - ICT Industry",
     map_no: "map8",
     subtitle: "2. Sounding - Digital Horn - ICT Industry",
     title: "Overview",
@@ -117,7 +117,7 @@ export default [
     featureImageFile: "2-1"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "Section 2 Sounding - Digital Horn - ICT Industry",
     map_no: "map9",
     subtitle: "Hearing the Call of Technology",
     title: "Taiwan's first personal computer, the IBM PC/XT-compatible PC",
@@ -126,7 +126,7 @@ export default [
     featureImageFile: "2-2"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "Section 2 Sounding - Digital Horn - ICT Industry",
     map_no: "map9",
     subtitle: "Hearing the Call of Technology",
     title: "Domestically-produced notebook computer",
@@ -135,7 +135,7 @@ export default [
     featureImageFile: "2-3"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "Section 2 Sounding - Digital Horn - ICT Industry",
     map_no: "map10",
     subtitle: "The Desire for Connection",
     title: "10 Mbps Ethernet Switch",
@@ -144,7 +144,7 @@ export default [
     featureImageFile: "2-4"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "Section 2 Sounding - Digital Horn - ICT Industry",
     map_no: "map10",
     subtitle: "The Desire for Connection",
     title: "ADSL CPUPart 3",
@@ -153,7 +153,7 @@ export default [
     featureImageFile: "2-5"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "Section 2 Sounding - Digital Horn - ICT Industry",
     map_no: "map10",
     subtitle: "The Desire for Connection",
     title: "8x speed DVD optical pickup head",
@@ -162,7 +162,7 @@ export default [
     featureImageFile: "2-6"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "Section 2 Sounding - Digital Horn - ICT Industry",
     map_no: "map11",
     subtitle: "Changing the Tide of Industry",
     title: "Dual-band  RF transceiver IC for GSM",
@@ -171,7 +171,7 @@ export default [
     featureImageFile: "2-7"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "Section 3 - Transforming: Key to Materialization - Material and Chemical Industry ",
     map_no: "map12",
     subtitle: "Combining Flexible and Rigid PCB to Co-create Value ",
     title: "2-layer flexible copper clad laminate (2L-FCCL)",
@@ -180,7 +180,7 @@ export default [
     featureImageFile: "3-1"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "Section 3 - Transforming: Key to Materialization - Material and Chemical Industry ",
     map_no: "map13",
     subtitle: "Smaller and More Heat-Resistant",
     title: "National Invention and Creation Award:  technology display of broadband decoupling component",
@@ -189,7 +189,7 @@ export default [
     featureImageFile: "3-2"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "Section 3 - Transforming: Key to Materialization - Material and Chemical Industry ",
     map_no: "map14",
     subtitle: "Lighter than Aluminum, Stronger than Steel",
     title: "Bicycle frame created using Giant’s TCR carbon fiber composite materials",
@@ -198,7 +198,7 @@ export default [
     featureImageFile: "3-3"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "Section 3 - Transforming: Key to Materialization - Material and Chemical Industry ",
     map_no: "",
     subtitle: "Lighter than Aluminum, Stronger than Steel",
     title: "The industrial diffusion efficiency chart of carbon fiber composites",
@@ -207,7 +207,7 @@ export default [
     featureImageFile: "3-4"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "Section 3 - Transforming: Key to Materialization - Material and Chemical Industry ",
     map_no: "map15",
     subtitle: "Softer and More Flexible than Genuine Leather",
     title: "Ultra-fine fiber synthetic leather football shoe manufactured by San Fang Chemical Industry CO., LTD",
@@ -216,7 +216,7 @@ export default [
     featureImageFile: "3-5"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "Section 3 - Transforming: Key to Materialization - Material and Chemical Industry ",
     map_no: "map16",
     subtitle: " The Fitter the Smarter",
     title: "Photothermal clothing",
@@ -225,7 +225,7 @@ export default [
     featureImageFile: "3-6"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "Section 3 - Transforming: Key to Materialization - Material and Chemical Industry ",
     map_no: "",
     subtitle: " The Fitter the Smarter",
     title: "NIR shielding clothing",
@@ -234,7 +234,7 @@ export default [
     featureImageFile: "3-7"
   },
   {
-    unit: "單元4、驅動：世紀的引擎─車輛產業",
+    unit: "Section 4 Driving: Engine of the Century - Automobile Industry",
     map_no: "map17",
     subtitle: "Advancing Towards Home-grown Propulsion Systems",
     title: "The timeline chart of key developments - Advancing towards Autonomous Propulsion System",
@@ -243,7 +243,7 @@ export default [
     featureImageFile: "4-1"
   },
   {
-    unit: "單元4、驅動：世紀的引擎─車輛產業",
+    unit: "Section 4 Driving: Engine of the Century - Automobile Industry",
     map_no: "map18",
     subtitle: "Collectively Created Blueprint",
     title: "The first prototype of a shared engine for automobiles (1.2L)",
@@ -252,7 +252,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元4、驅動：世紀的引擎─車輛產業",
+    unit: "Section 4 Driving: Engine of the Century - Automobile Industry",
     map_no: "",
     subtitle: "Collectively Created Blueprint",
     title: "The first V-twin engine for motorcycles (250c.c.)",
@@ -261,7 +261,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元4、驅動：世紀的引擎─車輛產業",
+    unit: "Section 4 Driving: Engine of the Century - Automobile Industry",
     map_no: "",
     subtitle: "Collectively Created Blueprint",
     title: "The second shared engine for hybrid cars(2.0L)",
@@ -270,7 +270,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元B：締造：時代的印記",
+    unit: "Zone B Creating:  Imprint of the Times",
     map_no: "map19",
     subtitle: "B. Creating:  Imprint of the Times",
     title: "Overview",
@@ -279,7 +279,7 @@ export default [
     featureImageFile: "B-1"
   },
   {
-    unit: "單元B：締造：時代的印記",
+    unit: "Zone B Creating:  Imprint of the Times",
     map_no: "map20",
     subtitle: "1970-1979 Turning Crisis into Opportunity",
     title: "Intro",
@@ -288,7 +288,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元5、串連：黑手的聚落─精密機械產業",
+    unit: "Section 5 Connecting: Cluster of Machine Tools - Precision Machinery Industry",
     map_no: "map21",
     subtitle: "Tying Invisible Links",
     title: "Linear motor drive high-speed machining center miniature model",
@@ -297,7 +297,7 @@ export default [
     featureImageFile: "5-1"
   },
   {
-    unit: "單元5、串連：黑手的聚落─精密機械產業",
+    unit: "Section 5 Connecting: Cluster of Machine Tools - Precision Machinery Industry",
     map_no: "",
     subtitle: "Tying Invisible Links",
     title: "High-speed spindle",
@@ -306,7 +306,7 @@ export default [
     featureImageFile: "5-2"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "Section 6 Guarding: Health of People - Biomedical Industry",
     map_no: "map22",
     subtitle: "How can we detect health problems?",
     title: "Biochip",
@@ -315,7 +315,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "Section 6 Guarding: Health of People - Biomedical Industry",
     map_no: "",
     subtitle: "How can we detect health problems?",
     title: "AI Decision Support Technology of Fundus Image in Diabetes Mellitus",
@@ -324,7 +324,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "Section 6 Guarding: Health of People - Biomedical Industry",
     map_no: "",
     subtitle: "How can we detect health problems?",
     title: "iPMx Molecular Rapid Test System",
@@ -333,7 +333,7 @@ export default [
     featureImageFile: "6-3"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "Section 6 Guarding: Health of People - Biomedical Industry",
     map_no: "map23",
     subtitle: "How can we heal the body?",
     title: "Integrated Ophthalmic Technologies for Glaucoma and Age-Related Macular Degeneration",
@@ -342,7 +342,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "Section 6 Guarding: Health of People - Biomedical Industry",
     map_no: "map24",
     subtitle: "How can we embrace true health?",
     title: "Natural Product Bugu-S for SleepPart 2",
@@ -351,7 +351,7 @@ export default [
     featureImageFile: "6-5"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "Section 6 Guarding: Health of People - Biomedical Industry",
     map_no: "",
     subtitle: "How can we embrace true health?",
     title: "A Smart-Care Solution for Chronic Wound (iSCare)",
@@ -360,7 +360,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "Section 7 Sustainability: Philosophy of Coexistence - Sustainable Industry",
     map_no: "map25",
     subtitle: "7.Sustainability: Philosophy of Coexistence - Sustainable Industry",
     title: "Overview",
@@ -369,7 +369,7 @@ export default [
     featureImageFile: "7-1"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "Section 7 Sustainability: Philosophy of Coexistence - Sustainable Industry",
     map_no: "map26",
     subtitle: "Energy borrowed from nature",
     title: "Tunnel oxide passivated contact (TOPCon) solar cells",
@@ -378,7 +378,7 @@ export default [
     featureImageFile: "7-2"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "Section 7 Sustainability: Philosophy of Coexistence - Sustainable Industry",
     map_no: "map27",
     subtitle: "Methods for Restoring the world",
     title: "Qwater water purification technology",
@@ -387,7 +387,7 @@ export default [
     featureImageFile: "7-3"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "Section 7 Sustainability: Philosophy of Coexistence - Sustainable Industry",
     map_no: "map28",
     subtitle: "The Necessity of Making Manufacturing Clean",
     title: "High-efficiency Calcium Looping Technology",
@@ -396,7 +396,7 @@ export default [
     featureImageFile: "7-4"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "Section 7 Sustainability: Philosophy of Coexistence - Sustainable Industry",
     map_no: "map29",
     subtitle: "The potential of daily practices",
     title: "Smart Electricity Meter",
@@ -405,7 +405,7 @@ export default [
     featureImageFile: "7-5"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "Section 7 Sustainability: Philosophy of Coexistence - Sustainable Industry",
     map_no: "",
     subtitle: "The potential of daily practices",
     title: "Electric Vehicle Charging Station",
@@ -414,7 +414,7 @@ export default [
     featureImageFile: "7-6"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "Section 7 Sustainability: Philosophy of Coexistence - Sustainable Industry",
     map_no: "map30",
     subtitle: " Born for Regeneration",
     title: "Application and R&D technology for regenerative and recycling ocean waste plastic materials ",
@@ -423,7 +423,7 @@ export default [
     featureImageFile: "7-7"
   },
   {
-    unit: "單元C、共創：產業的群山",
+    unit: "Zone C Co-creation: Leaders in Their Industries",
     map_no: "map31",
     subtitle: "C.  Co-creation: Leaders in Their Industries",
     title: "Overview",
@@ -432,7 +432,7 @@ export default [
     featureImageFile: "C-1"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "Zone D Reforming:  Way of Excellence",
     map_no: "map32",
     subtitle: "Ｄ. Reforming:  Way of Excellence",
     title: "Overview",
@@ -441,7 +441,7 @@ export default [
     featureImageFile: "D-1"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "Zone D Reforming:  Way of Excellence",
     map_no: "map33",
     subtitle: "Ｄ. Reforming:  Way of Excellence",
     title: "Yu Shiaw-Shian’s business card while serving at ERSO i",
@@ -450,7 +450,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "Zone D Reforming:  Way of Excellence",
     map_no: "map34",
     subtitle: "Ｄ. Reforming:  Way of Excellence",
     title: "Software application development and implementation guidelines",
@@ -459,7 +459,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "Zone D Reforming:  Way of Excellence",
     map_no: "map35",
     subtitle: "Ｄ. Reforming:  Way of Excellence",
     title: "STAY TRUE TO THE ORIGINAL ASPIRATION,\nBE AGILE IN INNOVATION",
@@ -468,7 +468,7 @@ export default [
     featureImageFile: "D-4"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "Zone D Reforming:  Way of Excellence",
     map_no: "",
     subtitle: "Ｄ. Reforming:  Way of Excellence",
     title: "Innovation is never easy, and making a strategic exit is even harder",
@@ -477,7 +477,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "Zone D Reforming:  Way of Excellence",
     map_no: "map36",
     subtitle: "Ｄ. Reforming:  Way of Excellence",
     title: "The end",
