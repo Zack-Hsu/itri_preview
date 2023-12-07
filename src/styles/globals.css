@@ -75,3 +75,7 @@ body {
 .border-unset {
   border: unset !important;
 }
+
+.overflow-hidden{
+  overflow: hidden!important;
+}

@@ -12,7 +12,25 @@ import "../../src/styles/marquee.css"
 import "../../src/styles/u-animation.css"
 import { Provider } from 'react-redux';
 import store from '../../store';
+import { useEffect } from 'react';
 function App({ Component, pageProps }: AppProps) {
+  useEffect(() => {
+    const gesturestart = (e: any) => {
+      e.preventDefault();
+    }
+    const touchMove = (e: any) => {
+      if (e.target.className.includes("pinchable") == false) {
+        e.preventDefault();
+      }
+    }
+    document.addEventListener('gesturestart', gesturestart);
+    document.addEventListener('touchmove', touchMove);
+
+    return () => {
+      document.removeEventListener("gesturestart", gesturestart)
+      document.removeEventListener("touchmove", touchMove)
+    }
+  }, [])
   return <Provider store={store}>
     <Component {...pageProps} />
   </Provider>

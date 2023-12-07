@@ -73,7 +73,7 @@ function MusicPlayer(props: propsType) {
                 src={src}
                 onTimeUpdate={updateProgress}
                 autoPlay={props.isAutoPlay != null ? props.isAutoPlay : false}
-                onLoadedData={(e) => {
+                onDurationChange={(e) => {
                     setDurationTime(Number(audioRef.current?.duration))
                 }}
                 onPlay={() => {

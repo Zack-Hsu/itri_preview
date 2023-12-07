@@ -4,7 +4,10 @@ import { useRouter } from "next/router";
 const i18nConf = require("../../../next-i18next.config").i18n
 
 
-export default function LanguageSelector() {
+export default function LanguageSelector(
+    props: { show: boolean }
+) {
+    const { show } = props
     const { locales } = i18nConf
     //const [pathname, setPathname] = useState("")
     const { t, i18n } = useTranslation(["language"]);
@@ -13,14 +16,15 @@ export default function LanguageSelector() {
     useEffect(() => {
     }, [])
     return (
-        <ul className="dropdown-menu" style={{ position: "absolute", right: 0 }}>
+        <ul className={`dropdown-menu ${show ? 'active' : ''}`} style={{ position: "absolute", right: 0 }}>
             {locales.map((itm: string, idx: number) => {
                 if (locale == itm) {
-                    return <li className="dropdown-item text-center" key={idx}>
-                        <img src="/assets/images/icon/check.svg" alt="" />
-                        {t(itm)}
-                    </li>
-
+                    return (
+                        <li className="dropdown-item text-center" key={idx}>
+                            <img src="/assets/images/icon/check.svg" alt="" />
+                            {t(itm)}
+                        </li>
+                    )
                 }
                 return (
                     <li

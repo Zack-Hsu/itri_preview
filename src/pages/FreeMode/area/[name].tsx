@@ -8,6 +8,7 @@ import { useTranslation } from "next-i18next";
 import { LanguageEnum } from "../../../../types/global-types";
 import { exportAreaType } from "../../../../types/guide-ifno/expoArea-type";
 import { exhibitType } from "../../../../types/guide-ifno/exhibit-type";
+import Draggable from "react-draggable";
 
 export default function Area() {
     const router = useRouter();

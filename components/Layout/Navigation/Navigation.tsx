@@ -1,8 +1,10 @@
 import { useTranslation } from 'next-i18next';
 import Link from 'next/link';
 import LanguageSelector from '../LanguageSelector/LanguageSelector';
+import { useState } from 'react';
 
 export default function Navigation() {
+    const [isShowLangSel, setIsShowLangSel] = useState(false)
     const { t } = useTranslation(["common"]);
     return (
         <div className="container mb-1" style={{ boxShadow: "rgba(0, 0, 0, 0.8) 0px 0px 5px 2px" }}>
@@ -14,12 +16,12 @@ export default function Navigation() {
                 </div>
                 <div className="col-8 text-center text-light" >{t("project-name")}</div>
                 <div className="col d-flex justify-content-center">
-                    <div className="dropdown">
+                    <div className="dropdown" onClick={() => { }}>
                         <div className="dropdown-target">
                             <img src="/assets/images/icon/globe.svg" alt="" />
                             <img src="/assets/images/icon/arrow-down.svg" className='ml-1' alt="" />
                         </div>
-                        <LanguageSelector />
+                        <LanguageSelector show={isShowLangSel} />
                     </div>
                 </div>
             </header>

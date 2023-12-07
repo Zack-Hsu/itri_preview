@@ -17,6 +17,8 @@ import TwoTabs from "../../../../components/TwoTabs/TwoTabs";
 import PlayList from "../../../../components/PlayList/PlayList";
 import Image from "next/image";
 import useLocalStorage from "../../../../utils/localStorage/useLocalStorage";
+import Draggable from "react-draggable";
+import usePinchZoom from "../../../../utils/usePinchZoom";
 
 type saveTourToLocalStorageType = {
     activeTourId?: number;
@@ -97,7 +99,6 @@ export default function TourMode() {
         } else {
             setActExhibit(actTour?.tourData[actExhibitIdx]);
         }
-
     }, [])
     return (
         <TourTemplate>
@@ -171,6 +172,7 @@ export default function TourMode() {
                     </div>
                     : null
             }
+            {/*** 顯示播放內容 */}
             {
                 isShowAreaPosition && activeTour && (actExhibitIdx < activeTour?.tourData.length) ?// 打開導覽地圖
                     (
@@ -182,10 +184,21 @@ export default function TourMode() {
                                 <h6 className="text-16 text--gray mt-1">{actExhibit?.unit}</h6>
 
                                 <h6 className="text-16 text--gray mt-1">{actExhibit?.subtitle}</h6>
-                                <img
-                                    src={`/assets/images/TourMode/${TourAlias}/area_no/${actExhibit?.map_no}.png`}
-                                    alt="" className="img-fluid mt-3"
-                                />
+                                <div className="overflow-hidden d-flex justify-content-center" style={{ width: "100vw", margin: "0 -1rem" }} >
+                                    <Draggable>
+                                        <div
+                                            key={actExhibitIdx}
+                                            className="pinchable"
+                                            style={{
+                                                background: `url('/assets/images/TourMode/${TourAlias}/area_no/${actExhibit?.map_no}.png')`,
+                                                backgroundRepeat: 'no-repeat',
+                                                backgroundSize: "contain",
+                                                width: '100%',
+                                                height: "300px"
+                                            }}
+                                        />
+                                    </Draggable>
+                                </div>
                                 <h6 className="text-14 mt-1">{t("pinch_to_zoom")}</h6>
                                 <h6 className="text-14 text-center mt-3">
                                     <small id="countdown">{countDown}</small>
@@ -266,8 +279,8 @@ export default function TourMode() {
                                         </Link>
                                     )
                                 })}
-                                <Link className="btn btn--primary w-100 mt-2 btn-height-60" href={`/${locale}/FreeMode/`}>{t("global.free_mode")}</Link>
-                                <small className="text-14 mt-3 mb-3 text-center" style={{ color: "#C4C4C4" }}>{t("one_more_time")}</small>
+                                <Link className="btn btn--primary w-100 mt-2 btn-height-60" href={`/${locale}/FreeMode/area`}>{t("global.free_mode")}</Link>
+                                <h6 className="text-14 mt-3 mb-3 text-center" style={{ color: "#C4C4C4" }}>{t("one_more_time")}</h6>
                                 {guideInfo[locale as 'zh-TW' | 'en'].tourList.map((tour: TourType) => {
                                     if (tour.tourIntro.alias == TourAlias) {
                                         return (
