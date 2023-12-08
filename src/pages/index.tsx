@@ -27,7 +27,7 @@ export default function Home() {
       <div className="w-100 text-center">
         <small className='text--dark-gray'>{t("select-language")}</small>
       </div>
-      <Link className="btn btn--secondary w-100 mt-1" href={`/en/select-mode/`} >
+      <a className="btn btn--secondary w-100 mt-1" href={`/en/select-mode`} >
         <div className="row align-items-center " style={{ height: '60px' }}>
           <div className='col-5 text-end'>
             <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
@@ -36,8 +36,8 @@ export default function Home() {
             {t("language.en")}
           </div>
         </div>
-      </Link>
-      <Link className="btn btn--secondary w-100 mt-3" href={`/zh-TW/select-mode/`} >
+      </a>
+      <a className="btn btn--secondary w-100 mt-3" href={`/zh-TW/select-mode`} >
         <div className="row align-items-center" style={{ height: '60px' }}>
           <div className='col-5 text-end'>
             <img src="/assets/images/icon/globe.svg" alt="" width={18} height={18} />
@@ -46,14 +46,14 @@ export default function Home() {
             {t("language.zh-TW")}
           </div>
         </div>
-      </Link>
+      </a>
       <div className="row justify-content-center mt-3">
-        <Link className='col-auto p-1' href={`/${locale}`}>
+        <a className='col-auto p-1' href={`/${locale}`}>
           <div className="circle-point active"></div>
-        </Link>
-        <Link className='col-auto p-1' href={`/${locale}/select-mode`}>
+        </a>
+        <a className='col-auto p-1' href={`/${locale}/select-mode`}>
           <div className="circle-point"></div>
-        </Link>
+        </a>
       </div>
     </NoTopTabTemplate>
   )
