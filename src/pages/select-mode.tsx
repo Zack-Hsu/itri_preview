@@ -47,7 +47,7 @@ export default function Home() {
                 </div>
             </Link>
             <div className="row justify-content-center mt-3">
-                <Link className='col-auto p-1' href="/">
+                <Link className='col-auto p-1' href={`/${locale}`}>
                     <div className="circle-point "></div>
                 </Link>
                 <Link className='col-auto p-1' href={`/${locale}/select-mode`}>
