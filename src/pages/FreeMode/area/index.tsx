@@ -20,13 +20,21 @@ export default function Area() {
     return (
         <BaseTemplate>
             <div className="overflow-hidden d-flex justify-content-center" style={{ width: "100vw", margin: "0 -1rem" }} >
-                <img src="/assets/images/guide-map.png" alt="" className="img-fluid" />
                 {/**
                  * 
-                <Draggable>
+                <img src="/assets/images/guide-map.png" alt="" className="img-fluid" />
+                */}
+                <div style={{ background: "rgb(103, 106, 107)" }}>
+                    <Draggable
+                        bounds={{ top: -150, bottom: 150, left: -150, right: 150 }}
+                    >
+                        <img className="pinchable img-fluid" src="/assets/images/guide-map.png" alt="" />
+                        {/**
+                     * 
                     <div className="pinchable" style={{ backgroundImage: "url('/assets/images/guide-map.png')", backgroundRepeat: 'no-repeat', width: '100%', height: "300px" }}></div>
-                </Draggable>
-                 */}
+                     */}
+                    </Draggable>
+                </div>
             </div>
             <h4 className="text-center mt-3 text-20">- {t("self-guide")} -</h4>
             <div className="w-100 text-center">

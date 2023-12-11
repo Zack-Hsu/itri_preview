@@ -20,6 +20,7 @@ import useLocalStorage from "../../../../utils/localStorage/useLocalStorage";
 import Draggable from "react-draggable";
 import usePinchZoom from "../../../../utils/pinchZoom/usePinchZoom";
 import removePinchZoomEventListener from "../../../../utils/pinchZoom/removePinchZoomEventListener";
+import PinchZoomElement from "../../../../components/PinchZoomElment/PinchZoomElement";
 
 type saveTourToLocalStorageType = {
     activeTourId?: number;
@@ -198,7 +199,13 @@ export default function TourMode() {
 
                                 <h6 className="text-16 text--gray mt-1">{actExhibit?.subtitle}</h6>
                                 <div className="overflow-hidden d-flex justify-content-center" style={{ width: "100vw", margin: "0 -1rem" }} >
+                                    {/**
+                                     * 
                                     <img src={`/assets/images/TourMode/${TourAlias}/area_no/${actExhibit?.map_no}.png`} alt="" className="img-fluid" />
+                                     */}
+                                    <PinchZoomElement>
+                                        <img className="img-fluid pinchable" src={`/assets/images/TourMode/${TourAlias}/area_no/${actExhibit?.map_no}.png`} alt="" />
+                                    </PinchZoomElement>
                                     {/**
                                      * 
                                     <Draggable>
