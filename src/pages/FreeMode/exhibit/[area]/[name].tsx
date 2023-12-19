@@ -119,26 +119,33 @@ export default function Area() {
                     </div>
                 </div>
             }
-            {actExhibit.audioFileName == "" ? <div className="row align-items-center">
-                <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />
-                <div className="col" style={{ overflow: "hidden", position: "relative" }}>
-                    <div className="d-inline-flex">
-                        <h4 className="text-center mt-3 text-20 marquee">{actExhibit.title}</h4>
-                        <h4 className="text-center mt-3 text-20 marquee ml-3">{actExhibit.title}</h4>
+            {actExhibit.audioFileName == "" ?
+                <div className="row align-items-center">
+                    {/**
+                     * 
+                    */}
+                    <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />
+                    <div className="col" style={{ overflow: "hidden", position: "relative" }}>
+                        <div className="d-inline-flex">
+                            <h4 className="text-start mt-3 text-20 ">{actExhibit.title}</h4>
+                        </div>
                     </div>
-                    {/**<h6 className="text-center">{actArea.title}</h6>*/}
-                    <h6 className="text-center text-14">{actExhibit.subtitle}</h6>
+                    <img src="/assets/images/icon/next.svg" alt="" style={{ width: 75, height: "auto" }} onClick={nextExhibit} />
+                    <h6 className="text-start text-14">{actExhibit.subtitle}</h6>
+                    <h6 className="text-start text-14">{actArea?.title}</h6>
+                    {/**
+                     * 
+                     */}
                 </div>
-                <img src="/assets/images/icon/next.svg" alt="" style={{ width: 75, height: "auto" }} onClick={nextExhibit} />
-            </div> :
+                :
                 <div className="w-100">
                     <div style={{ maxWidth: 325, overflow: "hidden", position: "relative", margin: "0px auto" }}>
                         <div className="d-inline-flex">
-                            <h4 className="text-center mt-3 text-20 marquee">{actExhibit.title}</h4>
-                            <h4 className="text-center mt-3 text-20 marquee ml-3">{actExhibit.title}</h4>
+                            <h4 className="text-start mt-3 text-20">{actExhibit.title}</h4>
                         </div>
+                        <h6 className="text-start text-14">{actExhibit.subtitle}</h6>
+                        <h6 className="text-start text-14">{actArea?.title}</h6>
                     </div>
-                    <h6 className="text-center text-14">{actExhibit.subtitle}</h6>
                 </div>
 
             }

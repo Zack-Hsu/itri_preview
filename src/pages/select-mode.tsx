@@ -41,7 +41,7 @@ export default function Home() {
                     </Link>
                 )
             })}
-            <Link className="btn btn-outline-light w-100" href={`/${locale}/FreeMode/area`} >
+            <Link className="btn btn-outline-light w-100" href={`/${locale}/FreeMode/intro`} >
                 <div className="row align-items-center justify-content-center" style={{ height: '60px' }}>
                     {t("freeMode")}
                 </div>
