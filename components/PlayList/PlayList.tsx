@@ -7,12 +7,15 @@ import { exportAreaType } from "../../types/guide-ifno/expoArea-type"
 import { useEffect, useState } from "react"
 import useActiveExhibit from "../../utils/localStorage/useActiveExhibit"
 import Image from "next/image"
+import UImage from "../UImage/UImage"
 
 interface props {
     title: string
     data: any[]
     area?: exportAreaType
 }
+
+
 
 export default function PlayList(props: props) {
     let { data, area } = props
@@ -36,6 +39,8 @@ export default function PlayList(props: props) {
                             >
                                 <div className="col-3 d-flex align-items-center justify-content-center">
                                     <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
+                                        {/**
+                                         * 
                                         <Image
                                             src={(itm.featureImageFile != "-" && itm.featureImageFile != "") ?
                                                 `/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png` :
@@ -48,6 +53,13 @@ export default function PlayList(props: props) {
                                             className="cover-parent border-radius-5"
                                             loading="lazy"
 
+                                        />
+                                         */}
+                                        <UImage
+                                            imgSrc={(itm.featureImageFile != "-" && itm.featureImageFile != "") ?
+                                                `/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png` :
+                                                "/assets/images/no-img.png"
+                                            }
                                         />
                                     </div>
                                 </div>
