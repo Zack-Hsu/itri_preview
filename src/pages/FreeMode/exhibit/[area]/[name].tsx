@@ -30,7 +30,7 @@ export default function Area() {
     const { name, area } = query;
     locale = locale ? locale : nextI18nextConfig.i18n.defaultLocale
     let actExhibit!: exhibitType
-    let actArea: exportAreaType
+    let actArea!: exportAreaType
     let exhibits!: exhibitType[]
     const [standByExhibit, setStandByExhibit] = useState<exhibitType | null>()
     guideInfo[router.locale as "zh-TW" | "en"].expoAreas.map((area) => {
@@ -85,28 +85,23 @@ export default function Area() {
             {actExhibit.featureImageFile != "-" ?
                 <div
                     className="w-100 text-center d-flex align-items-center justify-content-center"
-                    style={{
-                        height: 325
-                    }}
                 >
-                    <div style={{ width: 325, height: 325 }}>
+                    <div style={{ width: '95vw', height: '95vw' }}>
                         <img
                             src={`/assets/images/FreeMode/${actExhibit.featureImageFolder}/${actExhibit.featureImageFile}.png`}
                             alt=""
                             className="exhibit-feature-img"
                             onError={(e) => {
-                                e.currentTarget.remove()
+                                //e.currentTarget.remove()
+                                e.currentTarget.src = "/assets/images/no-img.png"
                             }}
 
                         />
                     </div>
                 </div> : <div
                     className="w-100 text-center d-flex align-items-center justify-content-center"
-                    style={{
-                        height: 325
-                    }}
                 >
-                    <div style={{ width: 325, height: 325 }}>
+                    <div style={{ width: '95vw', height: '95vw' }}>
                         <img
                             src={`/assets/images/no-img.png`}
                             alt=""
@@ -121,30 +116,28 @@ export default function Area() {
             }
             {actExhibit.audioFileName == "" ?
                 <div className="row align-items-center">
-                    {/**
-                     * 
-                    */}
-                    <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />
-                    <div className="col" style={{ overflow: "hidden", position: "relative" }}>
+                    <div className="col-auto p-0">
+                        <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 50, height: "auto" }} onClick={prevExhibit} />
+                    </div>
+                    <div className="col p-0" style={{ overflow: "hidden", position: "relative" }}>
                         <div className="d-inline-flex">
                             <h4 className="text-start mt-3 text-20 ">{actExhibit.title}</h4>
                         </div>
                     </div>
-                    <img src="/assets/images/icon/next.svg" alt="" style={{ width: 75, height: "auto" }} onClick={nextExhibit} />
-                    <h6 className="text-start text-14">{actExhibit.subtitle}</h6>
-                    <h6 className="text-start text-14">{actArea?.title}</h6>
-                    {/**
-                     * 
-                     */}
+                    <div className="col-auto p-0">
+                        <img src="/assets/images/icon/next.svg" alt="" style={{ width: 50, height: "auto" }} onClick={nextExhibit} />
+                    </div>
+                    <h6 className="text-start text-14 text--subtitle-gray">{actExhibit.subtitle}</h6>
+                    <h6 className="text-start text-14 text--gray">{actArea?.title}</h6>
                 </div>
                 :
                 <div className="w-100">
-                    <div style={{ maxWidth: 325, overflow: "hidden", position: "relative", margin: "0px auto" }}>
+                    <div style={{ overflow: "hidden", position: "relative", margin: "0px auto" }}>
                         <div className="d-inline-flex">
                             <h4 className="text-start mt-3 text-20">{actExhibit.title}</h4>
                         </div>
-                        <h6 className="text-start text-14">{actExhibit.subtitle}</h6>
-                        <h6 className="text-start text-14">{actArea?.title}</h6>
+                        <h6 className="text-start text-14 text--subtitle-gray">{actExhibit.subtitle}</h6>
+                        <h6 className="text-start text-14 text--gray">{actArea?.title}</h6>
                     </div>
                 </div>
 

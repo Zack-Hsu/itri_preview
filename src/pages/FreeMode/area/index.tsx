@@ -24,9 +24,10 @@ export default function Area() {
                  * 
                 <img src="/assets/images/guide-map.png" alt="" className="img-fluid" />
                 */}
-                <div style={{ background: "rgb(103, 106, 107)" }}>
+                <div className="w-100 d-flex justify-content-center" style={{ background: "rgb(103, 106, 107)" }}>
                     <Draggable
                         bounds={{ top: -150, bottom: 150, left: -150, right: 150 }}
+                        defaultPosition={{ x: 0, y: 0 }}
                     >
                         <img className="pinchable img-fluid" src="/assets/images/guide-map.png" alt="" />
                         {/**

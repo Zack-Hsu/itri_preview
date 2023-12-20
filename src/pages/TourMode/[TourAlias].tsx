@@ -28,7 +28,7 @@ export default function TourMode() {
     }, [])
     return (
         <NoTopTabTemplate>
-            <div className="row" style={{ width: 280, margin: "0 auto" }}>
+            <div className="row" style={{ margin: "0 auto" }}>
                 <h4 className="text-start text-20 white-space-pre text--bold" style={{ lineHeight: '200%' }}>{activeTour?.tourIntro.title}</h4>
                 <p className="text-16 text-start text--gray">
                     {activeTour?.tourIntro.intro}

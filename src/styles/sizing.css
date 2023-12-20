@@ -47,7 +47,8 @@ img.cover-parent {
 }
 
 .u-container {
-    max-width: 335px;
+    /*max-width: 335px;*/
+    width: 540px;
     margin: 0 auto;
 }
 
@@ -60,7 +61,7 @@ img.cover-parent {
     text-overflow: ellipsis;
 }
 
-.btn-height-60{
+.btn-height-60 {
     height: 60px;
     display: flex;
     align-items: center;

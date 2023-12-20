@@ -28,7 +28,7 @@ export default function PlayList(props: props) {
     }, [])
     if (area) {
         return (
-            <ul className="list-group list--group" style={{ maxWidth: "540px" }}>
+            <ul className="list-group list--group">
                 {data.map((itm: exhibitType) => {
                     let isActive: boolean = `/${area?.alias}/${itm.alias}` == `/${activeArea}/${activeExhibit}` ? true : false
                     return (

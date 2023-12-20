@@ -30,10 +30,12 @@ export default function BaseTemplate(props: any) {
             <div style={{ height: 55, display: "flex", alignItems: "center", justifyContent: "center" }}>
                 <TopTabs />
             </div>
-            <div className="container animate__animated animate_fadeIn" style={{ maxHeight: "calc(100vh - 115px)", paddingBottom: "100px", overflowY: "scroll" }}>
+            <div className="container animate__animated animate__fadeIn" style={{ maxHeight: "calc(100vh - 115px)", paddingBottom: "100px", overflowY: "scroll" }}>
                 {props.children}
             </div>
-            <ExhibitSearchBar />
+            <div className="d-flex justify-content-center">
+                <ExhibitSearchBar />
+            </div>
             {/**
              * 
             <script

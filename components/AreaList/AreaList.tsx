@@ -15,13 +15,13 @@ export default function AreaList(props: props) {
     const { t, i18n } = useTranslation();
     const [isImgOk, setIsImgOk] = useState<boolean>(false)
     return (
-        <ul className="list-group list--group" style={{ maxWidth: "540px" }}>
+        <ul className="list-group list--group">
             {data.map((itm: any, idx: number) => {
                 //${isImgOk ? "" : "place-holder-shimmer"}
                 return (
                     <li
                         key={idx}
-                        className={`list-group-item radius-5px bg--secondary border--secondary p-0 mb-2 cursor-pointer `}
+                        className={`list-group-item radius-5px bg--secondary border--secondary p-0 mb-05 cursor-pointer `}
                         onClick={() => {
                             //i18n.changeLanguage(locale)
                             //location.href = `/FreeMode/area/${itm.alias}`
@@ -44,7 +44,7 @@ export default function AreaList(props: props) {
                                         />
                                     </div>
                                 </div>
-                                <div className="col-8" style={{ padding: '.5rem' }} >
+                                <div className="col-8" style={{ padding: '1rem .1rem' }} >
                                     <h6 className="text-15 ellipsis-two-line mb-0">{itm.title}</h6>
                                 </div>
                             </div>

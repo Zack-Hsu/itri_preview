@@ -39,15 +39,15 @@ import TourMode40MinIntro_en from "../guide_data/TourMode/en/40min/TourMode40Min
 const guideInfoZh = {
     tourList: [
         {
-            id:1,
-            tourIntro:TourMode20MinIntro_zhTW,
-            tourData:TourMode20MinData_zhTW
+            id: 1,
+            tourIntro: TourMode20MinIntro_zhTW,
+            tourData: TourMode20MinData_zhTW
         }
         ,
         {
-            id:2,
-            tourIntro:TourMode40MinIntro_zhTW,
-            tourData:TourMode40MinData_zhTW
+            id: 2,
+            tourIntro: TourMode40MinIntro_zhTW,
+            tourData: TourMode40MinData_zhTW
         }
     ],
     expoAreas: [
@@ -191,18 +191,18 @@ const guideInfoZh = {
     ]
 }
 
-const guideInfoEn =  {
+const guideInfoEn = {
     tourList: [
         {
-            id:1,
-            tourIntro:TourMode20MinIntro_en,
-            tourData:TourMode20MinData_en
+            id: 1,
+            tourIntro: TourMode20MinIntro_en,
+            tourData: TourMode20MinData_en
         }
         ,
         {
-            id:2,
-            tourIntro:TourMode40MinIntro_en,
-            tourData:TourMode40MinData_en
+            id: 2,
+            tourIntro: TourMode40MinIntro_en,
+            tourData: TourMode40MinData_en
         }
     ],
     expoAreas: [
@@ -265,7 +265,7 @@ const guideInfoEn =  {
             title: "Driving: Engine of the Century - Automobile Industry",
             subtitle: "",
             alias: "area-4",
-            description:`The internal combustion engine, comprising thousands of components, serves as the cornerstone of a vehicle's functionality. However, Taiwan had long lacked its own locally designed technology in this field. In 1989, ITRI collaborated with major automakers to introduce the "Shared Engine" program, which established engine technology on a shared system and jointly enhanced the core capabilities of component manufacturers. This marked a pivotal moment for the industry in the face of global competition.\nLeveraging its mastery of core technology, ITRI has successfully guided all industry players through the challenges of the WTO market and the energy crisis, driving people towards a future filled with hope.`,
+            description: `The internal combustion engine, comprising thousands of components, serves as the cornerstone of a vehicle's functionality. However, Taiwan had long lacked its own locally designed technology in this field. In 1989, ITRI collaborated with major automakers to introduce the "Shared Engine" program, which established engine technology on a shared system and jointly enhanced the core capabilities of component manufacturers. This marked a pivotal moment for the industry in the face of global competition.\nLeveraging its mastery of core technology, ITRI has successfully guided all industry players through the challenges of the WTO market and the energy crisis, driving people towards a future filled with hope.`,
             order: 1,
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "/assets/images/Area/P-4.jpg",
@@ -312,9 +312,7 @@ const guideInfoEn =  {
             title: "Sustainability: Philosophy of Coexistence - Sustainable Industry",
             subtitle: "",
             alias: "area-7",
-            description: `For the sake of sustainable development, ITRI has long invested in green energy and environmental technology research, constantly exploring the path of coexistence between environmental protection and economic development. 
-            \nCoexistence stems from a deep understanding of nature. ITRI transforms its ideas into a way of life that coexists with the Earth through technical research, covering aspects such as borrowing energy from nature, earth restoration methods, clean manufacturing, potential daily applications, and regenerative technologies.
-            \nThese achievements are the culmination of the Institute’s cross-domain expertise and experience accumulated over the years. In the future, ITRI will continue to advance and uphold the concepts of green energy, zero pollution, and sustainability.`,
+            description: `For the sake of sustainable development, ITRI has long invested in green energy and environmental technology research, constantly exploring the path of coexistence between environmental protection and economic development. \nCoexistence stems from a deep understanding of nature. ITRI transforms its ideas into a way of life that coexists with the Earth through technical research, covering aspects such as borrowing energy from nature, earth restoration methods, clean manufacturing, potential daily applications, and regenerative technologies.\nThese achievements are the culmination of the Institute’s cross-domain expertise and experience accumulated over the years. In the future, ITRI will continue to advance and uphold the concepts of green energy, zero pollution, and sustainability.`,
             order: 1,
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "/assets/images/Area/P-7.jpg",
@@ -326,8 +324,7 @@ const guideInfoEn =  {
             title: "Co-creation: Leaders in Their Industries",
             subtitle: "",
             alias: "area-C",
-            description: `In the " Co-creation: Leaders in Their Industries" section, we use videos to render the contribution and influence of ITRI in various industries such as semiconductors, information and communications, materials and chemicals, vehicles, precision machinery, biomedicine, and sustainability.
-            \nThe film opens with vistas of the majestic mountains of Taiwan and tells the story of ITRI's commitment to building Taiwan's industrial mountains. Three large screens illustrate three levels of intertwined industrial diversity—"micro professional technology," "macro industrial scale," and "Taiwan's contemporary vitality". Together, they make up the beautiful picture that is Taiwan today; a scene that ITRI created in collaboration with countless businesses to build a better future for the nation and its citizens.`,
+            description: `In the " Co-creation: Leaders in Their Industries" section, we use videos to render the contribution and influence of ITRI in various industries such as semiconductors, information and communications, materials and chemicals, vehicles, precision machinery, biomedicine, and sustainability.\nThe film opens with vistas of the majestic mountains of Taiwan and tells the story of ITRI's commitment to building Taiwan's industrial mountains. Three large screens illustrate three levels of intertwined industrial diversity—"micro professional technology," "macro industrial scale," and "Taiwan's contemporary vitality". Together, they make up the beautiful picture that is Taiwan today; a scene that ITRI created in collaboration with countless businesses to build a better future for the nation and its citizens.`,
             order: 1,
             LanguageEnum: LanguageEnum.ZH_TW,
             featureImage: "/assets/images/Area/P-C.jpg",

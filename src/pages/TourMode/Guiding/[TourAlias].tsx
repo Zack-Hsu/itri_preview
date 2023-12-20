@@ -190,7 +190,7 @@ export default function TourMode() {
             {
                 isShowAreaPosition && activeTour && (actExhibitIdx < activeTour?.tourData.length) ?// 打開導覽地圖
                     (
-                        <div className="d-flex align-items-center animate__animated animate__flipInY" style={{ height: 'calc(100vh - 115px)' }}>
+                        <div className="d-flex animate__animated animate__fadeIn" style={{ height: 'calc(100vh - 115px)' }}>
                             <div className="w-100 mt-3 text-center">
                                 <h4 className="text-20">
                                     {t("move_to_area")}
@@ -198,7 +198,7 @@ export default function TourMode() {
                                 <h6 className="text-16 text--gray mt-1">{actExhibit?.unit}</h6>
 
                                 <h6 className="text-16 text--gray mt-1">{actExhibit?.subtitle}</h6>
-                                <div className="overflow-hidden d-flex justify-content-center" style={{ width: "100vw", margin: "0 -1rem" }} >
+                                <div className="overflow-hidden d-flex justify-content-center" style={{ maxWidth: "100vw", margin: "0 -1rem" }} >
                                     {/**
                                      * 
                                     <img src={`/assets/images/TourMode/${TourAlias}/area_no/${actExhibit?.map_no}.png`} alt="" className="img-fluid" />
@@ -234,14 +234,14 @@ export default function TourMode() {
                     )
                     :
                     (activeTour && actExhibitIdx < activeTour?.tourData.length) ? //顯示播放內容
-                        <div className="animate__animated animate__flipInY">
+                        <div className="animate__animated animate__fadeIn">
                             <h6 className="text-14 pl-1 mb-3" onClick={() => { setIsShowAreaPosition(true) }}>
                                 <img src="/assets/images/icon/Arrow-Left.svg" alt="" width={16} height={16} className="mr-1" />
                                 {t("back_to_map")}
                             </h6>
                             {actExhibit?.featureImageFile != "" ?
                                 <div className="w-100 text-center d-flex align-items-center justify-content-center" >
-                                    <div style={{ height: 325, width: 325 }}>
+                                    <div style={{ height: '90vw', width: '90vw' }}>
                                         <img
                                             src={`/assets/images/TourMode/${TourAlias}/${actExhibit?.featureImageFile}.png`}
                                             alt=""
@@ -250,7 +250,7 @@ export default function TourMode() {
                                     </div>
                                 </div> :
                                 <div className="w-100 text-center d-flex align-items-center justify-content-center" >
-                                    <div style={{ height: 325, width: 325 }}>
+                                    <div style={{ height: '90vw', width: '90vw' }}>
                                         <img
                                             src={`/assets/images/no-img.png`}
                                             alt=""
@@ -264,32 +264,32 @@ export default function TourMode() {
                                     <div className="row align-items-center">
                                         <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 75, height: "auto" }} onClick={prevExhibit} />
                                         <div className="col">
-                                            <h4 className="text-center mt-3 text-20 marquee">{actExhibit?.title}</h4>
+                                            <h4 className="text-start mt-3 text-20 marquee">{actExhibit?.title}</h4>
                                             <h6 className="text-center text-12">{actExhibit.subtitle}</h6>
                                         </div>
                                         <img src="/assets/images/icon/next.svg" alt="" style={{ width: 75, height: "auto" }} onClick={nextExhibit} />
                                     </div>
                                     :
                                     <div className="w-100">
-                                        <div style={{ maxWidth: 325, overflow: "hidden", position: "relative", margin: "0px auto" }}>
+                                        <div style={{ overflow: "hidden", position: "relative", margin: "0px auto" }}>
                                             <div className="d-inline-flex">
-                                                <h4 className="text-center mt-3 text-20 marquee">{actExhibit?.title}</h4>
-                                                <h4 className="text-center mt-3 text-20 marquee ml-3">{actExhibit?.title}</h4>
+                                                <h4 className="text-start mt-3 text-20">{actExhibit?.title}</h4>
                                             </div>
+                                            <h6 className="text-start text-12 text--subtitle-gray">{actExhibit?.subtitle}</h6>
+                                            <h6 className="text-start text-12 text--gray">{actExhibit?.unit}</h6>
                                         </div>
-                                        <h6 className="text-center text-12">{actExhibit?.subtitle}</h6>
+                                        {actExhibit?.audioFileName != "" ?
+                                            <>
+                                                <MusicPlayer
+                                                    src={`/assets/audios/${TourAlias}-tour-${locale}/${actExhibit?.audioFileName}.mp3`}
+                                                    isAutoPlay={true}
+                                                    isAutoNext={true}
+                                                    prevExhibit={() => { prevExhibit() }}
+                                                    nextExhibit={() => { nextExhibit() }}
+                                                />
+                                            </> : null
+                                        }
                                     </div>
-                            }
-                            {actExhibit?.audioFileName != "" ?
-                                <>
-                                    <MusicPlayer
-                                        src={`/assets/audios/${TourAlias}-tour-${locale}/${actExhibit?.audioFileName}.mp3`}
-                                        isAutoPlay={true}
-                                        isAutoNext={true}
-                                        prevExhibit={() => { prevExhibit() }}
-                                        nextExhibit={() => { nextExhibit() }}
-                                    />
-                                </> : null
                             }
                         </div> :
                         <div className="d-flex align-items-center justify-content-center" style={{ height: 'calc(100vh - 115px)' }}>{/** 完成目前這個TourMode */}

@@ -24,7 +24,7 @@ export default function TourTemplate(props: any) {
                 />
             </Head>
             <Navigation />
-            <div className="container" style={{ paddingBottom: "100px", overflowY: "scroll" }}>
+            <div className="container animate__animated animate__fadeIn" style={{ paddingBottom: "100px", overflowY: "scroll" }}>
                 {props.children}
             </div>
         </React.Fragment>
