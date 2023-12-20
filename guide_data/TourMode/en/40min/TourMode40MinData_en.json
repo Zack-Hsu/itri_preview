@@ -1,15 +1,15 @@
 [
   {
-    "unit": "A洞見：先鋒的視野",
+    "unit": "Insight: Vision of Vanguards",
     "map_no": "map1",
-    "subtitle": " A    Insight: Vision of Vanguards",
+    "subtitle": "Insight: Vision of Vanguards",
     "title": "Overview",
     "audioFileName": "A-1",
     "description": "Zone A    Insight: Vision of Vanguards\nUpon entering the museum, visitors can watch the video \"Insight: Vision of Vanguards\", which tells the story of how Sun Yun-Suan established ITRI, laying a solid foundation for Taiwan's early economy. In 1971, Taiwan, officially the Republic of China (ROC), was expelled from the United Nations. Additionally, Japan and the United States also broke off diplomatic ties with the ROC in 1972 and 1978, respectively. This, coupled with increasing wages in domestic labor-intensive industries and other issues, began to have a negative effect on Taiwan’s international competitiveness. After realizing that Taiwan was falling behind, the then-Minister of Economic Affairs, Sun Yun-Suan, championed the technological transformation of the Taiwanese economy. To achieve the goal, he merged three main institutes, the Union Industrial Research Institute, the Union Mining Research Institute, and the Metal Industry Research Institute, into the Industrial Technology Research Institute (ITRI), a foundation that operates independently from government. On August 10th, 1972, the draft Industrial Technology Research Institute Establishment Act was submitted to the Legislative Yuan, sparking a heated debate. After Sun Yun-Suan provided multiple explanations to the public, the Legislative Yuan finally passed the Act on January 25th, 1973. On July 5th of the same year, ITRI was formally founded, and it has ever since remained steadfast in its mission to ensure that \"The future of the industry is always in our hearts.\"",
     "featureImageFile": "A-1"
   },
   {
-    "unit": "單元1、點燃：護國的矽金─半導體產業",
+    "unit": "Burgeoning: The Guardian of Taiwan - Semiconductor Industry",
     "map_no": "map2",
     "subtitle": "Creating History over Breakfast",
     "title": "Overview",
@@ -18,7 +18,7 @@
     "featureImageFile": "1-1"
   },
   {
-    "unit": "單元1、點燃：護國的矽金─半導體產業",
+    "unit": "Burgeoning: The Guardian of Taiwan - Semiconductor Industry",
     "map_no": "map2",
     "subtitle": "Creating History over Breakfast",
     "title": "The starting point of the semiconductor industry: the miniature model of the 7-person breakfast meeting",
@@ -27,7 +27,7 @@
     "featureImageFile": "1-2"
   },
   {
-    "unit": "單元1、點燃：護國的矽金─半導體產業",
+    "unit": "Burgeoning: The Guardian of Taiwan - Semiconductor Industry",
     "map_no": "map3",
     "subtitle": "The Beginning of a Miracle",
     "title": "ITRI sent representatives to receive training at RCA in the USA",
@@ -36,7 +36,7 @@
     "featureImageFile": "1-3"
   },
   {
-    "unit": "單元1、點燃：護國的矽金─半導體產業",
+    "unit": "Burgeoning: The Guardian of Taiwan - Semiconductor Industry",
     "map_no": "map3",
     "subtitle": "The Beginning of a Miracle",
     "title": "Taiwan's first commercial IC-based electronic watch",
@@ -45,7 +45,7 @@
     "featureImageFile": "1-4"
   },
   {
-    "unit": "單元1、點燃：護國的矽金─半導體產業",
+    "unit": "Burgeoning: The Guardian of Taiwan - Semiconductor Industry",
     "map_no": "map4",
     "subtitle": "Rooted in the Local Enterprises",
     "title": "Establishment of \"UMC\", Taiwan's first semiconductor company ",
@@ -54,7 +54,7 @@
     "featureImageFile": "1-5"
   },
   {
-    "unit": "單元1、點燃：護國的矽金─半導體產業",
+    "unit": "Burgeoning: The Guardian of Taiwan - Semiconductor Industry",
     "map_no": "map4",
     "subtitle": "Rooted in the Local Enterprises",
     "title": "Groundbreaking ceremony of Taiwan's first 6” large-scale VLSI experimental plant  and spun off  \"TSMC\" ",
@@ -63,7 +63,7 @@
     "featureImageFile": "1-6"
   },
   {
-    "unit": "單元1、點燃：護國的矽金─半導體產業",
+    "unit": "Burgeoning: The Guardian of Taiwan - Semiconductor Industry",
     "map_no": "map5",
     "subtitle": "Expanding into Optoelectronics",
     "title": "Development of 2” red LED chips and spun off \"Epistar Corporation\" ",
@@ -72,7 +72,7 @@
     "featureImageFile": "1-7"
   },
   {
-    "unit": "單元1、點燃：護國的矽金─半導體產業",
+    "unit": "Burgeoning: The Guardian of Taiwan - Semiconductor Industry",
     "map_no": "map5",
     "subtitle": "Expanding into Optoelectronics",
     "title": "Cholesteric Liquid Crystal",
@@ -81,7 +81,7 @@
     "featureImageFile": "1-8"
   },
   {
-    "unit": "單元1、點燃：護國的矽金─半導體產業",
+    "unit": "Burgeoning: The Guardian of Taiwan - Semiconductor Industry",
     "map_no": "map6",
     "subtitle": "Endeavoring to Make SoC",
     "title": "Parallel Architecture Core Digital Signal Processor (PAC DSP)",
@@ -90,7 +90,7 @@
     "featureImageFile": "1-9"
   },
   {
-    "unit": "單元1、點燃：護國的矽金─半導體產業",
+    "unit": "Burgeoning: The Guardian of Taiwan - Semiconductor Industry",
     "map_no": "map7",
     "subtitle": "Envisioning the Future of Intelligence",
     "title": "Spin Orbit Torque Magnetic RAM (SOT-MRAM) wafer",
@@ -99,7 +99,7 @@
     "featureImageFile": "1-10"
   },
   {
-    "unit": "單元1、點燃：護國的矽金─半導體產業",
+    "unit": "Burgeoning: The Guardian of Taiwan - Semiconductor Industry",
     "map_no": "map7",
     "subtitle": "Envisioning the Future of Intelligence",
     "title": "Supply Chain of the Semiconductor Industry",
@@ -108,16 +108,16 @@
     "featureImageFile": "1-11"
   },
   {
-    "unit": "單元2、吹響：數位的號角─資通訊產業",
+    "unit": "Sounding: Digital Horn - ICT Industry",
     "map_no": "map8",
-    "subtitle": "2. Sounding - Digital Horn - ICT Industry",
+    "subtitle": "Sounding: Digital Horn - ICT Industry",
     "title": "Overview",
     "audioFileName": "2-1",
     "description": "Section 2 Sounding - Digital Horn - ICT Industry\nSection 2 of the exhibition showcases ITRI’s leadership in the face of three trends in the ICT Industry. The first trend is “hearing the call of the digital horn.\", introducing some of ITRI's important contributions to Taiwan's computer industry. In 1983, ITRI developed Taiwan's first personal computer, the IBM PC/XT-compatible PC on display. At the time, ITRI was collaborating with five companies, including Acer, Fung-Ye Adi, Sony, and Chunghwa, to develop this innovative product in a multi-client program. The label on the computer is marked ‘Synco’, indicating that ITRI's technology transfer had been successfully completed, and the mass production of the computer case was commissioned to Sony.",
     "featureImageFile": "2-1"
   },
   {
-    "unit": "單元2、吹響：數位的號角─資通訊產業",
+    "unit": "Sounding: Digital Horn - ICT Industry",
     "map_no": "map9",
     "subtitle": "Hearing the Call of Technology",
     "title": "Taiwan's first personal computer, the IBM PC/XT-compatible PC",
@@ -126,7 +126,7 @@
     "featureImageFile": "2-2"
   },
   {
-    "unit": "單元2、吹響：數位的號角─資通訊產業",
+    "unit": "Sounding: Digital Horn - ICT Industry",
     "map_no": "map9",
     "subtitle": "Hearing the Call of Technology",
     "title": "Domestically-produced notebook computer",
@@ -135,7 +135,7 @@
     "featureImageFile": "2-3"
   },
   {
-    "unit": "單元2、吹響：數位的號角─資通訊產業",
+    "unit": "Sounding: Digital Horn - ICT Industry",
     "map_no": "map10",
     "subtitle": "The Desire for Connection",
     "title": "10 Mbps Ethernet Switch",
@@ -144,7 +144,7 @@
     "featureImageFile": "2-4"
   },
   {
-    "unit": "單元2、吹響：數位的號角─資通訊產業",
+    "unit": "Sounding: Digital Horn - ICT Industry",
     "map_no": "map10",
     "subtitle": "The Desire for Connection",
     "title": "ADSL CPUPart 3",
@@ -153,7 +153,7 @@
     "featureImageFile": "2-5"
   },
   {
-    "unit": "單元2、吹響：數位的號角─資通訊產業",
+    "unit": "Sounding: Digital Horn - ICT Industry",
     "map_no": "map10",
     "subtitle": "The Desire for Connection",
     "title": "8x speed DVD optical pickup head",
@@ -162,7 +162,7 @@
     "featureImageFile": "2-6"
   },
   {
-    "unit": "單元2、吹響：數位的號角─資通訊產業",
+    "unit": "Sounding: Digital Horn - ICT Industry",
     "map_no": "map11",
     "subtitle": "Changing the Tide of Industry",
     "title": "Dual-band  RF transceiver IC for GSM",
@@ -171,16 +171,16 @@
     "featureImageFile": "2-7"
   },
   {
-    "unit": "單元3、轉化，物質的關鍵：材化產業 ",
+    "unit": "Transforming: Key to Materialization - Material and Chemical Industry",
     "map_no": "map12",
-    "subtitle": "Combining Flexible and Rigid PCB to Co-create Value ",
+    "subtitle": "Combining Flexible and Rigid PCB to Co-create Value",
     "title": "2-layer flexible copper clad laminate (2L-FCCL)",
     "audioFileName": "3-1",
     "description": "Section 3 - Transforming: Key to Materialization - Material and Chemical Industry\nMaterials are known as the mother of industry, and also the foundation of all industries. In the section Transforming: Key to Materialization, we will unveil the secrets of the industrial upgrade of MIT or ‘made in Taiwan’. In the future, hardware will be more valuable than software which is evident from the following exhibit, the first 2L flexible printed circuit board developed by ITRI in 1996. With its light weight and high flexibility, it met the market trend of the time and pioneered the PCB soft board industry. It is used in high-end system products such as flat panel displays and smartphones in combination with rigid copper foil substrates. ITRI's pioneering development of PCB materials from scratch helped Taiwan become the world's leading PCB supplier.",
     "featureImageFile": "3-1"
   },
   {
-    "unit": "單元3、轉化，物質的關鍵：材化產業 ",
+    "unit": "Transforming: Key to Materialization - Material and Chemical Industry",
     "map_no": "map13",
     "subtitle": "Smaller and More Heat-Resistant",
     "title": "National Invention and Creation Award:  technology display of broadband decoupling component",
@@ -189,7 +189,7 @@
     "featureImageFile": "3-2"
   },
   {
-    "unit": "單元3、轉化，物質的關鍵：材化產業 ",
+    "unit": "Transforming: Key to Materialization - Material and Chemical Industry",
     "map_no": "map14",
     "subtitle": "Lighter than Aluminum, Stronger than Steel",
     "title": "Bicycle frame created using Giant’s TCR carbon fiber composite materials",
@@ -198,7 +198,7 @@
     "featureImageFile": "3-3"
   },
   {
-    "unit": "單元3、轉化，物質的關鍵：材化產業 ",
+    "unit": "Transforming: Key to Materialization - Material and Chemical Industry",
     "map_no": "",
     "subtitle": "Lighter than Aluminum, Stronger than Steel",
     "title": "The industrial diffusion efficiency chart of carbon fiber composites",
@@ -207,7 +207,7 @@
     "featureImageFile": "3-4"
   },
   {
-    "unit": "單元3、轉化，物質的關鍵：材化產業 ",
+    "unit": "Transforming: Key to Materialization - Material and Chemical Industry",
     "map_no": "map15",
     "subtitle": "Softer and More Flexible than Genuine Leather",
     "title": "Ultra-fine fiber synthetic leather football shoe manufactured by San Fang Chemical Industry CO., LTD",
@@ -216,25 +216,25 @@
     "featureImageFile": "3-5"
   },
   {
-    "unit": "單元3、轉化，物質的關鍵：材化產業 ",
+    "unit": "Transforming: Key to Materialization - Material and Chemical Industry",
     "map_no": "map16",
-    "subtitle": " The Fitter the Smarter",
+    "subtitle": "The Fitter the Smarter",
     "title": "Photothermal clothing",
     "audioFileName": "3-6",
     "description": "Feel free to touch Photothermal Fabricr. It might look ordinary, but this is the result of the integration of the textile and electronics industries. In 2015, ITRI developed functional nano photothermal powder for textile application. The powder, which is made of transparent conductive oxides (TCOs) commonly used in electronic touch panels, was incorporated into the fibers of clothing. The TCOs absorb light and heat, such as that emitted from the human body, causing the temperature of the textile to increase. This discovery led to the development of a unique thermal underwear.",
     "featureImageFile": "3-6"
   },
   {
-    "unit": "單元3、轉化，物質的關鍵：材化產業 ",
+    "unit": "Transforming: Key to Materialization - Material and Chemical Industry",
     "map_no": "",
-    "subtitle": " The Fitter the Smarter",
+    "subtitle": "The Fitter the Smarter",
     "title": "NIR shielding clothing",
     "audioFileName": "3-7",
     "description": "What's more impressive is that after adjusting the characteristics of this powder material, it was found that it could also be used to block ultraviolet rays and reflect infrared rays, enabling it to be used to make cooling clothes. ITRI developed innovative technologies and collaborated with upstream and downstream manufacturers in the powder, fiber, and apparel industries to create new economic benefits for functional textiles and expand the international market.",
     "featureImageFile": "3-7"
   },
   {
-    "unit": "單元4、驅動：世紀的引擎─車輛產業",
+    "unit": "Driving: Engine of the Century - Automobile Industry",
     "map_no": "map17",
     "subtitle": "Advancing Towards Home-grown Propulsion Systems",
     "title": "The timeline chart of key developments - Advancing towards Autonomous Propulsion System",
@@ -243,7 +243,7 @@
     "featureImageFile": "4-1"
   },
   {
-    "unit": "單元4、驅動：世紀的引擎─車輛產業",
+    "unit": "Driving: Engine of the Century - Automobile Industry",
     "map_no": "map18",
     "subtitle": "Collectively Created Blueprint",
     "title": "The first prototype of a shared engine for automobiles (1.2L)",
@@ -252,7 +252,7 @@
     "featureImageFile": "無圖片"
   },
   {
-    "unit": "單元4、驅動：世紀的引擎─車輛產業",
+    "unit": "Driving: Engine of the Century - Automobile Industry",
     "map_no": "",
     "subtitle": "Collectively Created Blueprint",
     "title": "The first V-twin engine for motorcycles (250c.c.)",
@@ -261,7 +261,7 @@
     "featureImageFile": "無圖片"
   },
   {
-    "unit": "單元4、驅動：世紀的引擎─車輛產業",
+    "unit": "Driving: Engine of the Century - Automobile Industry",
     "map_no": "",
     "subtitle": "Collectively Created Blueprint",
     "title": "The second shared engine for hybrid cars(2.0L)",
@@ -270,16 +270,16 @@
     "featureImageFile": "無圖片"
   },
   {
-    "unit": "單元B：締造：時代的印記",
+    "unit": "Creating:  Imprint of the Times",
     "map_no": "map19",
-    "subtitle": "B. Creating:  Imprint of the Times",
+    "subtitle": "Creating:  Imprint of the Times",
     "title": "Overview",
     "audioFileName": "5-1",
     "description": "Zone B Creating:  Imprint of the Times\nIn Creating:  Imprint of the Times, the exhibition platform uses multimedia and digital images with a wave motif to present a timeline of the eras flowing forward as the spatial axis, which runs through the global environment, Taiwan's industrial development, and ITRI's role as an innovator. As we go through the timeline of the eras in the center, we can see 3D printed models of the major research milestones of ITRI from different periods, as well as exhibits and text displays. These exhibits illustrate ITRI’s history of innovation, from nurturing emerging technologies to promoting technology diffusion and driving Taiwan's industrial development.\nDisplaying a chronicle of significant industrial events and milestones from 1970 to the present day, the platform is divided into five decades, with each decade serving as a distinct interval. When facing the five vertical exhibition panels on the central axis, we can read the history of each decade on the exhibition platform. The physical 3D printed models displayed on the contour line at the farthest end showcase the global trends and historical events of Taiwan's industries. The physical and digital exhibits closer to us are the milestone masterpieces of ITRI's research in that era. ",
     "featureImageFile": "B-1"
   },
   {
-    "unit": "單元B：締造：時代的印記",
+    "unit": "Creating:  Imprint of the Times",
     "map_no": "map20",
     "subtitle": "1970-1979 Turning Crisis into Opportunity",
     "title": "Intro",
@@ -288,7 +288,7 @@
     "featureImageFile": "無圖片"
   },
   {
-    "unit": "單元5、串連：黑手的聚落─精密機械產業",
+    "unit": "Connecting: Cluster of Machine Tools - Precision Machinery Industry",
     "map_no": "map21",
     "subtitle": "Tying Invisible Links",
     "title": "Linear motor drive high-speed machining center miniature model",
@@ -297,7 +297,7 @@
     "featureImageFile": "5-1"
   },
   {
-    "unit": "單元5、串連：黑手的聚落─精密機械產業",
+    "unit": "Connecting: Cluster of Machine Tools - Precision Machinery Industry",
     "map_no": "",
     "subtitle": "Tying Invisible Links",
     "title": "High-speed spindle",
@@ -306,7 +306,7 @@
     "featureImageFile": "5-2"
   },
   {
-    "unit": "單元6、守護：生命的健康─生醫產業",
+    "unit": "Guarding: Health of People - Biomedical Industry",
     "map_no": "map22",
     "subtitle": "How can we detect health problems?",
     "title": "Biochip",
@@ -315,7 +315,7 @@
     "featureImageFile": "無圖片"
   },
   {
-    "unit": "單元6、守護：生命的健康─生醫產業",
+    "unit": "Guarding: Health of People - Biomedical Industry",
     "map_no": "",
     "subtitle": "How can we detect health problems?",
     "title": "AI Decision Support Technology of Fundus Image in Diabetes Mellitus",
@@ -324,7 +324,7 @@
     "featureImageFile": "無圖片"
   },
   {
-    "unit": "單元6、守護：生命的健康─生醫產業",
+    "unit": "Guarding: Health of People - Biomedical Industry",
     "map_no": "",
     "subtitle": "How can we detect health problems?",
     "title": "iPMx Molecular Rapid Test System",
@@ -333,7 +333,7 @@
     "featureImageFile": "6-3"
   },
   {
-    "unit": "單元6、守護：生命的健康─生醫產業",
+    "unit": "Guarding: Health of People - Biomedical Industry",
     "map_no": "map23",
     "subtitle": "How can we heal the body?",
     "title": "Integrated Ophthalmic Technologies for Glaucoma and Age-Related Macular Degeneration",
@@ -342,16 +342,16 @@
     "featureImageFile": "無圖片"
   },
   {
-    "unit": "單元6、守護：生命的健康─生醫產業",
+    "unit": "Guarding: Health of People - Biomedical Industry",
     "map_no": "map24",
     "subtitle": "How can we embrace true health?",
     "title": "Natural Product Bugu-S for SleepPart 2",
     "audioFileName": "6-5",
-    "description": " How can we embrace true health? focuses on care and health. The technology of the natural dietary supplement Bugu-S sleep aid medicine has been transferred to the President Biotech Group and is now available on the market.",
+    "description": "How can we embrace true health? focuses on care and health. The technology of the natural dietary supplement Bugu-S sleep aid medicine has been transferred to the President Biotech Group and is now available on the market.",
     "featureImageFile": "6-5"
   },
   {
-    "unit": "單元6、守護：生命的健康─生醫產業",
+    "unit": "Guarding: Health of People - Biomedical Industry",
     "map_no": "",
     "subtitle": "How can we embrace true health?",
     "title": "A Smart-Care Solution for Chronic Wound (iSCare)",
@@ -360,16 +360,16 @@
     "featureImageFile": "無圖片"
   },
   {
-    "unit": "單元7、永續：共生的哲學─永續產業",
+    "unit": "Sustainability: Philosophy of Coexistence - Sustainable Industry",
     "map_no": "map25",
-    "subtitle": "7.Sustainability: Philosophy of Coexistence - Sustainable Industry",
+    "subtitle": "Sustainability: Philosophy of Coexistence - Sustainable Industry",
     "title": "Overview",
     "audioFileName": "7-1",
     "description": "Section 7 Sustainability: Philosophy of Coexistence - Sustainable Industry\nIn the Sustainability: Philosophy of Coexistence section, we shift our focus from people to the environment. An image of a luminous Earth revolves, telling the story of ITRI's contributions to environmental protection. Click on the iPad in front of it to activate a multimedia interactive program, allowing you to explore how ITRI is building a future of coexistence, mutual benefit, and symbiosis with our planet through five sustainable approaches.",
     "featureImageFile": "7-1"
   },
   {
-    "unit": "單元7、永續：共生的哲學─永續產業",
+    "unit": "Sustainability: Philosophy of Coexistence - Sustainable Industry",
     "map_no": "map26",
     "subtitle": "Energy borrowed from nature",
     "title": "Tunnel oxide passivated contact (TOPCon) solar cells",
@@ -378,7 +378,7 @@
     "featureImageFile": "7-2"
   },
   {
-    "unit": "單元7、永續：共生的哲學─永續產業",
+    "unit": "Sustainability: Philosophy of Coexistence - Sustainable Industry",
     "map_no": "map27",
     "subtitle": "Methods for Restoring the world",
     "title": "Qwater water purification technology",
@@ -387,7 +387,7 @@
     "featureImageFile": "7-3"
   },
   {
-    "unit": "單元7、永續：共生的哲學─永續產業",
+    "unit": "Sustainability: Philosophy of Coexistence - Sustainable Industry",
     "map_no": "map28",
     "subtitle": "The Necessity of Making Manufacturing Clean",
     "title": "High-efficiency Calcium Looping Technology",
@@ -396,7 +396,7 @@
     "featureImageFile": "7-4"
   },
   {
-    "unit": "單元7、永續：共生的哲學─永續產業",
+    "unit": "Sustainability: Philosophy of Coexistence - Sustainable Industry",
     "map_no": "map29",
     "subtitle": "The potential of daily practices",
     "title": "Smart Electricity Meter",
@@ -405,7 +405,7 @@
     "featureImageFile": "7-5"
   },
   {
-    "unit": "單元7、永續：共生的哲學─永續產業",
+    "unit": "Sustainability: Philosophy of Coexistence - Sustainable Industry",
     "map_no": "",
     "subtitle": "The potential of daily practices",
     "title": "Electric Vehicle Charging Station",
@@ -414,72 +414,72 @@
     "featureImageFile": "7-6"
   },
   {
-    "unit": "單元7、永續：共生的哲學─永續產業",
+    "unit": "Sustainability: Philosophy of Coexistence - Sustainable Industry",
     "map_no": "map30",
-    "subtitle": " Born for Regeneration",
-    "title": "Application and R&D technology for regenerative and recycling ocean waste plastic materials ",
+    "subtitle": "Born for Regeneration",
+    "title": "Application and R&D technology for regenerative and recycling ocean waste plastic materials",
     "audioFileName": "7-7",
     "description": "Topic 5 is Technologies Born for Regeneration. ITRI's work to achieve waste reduction, carbon capture efficiency, and circular economy is represented here through the Application and R&D technology for regenerative and recycling ocean waste plastic materials. ITRI developed this technology in collaboration with Lite-On Technology in 2018. Concern about marine debris pollution has become a global issue, second only to climate change. This issue echoes the United Nations Sustainable Development Goal 14, which calls for reducing marine pollution and protecting the Earth's ecology.\nApart from these physical artifacts, you can now explore more artifacts in the Earth interactive multimedia. Start exploring now!",
     "featureImageFile": "7-7"
   },
   {
-    "unit": "單元C、共創：產業的群山",
+    "unit": "Co-creation: Leaders in Their Industries",
     "map_no": "map31",
-    "subtitle": "C.  Co-creation: Leaders in Their Industries",
+    "subtitle": "Co-creation: Leaders in Their Industries",
     "title": "Overview",
     "audioFileName": "C-1",
     "description": "Zone C Co-creation: Leaders in Their Industries\nIn the \" Co-creation: Leaders in Their Industries\" section, we use videos to render the contribution and influence of ITRI in various industries such as semiconductors, information and communications, materials and chemicals, vehicles, precision machinery, biomedicine, and sustainability.\nThe film opens with vistas of the majestic mountains of Taiwan and tells the story of ITRI's commitment to building Taiwan's industrial mountains. Three large screens illustrate three levels of intertwined industrial diversity—\"micro professional technology,\" \"macro industrial scale,\" and \"Taiwan's contemporary vitality\". Together, they make up the beautiful picture that is Taiwan today; a scene that ITRI created in collaboration with countless businesses to build a better future for the nation and its citizens.",
     "featureImageFile": "C-1"
   },
   {
-    "unit": "單元D、維新：卓越的心法",
+    "unit": "Reforming: Way of Excellence",
     "map_no": "map32",
-    "subtitle": "Ｄ. Reforming:  Way of Excellence",
+    "subtitle": "Reforming: Way of Excellence",
     "title": "Overview",
     "audioFileName": "D-1",
     "description": "Zone D Reforming:  Way of Excellence\nITRI, The Industrial Technology Research Institution, is a leading research institute in Taiwan, and has partnered with industries to develop cutting-edge technologies and assist in the establishment of new sectors, sparking trends of entrepreneurship. In the section of Reforming:  Way of Excellence, ITRI will share its unique insights and management wisdom it employs to inspire continued innovation.",
     "featureImageFile": "D-1"
   },
   {
-    "unit": "單元D、維新：卓越的心法",
+    "unit": "Reforming: Way of Excellence",
     "map_no": "map33",
-    "subtitle": "Ｄ. Reforming:  Way of Excellence",
+    "subtitle": "Reforming: Way of Excellence",
     "title": "Yu Shiaw-Shian’s business card while serving at ERSO i",
     "audioFileName": "D-2",
     "description": "The left exhibit area features artifacts from ITRI’s alumni and colleagues, shedding some light on the working life at ITRI, the culture of office routine and research lab sites. We focus on five business cards representing five ITRI logos from different periods, each with its own special symbolic meaning.\nIn the early days, ITRI did not have a unified corporate identity logo like the current one in sky blue. Some units even designed their own logos. One of them is Yu Shiaw-Shian’s business card, the director of the Electronic Research and Service Organization (ERSO) from 1987. It features a red IC logo, representing the culture of ERSO, emphasizing that ITRI is an open, autonomous, and innovative environment that encourages young people to dream, take responsibility, and work together. This spirit is the foundation of ITRI's mission to innovate the industry.",
     "featureImageFile": "無圖片"
   },
   {
-    "unit": "單元D、維新：卓越的心法",
+    "unit": "Reforming: Way of Excellence",
     "map_no": "map34",
-    "subtitle": "Ｄ. Reforming:  Way of Excellence",
+    "subtitle": "Reforming: Way of Excellence",
     "title": "Software application development and implementation guidelines",
     "audioFileName": "D-3",
     "description": "In the third drawer on the right side of the exhibition area are, the Software application development and implementation guidelines. This is a set of guidelines adopted by ITRI in the early 1990s based on the basic principles of the International Organization for Standardization (ISO). It provides a common set of procedures for the development of chip, hardware, software, and system products. These guidelines help personnel to record the development process, allowing everyone to participate and share. The Guidelines helped ITRI become the first research organization in Taiwan to be certified by ISO 9001. As thousands of ITRI alumni have been hired by companies in the science park over the years, they have also introduced ITRI's systems and practices, which have had a significant impact on many technology companies in the Hsinchu Science Park.",
     "featureImageFile": "無圖片"
   },
   {
-    "unit": "單元D、維新：卓越的心法",
+    "unit": "Reforming: Way of Excellence",
     "map_no": "map35",
-    "subtitle": "Ｄ. Reforming:  Way of Excellence",
+    "subtitle": "Reforming: Way of Excellence",
     "title": "STAY TRUE TO THE ORIGINAL ASPIRATION,\nBE AGILE IN INNOVATION",
     "audioFileName": "D-4",
     "description": "In Zone D, three screens play interviews with some of ITRI's distinguished scholars, chairpersons, and presidents, who have witnessed the milestones in ITRI’s history. The interviews present ITRI's organizational culture, strategy, and contributions, and help visitors understand how ITRI has become a valuable partner for industry innovation in Taiwan.",
     "featureImageFile": "D-4"
   },
   {
-    "unit": "單元D、維新：卓越的心法",
+    "unit": "Reforming: Way of Excellence",
     "map_no": "",
-    "subtitle": "Ｄ. Reforming:  Way of Excellence",
+    "subtitle": "Reforming: Way of Excellence",
     "title": "Innovation is never easy, and making a strategic exit is even harder",
     "audioFileName": "D-5",
     "description": "ITRI always adheres to its core values of \"altruism\", which puts \"industrial development\" first, and knows that it can respond to the changes and needs of industry with its rich experience and accumulated knowledge, whilst maintaining the flexibility to be innovative. On the right wall is some calligraphy by the former president of ITRI, Shih Chintay which translates as \" Innovation is never easy, and making a strategic exit is even harder\". The essence of ITRI's philosophy is encapsulated in the message that every technological accomplishment should be shared with the industry, and it should ultimately empower the industry to surpass and, eventually, succeed ITRI.",
     "featureImageFile": "無圖片"
   },
   {
-    "unit": "單元D、維新：卓越的心法",
+    "unit": "Reforming: Way of Excellence",
     "map_no": "map36",
-    "subtitle": "Ｄ. Reforming:  Way of Excellence",
+    "subtitle": "Reforming: Way of Excellence",
     "title": "The end",
     "audioFileName": "D-6",
     "description": "Finally, we hope ITRI's commitment to innovation is clearly evident from this exhibition, which begins and ends with the inspirational phrases “Stay true, agile, and creative” and \"Innovative technology leads the future.” This is the moment when ITRI can reflect on its history, live in the present, and be innovative for a better future.\nThis is the end of the audio tour. Thank you for listening.",

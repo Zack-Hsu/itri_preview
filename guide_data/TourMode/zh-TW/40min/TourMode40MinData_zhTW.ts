@@ -1,24 +1,24 @@
 export default [
   {
-    unit: "A洞見：先鋒的視野",
+    unit: "洞見：先鋒的視野",
     map_no: "map1",
-    subtitle: "A洞見：先鋒的視野",
-    title: "總攬",
+    subtitle: "洞見：先鋒的視野",
+    title: "總覽",
     audioFileName: "A-1",
     description: "展區A洞見：先鋒的視野\n正對大門入口播放的「洞見：先鋒的視野」影片，以早期臺灣重要的經濟推手─孫運璿先生，成立工研院的故事為開場。1971到1973年間臺灣接續發生退出聯合國、臺日/台美斷交等重大事件，而國內勞力密集產業因為工資上漲等因素，逐漸失去國際競爭力，當時擔任經濟部長的孫運璿先生深覺臺灣「再不做，就趕不上了！唯有全國上下發展科技才能讓經濟轉型」。因此決定將經濟部所屬的聯合工業研究所、聯合礦業研究所以及金屬工業研究所等3個單位合併成立一個研究院，且以財團法人的方式運作，1972年8月10日「工業技術研究院設置條例草案」送進立法院後引起廣大討論，反對聲浪一波接一波。在部長孫運璿耐心地反覆說明之下，終於1973年1月25日立法院三讀通過，同年7月5日工業技術研究院正式成立。自此工研院始終保持著「產業未來，長在我心」的初心精神。",
     featureImageFile: "A-1"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "點燃：護國的矽金─半導體產業 ",
     map_no: "map2",
     subtitle: "創造歷史的一頓早餐",
-    title: "總攬",
+    title: "總覽",
     audioFileName: "1-1",
     description: "單元1、點燃：護國的矽金─半導體產業\n\n外突的展櫃陳列〈半導體產業起點─7人早餐會微縮模型〉。1974年2月7日在臺北市一家早餐店潘文淵博士向當時的經濟部長孫運璿、交通部長高玉樹、工研院院長王兆振、電信研究所所長康寶煌、行政院秘書長費驊及電信總局局長方賢齊等人提議發展「積體電路計畫」，以帶動臺灣電子產業，並交由剛成立的工研院領導投入。同年9月，工研院增設「電子工業研究中心」，扛起電子產業升級轉型的重責大任，緊鑼密鼓地展開計畫。",
     featureImageFile: "1-1"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "點燃：護國的矽金─半導體產業 ",
     map_no: "map2",
     subtitle: "創造歷史的一頓早餐",
     title: "半導體產業起點─7人早餐會微縮模型",
@@ -27,7 +27,7 @@ export default [
     featureImageFile: "1-2"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "點燃：護國的矽金─半導體產業 ",
     map_no: "map3",
     subtitle: "奇蹟的開始",
     title: "工研院赴美國RCA受訓",
@@ -36,7 +36,7 @@ export default [
     featureImageFile: "1-3"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "點燃：護國的矽金─半導體產業 ",
     map_no: "map3",
     subtitle: "奇蹟的開始",
     title: "臺灣第一批商用IC電子錶",
@@ -45,7 +45,7 @@ export default [
     featureImageFile: "1-4"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "點燃：護國的矽金─半導體產業 ",
     map_no: "map4",
     subtitle: "在地扎根",
     title: "成立臺灣第一家半導體公司「聯華電子」",
@@ -54,7 +54,7 @@ export default [
     featureImageFile: "1-5"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "點燃：護國的矽金─半導體產業 ",
     map_no: "map4",
     subtitle: "在地扎根",
     title: "臺灣第一座六吋超大型積體電路(VLSI)實驗工廠動工，\n1987年衍生成立「台灣積體電路製造公司(台積電)」",
@@ -63,7 +63,7 @@ export default [
     featureImageFile: "1-6"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "點燃：護國的矽金─半導體產業 ",
     map_no: "map5",
     subtitle: "光電的拓展",
     title: "2吋紅光LED晶片，衍生成立「晶元光電」公司",
@@ -72,7 +72,7 @@ export default [
     featureImageFile: "1-7"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "點燃：護國的矽金─半導體產業 ",
     map_no: "map5",
     subtitle: "光電的拓展",
     title: "軟性膽固醇液晶顯示器",
@@ -81,7 +81,7 @@ export default [
     featureImageFile: "1-8"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "點燃：護國的矽金─半導體產業 ",
     map_no: "map6",
     subtitle: "挑戰系統晶片",
     title: "數位訊號處理器PAC DSP",
@@ -90,7 +90,7 @@ export default [
     featureImageFile: "1-9"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "點燃：護國的矽金─半導體產業 ",
     map_no: "map7",
     subtitle: "看見智慧的未來",
     title: "自旋霍爾磁性記憶體SOT-MRAM晶圓片",
@@ -99,7 +99,7 @@ export default [
     featureImageFile: "1-10"
   },
   {
-    unit: "單元1、點燃：護國的矽金─半導體產業",
+    unit: "點燃：護國的矽金─半導體產業 ",
     map_no: "map7",
     subtitle: "看見智慧的未來",
     title: "半導體產業鏈資訊設計圖",
@@ -108,16 +108,16 @@ export default [
     featureImageFile: "1-11"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "吹響：數位的號角─資通訊產業",
     map_no: "map8",
-    subtitle: "2.吹響：數位的號角─資通訊產業",
-    title: "總攬",
+    subtitle: "吹響：數位的號角─資通訊產業",
+    title: "總覽",
     audioFileName: "2-1",
     description: "單元2、吹響：數位的號角─資通訊產業\n\n單元2資通訊產業展示工研院引領產業面對的「三波」資通訊趨勢浪潮。第一波「聽見科技的呼喚」，首先介紹工研院對台灣電腦產業的重要貢獻。1983年工研院推出國內第一臺個人電腦，也就是展架上的〈IBM PC/XT相容個人電腦〉，當時當時第一次以「多客戶計畫」的方式，聯合宏碁、豐業、誠洲、新力、中華電腦等5家廠商，共同合作開發這款創新產品。這臺電腦文物上貼著新格牌的標籤，標示著工研院技術移轉成功，將主機的商品化量產交由「新力」廠商負責。",
     featureImageFile: "2-1"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "吹響：數位的號角─資通訊產業",
     map_no: "map9",
     subtitle: "聽見科技的呼喚",
     title: "國內第一台IBM PC/XT相容個人電腦",
@@ -126,7 +126,7 @@ export default [
     featureImageFile: "2-2"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "吹響：數位的號角─資通訊產業",
     map_no: "map9",
     subtitle: "聽見科技的呼喚",
     title: "國產筆記型電腦",
@@ -135,7 +135,7 @@ export default [
     featureImageFile: "2-3"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "吹響：數位的號角─資通訊產業",
     map_no: "map10",
     subtitle: "連結的渴望",
     title: "10 Mbps 乙太網路交換機",
@@ -144,7 +144,7 @@ export default [
     featureImageFile: "2-4"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "吹響：數位的號角─資通訊產業",
     map_no: "map10",
     subtitle: "連結的渴望",
     title: "ADSL中央處理器",
@@ -153,7 +153,7 @@ export default [
     featureImageFile: "2-5"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "吹響：數位的號角─資通訊產業",
     map_no: "map10",
     subtitle: "連結的渴望",
     title: "8倍速DVD光學讀取頭",
@@ -162,7 +162,7 @@ export default [
     featureImageFile: "2-6"
   },
   {
-    unit: "單元2、吹響：數位的號角─資通訊產業",
+    unit: "吹響：數位的號角─資通訊產業",
     map_no: "map11",
     subtitle: "改變產業的未來",
     title: "GSM雙頻收發器之射頻IC",
@@ -171,7 +171,7 @@ export default [
     featureImageFile: "2-7"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "轉化：物質的關鍵─材化產業 ",
     map_no: "map12",
     subtitle: "軟硬聯手共創價值",
     title: "2L軟性印刷電路板",
@@ -180,7 +180,7 @@ export default [
     featureImageFile: "3-1"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "轉化：物質的關鍵─材化產業 ",
     map_no: "map13",
     subtitle: "越小越耐熱",
     title: "國家發明創作獎─高寬頻去耦合元件技術展示箱",
@@ -189,7 +189,7 @@ export default [
     featureImageFile: "3-2"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "轉化：物質的關鍵─材化產業 ",
     map_no: "map14",
     subtitle: "比鋁還輕、比鋼還強",
     title: "捷安特TCR碳纖維複合材料自行車架",
@@ -198,7 +198,7 @@ export default [
     featureImageFile: "3-3"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "轉化：物質的關鍵─材化產業 ",
     map_no: "",
     subtitle: "比鋁還輕、比鋼還強",
     title: "碳纖維複合材料產業擴散效益圖",
@@ -207,7 +207,7 @@ export default [
     featureImageFile: "3-4"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "轉化：物質的關鍵─材化產業 ",
     map_no: "map15",
     subtitle: "比真皮還柔韌",
     title: "三芳化工代工超細纖維人工皮革足球鞋",
@@ -216,7 +216,7 @@ export default [
     featureImageFile: "3-5"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "轉化：物質的關鍵─材化產業 ",
     map_no: "map16",
     subtitle: "越貼身越智慧",
     title: "奈米光熱粉體發熱衣",
@@ -225,7 +225,7 @@ export default [
     featureImageFile: "3-6"
   },
   {
-    unit: "單元3、轉化，物質的關鍵：材化產業 ",
+    unit: "轉化：物質的關鍵─材化產業 ",
     map_no: "",
     subtitle: "越貼身越智慧",
     title: "奈米光熱粉體隔熱涼爽衣",
@@ -234,7 +234,7 @@ export default [
     featureImageFile: "3-7"
   },
   {
-    unit: "單元4、驅動：世紀的引擎─車輛產業",
+    unit: "驅動：世紀的引擎─車輛產業 ",
     map_no: "map17",
     subtitle: "往前邁進的自主動力系統",
     title: "往前邁進的自主動力年表系統資訊設計圖",
@@ -243,7 +243,7 @@ export default [
     featureImageFile: "4-1"
   },
   {
-    unit: "單元4、驅動：世紀的引擎─車輛產業",
+    unit: "驅動：世紀的引擎─車輛產業 ",
     map_no: "map18",
     subtitle: "共同描繪的藍圖",
     title: "第一部汽車共用引擎雛形(1.2L)",
@@ -252,7 +252,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元4、驅動：世紀的引擎─車輛產業",
+    unit: "驅動：世紀的引擎─車輛產業 ",
     map_no: "",
     subtitle: "共同描繪的藍圖",
     title: "第一部重型機車V型雙缸引擎(250c.c.)",
@@ -261,7 +261,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元4、驅動：世紀的引擎─車輛產業",
+    unit: "驅動：世紀的引擎─車輛產業 ",
     map_no: "",
     subtitle: "共同描繪的藍圖",
     title: "第二部汽車複合動力共用引擎(2.0L)",
@@ -270,16 +270,16 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元B：締造：時代的印記",
+    unit: "締造：時代的印記",
     map_no: "map19",
-    subtitle: "B. 締造：時代的印記",
-    title: "總攬",
+    subtitle: "締造：時代的印記",
+    title: "總覽",
     audioFileName: "B-1",
     description: "展區B 締造：時代的印記\n本單元「締造：時代的印記」，以展示平臺配合浪潮意象的多媒體數位影像，呈現「時代浪潮向前流動的時間軸」作為空間中軸，貫穿全球環境與臺灣產業發展及工研院所扮演的創新角色。我們沿著中軸平臺的時代海岸線行進，可以看見不同時代工研院研發大事紀的3D列印模型以及展品圖文陳列，來闡述工研院以宏觀的視野，在每個時代裡，孕育新興科技，推動技術擴散，帶動臺灣產業發展的歷史軌跡。\n平臺展示自1970年迄今的產業大事紀年表，以每十年為區間，共5個區間。當我們面向中軸5座直立的展版，可以閱讀展臺上每個十年的歷程，從最遠端等高線上陳列下來的實體3D列印模型，展示全球性趨勢和臺灣產業歷史事件等大環境，接近我們下方的實體與數位展品則是工研院在該時代研發的里程碑代表作。     ",
     featureImageFile: "B-1"
   },
   {
-    unit: "單元B：締造：時代的印記",
+    unit: "締造：時代的印記",
     map_no: "map20",
     subtitle: "1970-1979年 化危機為轉機",
     title: "說明",
@@ -288,7 +288,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元5、串連：黑手的聚落─精密機械產業",
+    unit: "串連：黑手的聚落─精密機械產業",
     map_no: "map21",
     subtitle: "繫起隱形的連結",
     title: "線型馬達高速切削加工機微縮模型",
@@ -297,7 +297,7 @@ export default [
     featureImageFile: "5-1"
   },
   {
-    unit: "單元5、串連：黑手的聚落─精密機械產業",
+    unit: "串連：黑手的聚落─精密機械產業",
     map_no: "",
     subtitle: "繫起隱形的連結",
     title: "高速主軸",
@@ -306,7 +306,7 @@ export default [
     featureImageFile: "5-2"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "守護：生命的健康─生醫產業",
     map_no: "map22",
     subtitle: "發現身體不適的作法",
     title: "生物晶片",
@@ -315,7 +315,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "守護：生命的健康─生醫產業",
     map_no: "",
     subtitle: "發現身體不適的作法",
     title: "眼底病變AI輔助診斷與偵測技術",
@@ -324,7 +324,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "守護：生命的健康─生醫產業",
     map_no: "",
     subtitle: "發現身體不適的作法",
     title: "iPMx 分子快速檢驗系統",
@@ -333,7 +333,7 @@ export default [
     featureImageFile: "6-3"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "守護：生命的健康─生醫產業",
     map_no: "map23",
     subtitle: "治癒身體的方法為何",
     title: "青光眼及濕式黃斑部病變眼藥水",
@@ -342,7 +342,7 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "守護：生命的健康─生醫產業",
     map_no: "map24",
     subtitle: "真正的健康是什麼",
     title: "Bugu-S舒眠類醫藥品",
@@ -351,7 +351,7 @@ export default [
     featureImageFile: "6-5"
   },
   {
-    unit: "單元6、守護：生命的健康─生醫產業",
+    unit: "守護：生命的健康─生醫產業",
     map_no: "",
     subtitle: "真正的健康是什麼",
     title: "慢性傷口智慧照護系統",
@@ -360,16 +360,16 @@ export default [
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "永續：共生的哲學─永續產業",
     map_no: "map25",
     subtitle: "永續概念總覽",
-    title: "總攬",
+    title: "總覽",
     audioFileName: "7-1",
     description: "單元7、永續：共生的哲學─永續產業\n\n進入「永續：共生的哲學」單元，我們將視野從人拉到環境，這裡有個發光的地球意象轉動著，訴說工研院為環境保護做出的貢獻。點擊前面的ipad就會喚醒多媒體互動程式，探索工研院如何透過5類永續之道，發展出與地球共存、共好、共生的未來。",
     featureImageFile: "7-1"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "永續：共生的哲學─永續產業",
     map_no: "map26",
     subtitle: "向自然借用的能量",
     title: "穿隧氧化層鈍化接觸（TOPCon）太陽能電池",
@@ -378,7 +378,7 @@ export default [
     featureImageFile: "7-2"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "永續：共生的哲學─永續產業",
     map_no: "map27",
     subtitle: "讓世界復原的方法",
     title: "Qwater移動式緊急淨水系統",
@@ -387,7 +387,7 @@ export default [
     featureImageFile: "7-3"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "永續：共生的哲學─永續產業",
     map_no: "map28",
     subtitle: "讓製造潔淨的必要",
     title: "鈣迴路捕獲二氧化碳技術",
@@ -396,7 +396,7 @@ export default [
     featureImageFile: "7-4"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "永續：共生的哲學─永續產業",
     map_no: "map29",
     subtitle: "從日常實踐的可能",
     title: "智慧電表",
@@ -405,7 +405,7 @@ export default [
     featureImageFile: "7-5"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "永續：共生的哲學─永續產業",
     map_no: "",
     subtitle: "從日常實踐的可能",
     title: "電動車充電站",
@@ -414,7 +414,7 @@ export default [
     featureImageFile: "7-6"
   },
   {
-    unit: "單元7、永續：共生的哲學─永續產業",
+    unit: "永續：共生的哲學─永續產業",
     map_no: "map30",
     subtitle: "為再生而生的技術",
     title: "保麗龍回收再生塑膠製品，海廢再生資源循環友善環境",
@@ -423,63 +423,63 @@ export default [
     featureImageFile: "7-7"
   },
   {
-    unit: "單元C、共創：產業的群山",
+    unit: "共創：產業的群山",
     map_no: "map31",
-    subtitle: "C. 共創：產業的群山",
-    title: "總攬",
+    subtitle: "共創：產業的群山",
+    title: "總覽\n",
     audioFileName: "C-1",
     description: "單元C、共創：產業的群山\n在「共創：產業的群山」單元中，我們透過一部富有意象的影片，將工研院在半導體、資通訊、材化、車輛、精密機械、生醫、永續等各個產業的貢獻呈現出來。這部影片傳達出工研院的影響力，不僅影響著臺灣的產業發展，相關的技術應用也已滲透到我們的日常生活中。\n影片以臺灣壯麗的群山為引，將我們帶入工研院致力造就臺灣產業群山故事中，邀請您欣賞工研院「微觀的專業技術」、「宏觀的產業規模」以及「臺灣當代的活力」，這三個層次交織而成的產業多元面貌，展現工研院所創造的護國群山，與無數企業共榮成長的美好景象。",
     featureImageFile: "C-1"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "維新：卓越的心法",
     map_no: "map32",
-    subtitle: "Ｄ.維新：卓越的心法",
-    title: "總攬",
+    subtitle: "維新：卓越的心法",
+    title: "總覽",
     audioFileName: "D-1",
     description: "單元D、維新：卓越的心法\n\n工研院與產業攜手，開創許多前瞻性、關鍵性的技術，孕育臺灣新興科技產業，帶動創業熱潮，「維新：卓越的心法」單元將展示工研院如何傳承獨特的人文思維與經營智慧，引領產業持續創新。",
     featureImageFile: "D-1"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "維新：卓越的心法",
     map_no: "map33",
-    subtitle: "D.維新：卓越的心法",
+    subtitle: "維新：卓越的心法",
     title: "余孝先於1987年電子工業研究所的名片",
     audioFileName: "D-2",
     description: "左方展區呈現由工研院院友與同仁提供的工作物件，展示「工研人認同、辦公室日常與研究室現場」文化。我們聚焦在不同時期的5張名片代表5種工研院的logo，蘊含特殊的象徵意義。\n早期工研院沒有像現在天空藍logo有統一企業識別標誌，一些單位設計自己的logo，其中一張〈余孝先於1987年電子工業研究所的名片〉，印有紅色IC logo代表電子所 (Electronic Research and Service Organization；ERSO)文化，強調工研院是個開放、自主、勇於嘗試、不懼失敗、容許犯錯的環境，培養了年輕人的理想、責任感與團隊精神，這個精神傳承是工研人肩負產業創新使命的根本起源。",
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "維新：卓越的心法",
     map_no: "map34",
-    subtitle: "D.維新：卓越的心法",
+    subtitle: "維新：卓越的心法",
     title: "軟體產品開發執行細則",
     audioFileName: "D-3",
     description: "打開展區右側第三個抽屜，〈軟體產品開發執行細則〉是工研院於1990年前後引進國際標準化組織ISO基本精神，制定在晶片、硬體、軟體與系統產品的開發流程，提供共通作業程序的遵循規範，協助人員將開發過程記錄下來，讓大家一起參與、分享。這個方法的建立使得工研院成為臺灣第一個獲的ISO 9001認證的研發組織；隨著歷年上萬院友到科學園區任職時也導入了工研院各項制度，影響了很多新竹科學園區的科技公司。",
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "維新：卓越的心法",
     map_no: "map35",
-    subtitle: "D.維新：卓越的心法",
+    subtitle: "維新：卓越的心法",
     title: "初心不變，創新敏捷",
     audioFileName: "D-4",
     description: "\nD展區三組螢幕播放多位工研院院士、董事長、院長等歷史見證人的訪談影片，呈現工研院的組織文化、策略與貢獻，從中了解工研院是如何成為產業創新的得力夥伴。",
     featureImageFile: "D-4"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "維新：卓越的心法",
     map_no: "",
-    subtitle: "D.維新：卓越的心法",
+    subtitle: "維新：卓越的心法",
     title: "創新不易 策略性退出更難",
     audioFileName: "D-5",
     description: "右方牆面是史欽泰前院長落款書法〈創新不易 策略性退出更難〉，傳達工研院的核心價值觀，所有的投入與努力，都是為了要與產業分享。正回應了工研院始終秉持「利他」的核心價值觀，將「產業發展」放在首要位置，並保持創新的靈活性，才能回應產業的變化與需求。",
     featureImageFile: "無圖片"
   },
   {
-    unit: "單元D、維新：卓越的心法",
+    unit: "維新：卓越的心法",
     map_no: "map36",
-    subtitle: "D.維新：卓越的心法",
+    subtitle: "維新：卓越的心法",
     title: "結語",
     audioFileName: "D-6",
     description: "最後，展區前後分別以「初心不變，創新敏捷」，以及「創新科技引領未來」作為結語相互呼應，對應此時此刻，工研院回顧歷史、反思現在，為創造美好的未來而創新。\n語音導覽結束，謝謝您的聆聽與參觀。",

@@ -22,7 +22,7 @@ export default function NoTopTabTemplate(props: any) {
                 />
             </Head>
             <div className="row align-items-center" style={{ height: "100vh", margin: "unset" }}>
-                <div className="u-container animate__animated animate__flipInY">
+                <div className="u-container animate__animated animate_slideInLeft">
                     {props.children}
                 </div>
             </div>
