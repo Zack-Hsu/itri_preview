@@ -19,6 +19,7 @@ interface props {
 
 export default function PlayList(props: props) {
     let { data, area } = props
+    let { locale } = useRouter().query
     const [activeArea, setActiveArea] = useState<string | null>()
     const [activeExhibit, setActiveExhibit] = useState<string | null>()
     useEffect(() => {
@@ -35,7 +36,7 @@ export default function PlayList(props: props) {
                         <li className={`list-group-item ${isActive ? "bg--primary" : "bg--none"} mb-1 border-radius-5`} style={{ padding: '0 .25rem', border: 'unset' }}>
                             <Link
                                 className={`row align-items-center text-decoration-none text--light pd-1`}
-                                href={`/FreeMode/exhibit/${area?.alias}/${itm.alias}`}
+                                href={`/${locale}/FreeMode/exhibit/${area?.alias}/${itm.alias}`}
                             >
                                 <div className="col-3 d-flex align-items-center justify-content-center">
                                     <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
@@ -80,7 +81,7 @@ export default function PlayList(props: props) {
                 {data.map((itm: any) => {
                     return (
                         <li className="list-group-item bg--none border--secondary mb-1 border-radius-5" style={{ padding: '0 .25rem', border: "unset" }}>
-                            <Link className="row align-items-center text-decoration-none text--light pd-1" href={`/FreeMode/exhibit/${itm.areaAlias}/${itm.alias}`}>
+                            <Link className="row align-items-center text-decoration-none text--light pd-1" href={`/${locale}/FreeMode/exhibit/${itm.areaAlias}/${itm.alias}`}>
                                 <div className="col-3 d-flex align-items-center justify-content-center">
                                     <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
                                         <img src={`/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png`} alt="" className="cover-parent border-radius-5" />

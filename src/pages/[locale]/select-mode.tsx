@@ -24,8 +24,8 @@ import { makeStaticProps, getStaticPaths } from '../../../lib/getStatic'
 const inter = Inter({ subsets: ['latin'] })
 
 export default function Home() {
-    //let { locale } = useRouter()
-    let [locale, setLocale] = useState(languageDetector.detect())
+    const { query } = useRouter()
+    let { locale } = query
 
     const { t } = useTranslation(["content-selectMode", "language"])
     let tourList = useTourGuide()
@@ -62,30 +62,6 @@ export default function Home() {
         </NoTopTabTemplate>
     )
 }
-/*
-export async function getStaticProps(context: any) {
-    const { locale } = context
-    return {
-        props: {
-            //...(await serverSideTranslations(locale)),
-        },
-    }
-}
-export async function getStaticPaths() {
-    let paths: any[] = []
-    let { i18n } = require("../../../next-i18next.config")
-    let { locales } = i18n
-    locales.map((locale: string) => {
-        paths.push({
-            params: { locale: locale },
-            //locale: locale
-        })
-    })
-    return {
-        paths,
-        fallback: false,
-    };
-}
-*/
+
 const getStaticProps = makeStaticProps(["content-selectMode", "language"])
 export { getStaticPaths, getStaticProps }

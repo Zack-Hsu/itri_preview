@@ -5,7 +5,8 @@ import { useState } from 'react';
 import { useRouter } from 'next/router';
 
 export default function Navigation() {
-    const { locale } = useRouter()
+    const { query } = useRouter()
+    let { locale } = query
     const [isShowLangSel, setIsShowLangSel] = useState(false)
     const { t } = useTranslation(["common"]);
     return (

@@ -10,7 +10,8 @@ interface props {
 }
 
 export default function AreaList(props: props) {
-    const { locale } = useRouter()
+    const { query } = useRouter()
+    let { locale } = query
     const { data } = props
     const { t, i18n } = useTranslation();
     const [isImgOk, setIsImgOk] = useState<boolean>(false)

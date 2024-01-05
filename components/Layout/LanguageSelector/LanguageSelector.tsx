@@ -11,8 +11,9 @@ export default function LanguageSelector(
     const { locales } = i18nConf
     //const [pathname, setPathname] = useState("")
     const { t, i18n } = useTranslation(["language"]);
-    let { pathname, query, locale, asPath } = useRouter();
-
+    let { pathname, query, asPath } = useRouter();
+    let { locale } = query
+    asPath = asPath.replace(locale as "en/" | "zh-TW/", "")
     useEffect(() => {
     }, [])
     return (

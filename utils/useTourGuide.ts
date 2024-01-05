@@ -4,7 +4,7 @@ import languageDetector from "../lib/languageDetector";
 
 export default function () {
     //let { locale } = useRouter()
-    let locale = languageDetector.detect()
-    //languageDetector.cache(locale)
+    const { query } = useRouter()
+    let { locale } = query
     return guideInfo[locale as "en" | "zh-TW"].tourList
 }

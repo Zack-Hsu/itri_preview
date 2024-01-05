@@ -35,7 +35,8 @@ type ResExhibitType = {
 }
 
 export default function ExhibitSearchBar() {
-    const { pathname, locale } = useRouter()
+    const { pathname, query } = useRouter()
+    let { locale } = query
     const { t, i18n } = useTranslation(["component-ExhibitSearchBar"]);
     const [isSearch, setIsSearch] = useState<boolean>(false)
     const [searchText, setSearchText] = useState<string>("")

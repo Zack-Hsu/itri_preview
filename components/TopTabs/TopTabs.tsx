@@ -5,7 +5,8 @@ import useActiveExhibit from "../../utils/localStorage/useActiveExhibit";
 
 export default function TopTabs() {
     const router = useRouter()
-    const { locale, pathname, query } = router
+    const { pathname, query } = router
+    let { locale } = query
     const { t, i18n } = useTranslation(["component-TopTabs"]);
     const [activeTab, setActiveTab] = useState<string>("all")
     const [exhibitLink, setExhibitLink] = useState<string | null>()

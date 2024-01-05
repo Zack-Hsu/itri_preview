@@ -11,6 +11,17 @@ export default function UImage(props: {
 }) {
     const [ImgSrc, setImgSrc] = useState<string>(props.imgSrc)
     return (
+        <img
+            src={ImgSrc}
+            width={props.width || 55}
+            height={props.height || 55}
+            alt=""
+            className={props.className || "cover-parent border-radius-5"}
+            onError={() => { setImgSrc("/assets/images/no-img.png") }}
+        />
+    )
+    /*
+    return (
         <Image
             src={ImgSrc}
             width={props.width || 55}
@@ -21,5 +32,5 @@ export default function UImage(props: {
             loading={props.loading || "lazy"}
             onError={() => { setImgSrc("/assets/images/no-img.png") }}
         />
-    )
+    )*/
 }
