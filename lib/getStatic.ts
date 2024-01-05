@@ -13,7 +13,7 @@ export const getStaticPaths = () => ({
   paths: getI18nPaths()
 })
 
-export async function getI18nProps(ctx:any, ns = ['common']) {
+export async function getI18nProps(ctx: any, ns = ['common']) {
   const locale = ctx?.params?.locale
   let props = {
     ...(await serverSideTranslations(locale, ns))
@@ -21,8 +21,8 @@ export async function getI18nProps(ctx:any, ns = ['common']) {
   return props
 }
 
-export function makeStaticProps(ns:any) {
-  return async function getStaticProps(ctx:any) {
+export function makeStaticProps(ns: any) {
+  return async function getStaticProps(ctx: any) {
     return {
       props: await getI18nProps(ctx, ns)
     }
