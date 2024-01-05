@@ -13,7 +13,7 @@ export default function LanguageSelector(
     const { t, i18n } = useTranslation(["language"]);
     let { pathname, query, asPath } = useRouter();
     let { locale } = query
-    asPath = asPath.replace(locale as "en/" | "zh-TW/", "")
+    asPath = asPath.replace(`/${locale}/`, "")
     useEffect(() => {
     }, [])
     return (
