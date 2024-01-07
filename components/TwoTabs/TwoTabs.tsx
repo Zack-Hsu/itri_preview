@@ -16,10 +16,10 @@ export default function TwoTabs(props: any) {
     }, [activeTab])
     useEffect(() => {
         switch (pathname) {
-            case "/TourMode/[TourAlias]":
+            case "/[locale]/TourMode/[TourAlias]":
                 setActiveTab("detail")
                 break;
-            case "/TourMode/Guiding/[TourAlias]":
+            case "/[locale]/TourMode/Guiding/[TourAlias]":
                 setActiveTab("detail")
                 break;
         }

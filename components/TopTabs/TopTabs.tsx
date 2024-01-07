@@ -13,11 +13,11 @@ export default function TopTabs() {
     const [areaLink, setAreaLink] = useState<string | null>()
     useEffect(() => {
         switch (pathname) {
-            case "/FreeMode/exhibit/[area]/[name]":
+            case "/[locale]/FreeMode/exhibit/[area]/[name]":
                 setActiveTab("detail")
                 setAreaLink(`/${locale}/FreeMode/area/${query.area}/`)
                 break;
-            case "/FreeMode/area/[name]":
+            case "/[locale]/FreeMode/area/[name]":
                 setActiveTab("list")
                 break;
         }

@@ -119,7 +119,7 @@ export default function TourMode() {
             {
                 isShowGuideList ?
                     <div id="tour-mode-list" style={locale == 'en' ? { top: "135px" } : {}}>
-                        <ul className="list-group list--group p-3" style={{ maxWidth: "540px" }}>
+                        <ul className="list-group list--group p-3" style={{ maxWidth: "1080px", margin: '0 auto' }}>
                             {guideInfo[locale as "zh-TW" | "en"].tourList.map((tour: TourType) => {
                                 if (tour.tourIntro.alias == TourAlias) {
                                     let units: string[] = []
@@ -346,7 +346,7 @@ export default function TourMode() {
         </TourTemplate>
     )
 }
-let getStaticProps = makeStaticProps(["global", "content-TourMode-Guiding", "content-home", "component-template", "common", "language", "component-TopTabs", "component-ExhibitSearchBar"])
+let getStaticProps = makeStaticProps(["global", "content-TourMode-Guiding", "content-home", "component-template", "common", "language", "component-TopTabs", "component-ExhibitSearchBar", "component-TwoTabs"])
 function getStaticPaths() {
     let paths: any[] = []
     let tours: string[] = []
