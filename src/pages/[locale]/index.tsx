@@ -62,5 +62,5 @@ export default function Home() {
     </NoTopTabTemplate>
   )
 }
-const getStaticProps = makeStaticProps(["content-home", "language"])
+const getStaticProps = makeStaticProps(["content-home", "language", "component-template"])
 export { getStaticPaths, getStaticProps }

@@ -63,5 +63,5 @@ export default function Home() {
     )
 }
 
-const getStaticProps = makeStaticProps(["content-selectMode", "language"])
+const getStaticProps = makeStaticProps(["content-selectMode", "language", "component-template"])
 export { getStaticPaths, getStaticProps }
