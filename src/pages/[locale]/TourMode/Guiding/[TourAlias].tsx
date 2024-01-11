@@ -119,7 +119,7 @@ export default function TourMode() {
             {
                 isShowGuideList ?
                     <div id="tour-mode-list" style={locale == 'en' ? { top: "135px" } : {}}>
-                        <ul className="list-group list--group p-3" style={{ maxWidth: "1080px", margin: '0 auto' }}>
+                        <ul className="list-group list--group p-3" style={{ maxWidth: "720px", margin: '0 auto' }}>
                             {guideInfo[locale as "zh-TW" | "en"].tourList.map((tour: TourType) => {
                                 if (tour.tourIntro.alias == TourAlias) {
                                     let units: string[] = []
@@ -192,7 +192,7 @@ export default function TourMode() {
             {
                 isShowAreaPosition && activeTour && (actExhibitIdx < activeTour?.tourData.length) ?// 打開導覽地圖
                     (
-                        <div className="d-flex animate__animated animate__fadeIn" style={{ height: 'calc(100vh - 115px)' }}>
+                        <div className="animate__animated animate__fadeIn" style={{ height: 'calc(100vh - 115px)', display: isShowGuideList ? "none" : 'flex' }}>
                             <div className="w-100 mt-3 text-center">
                                 <h4 className="text-20">
                                     {t("move_to_area")}

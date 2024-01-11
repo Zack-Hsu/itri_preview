@@ -12,9 +12,11 @@ import Draggable from "react-draggable";
 import { makeStaticProps } from "../../../../../lib/getStatic";
 
 export default function Area() {
+    // use router
     const router = useRouter();
     const { t } = useTranslation(["content-area"])
     let { query } = router
+    // locale 從 query 中取得
     let { locale, name } = query
     // 檢查是否是有效的 LanguageEnum 值
     locale = locale ? locale : nextI18nextConfig.i18n.defaultLocale
