@@ -119,7 +119,7 @@ export default function TourMode() {
             {
                 isShowGuideList ?
                     <div id="tour-mode-list" style={locale == 'en' ? { top: "135px" } : {}}>
-                        <ul className="list-group list--group p-3" style={{ maxWidth: "720px", margin: '0 auto' }}>
+                        <ul className="list-group list--group p-3 container" style={{ margin: '0 auto' }}>
                             {guideInfo[locale as "zh-TW" | "en"].tourList.map((tour: TourType) => {
                                 if (tour.tourIntro.alias == TourAlias) {
                                     let units: string[] = []
