@@ -57,9 +57,9 @@ export default function PlayList(props: props) {
                                         />
                                          */}
                                         <UImage
-                                            imgSrc={(itm.featureImageFile != "-" && itm.featureImageFile != "") ?
+                                            imgSrc={(itm.featureImageFile != "-" && itm.featureImageFile != "" && itm.featureImageFile != "-0") ?
                                                 `/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png` :
-                                                "/assets/images/no-img.png"
+                                                `/assets/images/no-img.png?featureImageFile=${itm.featureImageFile}`
                                             }
                                         />
                                     </div>

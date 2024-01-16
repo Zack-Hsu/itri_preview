@@ -249,7 +249,7 @@ export default [
     title: "The first prototype of a shared engine for automobiles (1.2L)",
     audioFileName: "4-2",
     description: "In the 1950s, Taiwan embarked on the development of its automotive industry, but because engine technology was dominated by foreign parent corporations, the domestic industry failed to build a comprehensive supply chain. It wasn’t until ITRI gained the capability to design engines, that we began to see change.\nThe three engine artifacts on display are of great historical significance. The first originated from the Shared Automotive Engine Development Program. In the early 1990s, ITRI took 80 engineers from partner manufacturers to learn the techniques employed by Lotus Cars in the United Kingdom. In 1995, ITRI, along with Yulon Motor, Sanyang Motor, China Motor and the Ministry of Economic Affairs, jointly established Taiwan’s first engine company,\nthe China Engine Corporation. The engine was then mass-produced and installed in the Varica Commercial Vehicle, which became the first vehicle to be more than 99% self-developed, demonstrating the self-reliance of the industry.",
-    featureImageFile: "無圖片"
+    featureImageFile: ""
   },
   {
     unit: "Driving: Engine of the Century - Automobile Industry",
@@ -258,7 +258,7 @@ export default [
     title: "The first V-twin engine for motorcycles (250c.c.)",
     audioFileName: "4-3",
     description: "The first motorcycle engine on display is The first V-twin engine for motorcycles (250c.c.) large-displacement motorcycle engine developed by ITRI after acquiring independent technology. It was transferred to Kymco and installed on their Venom motorcycle in 2001, helping the brand to enter the international motorcycle market and benefit Taiwan's subsequent entry into the WTO.",
-    featureImageFile: "無圖片"
+    featureImageFile: ""
   },
   {
     unit: "Driving: Engine of the Century - Automobile Industry",
@@ -267,7 +267,7 @@ export default [
     title: "The second shared engine for hybrid cars(2.0L)",
     audioFileName: "4-4",
     description: "The second shared engine for hybrid cars on the left is a milestone in Taiwan's automotive industry. Developed and mass-produced during the period when Taiwan joined the WTO, it is a shared engine that can be used to meet the needs of different automakers. The engine on the right is used in the MPV7, a gasoline-powered vehicle from Taiwan's own automotive brand, Luxgen. ITRI later added an electric motor to the left side of the engine, turning it into a hybrid. This is a testament to the trend of the automotive industry’s movement towards electric vehicles in the face of challenges such as the energy crisis and global warming.",
-    featureImageFile: "無圖片"
+    featureImageFile: ""
   },
   {
     unit: "Creating:  Imprint of the Times",
@@ -285,7 +285,7 @@ export default [
     title: "Intro",
     audioFileName: "5-2",
     description: "For example, in the section dedicated to the 1970s, the top of the central axis contains a 3D printed model of the United Nations flag. This context is to convey that Taiwan faced a series of severe international challenges after withdrawing from the United Nations. At that time, the Minister of Economic Affairs, Sun Yun-suan, felt that a change was needed. After much effort, ITRI was established in 1973. In the digital image corresponding to the 3D printed model of  ITRI in the lower right corner, we can see the Industrial Technology Research Institute Establishment Act by the order of the President. Moving forward, we can see a 3D printed model of oil drilling, which represents the first global oil crisis. In response to the economic recession caused by the oil crisis, the Taiwanese government, led by then-Premier Chiang Ching-kuo, proposed ten major infrastructure projects in 1974 to accelerate economic development. On the platform, we can see a 3D printed model of National Highway No. 1. At this time, ITRI also shouldered the heavy responsibility of driving the transformation and upgrading of Taiwan's industries. In 1976, it successfully signed a technology transfer agreement with the RCA Corporation of the U.S. On the platform, we can see a 3D model of the signed agreement. In the glass display cabinet below, we can also see relevant artifacts from the semiconductor industry in the 1970s",
-    featureImageFile: "無圖片"
+    featureImageFile: ""
   },
   {
     unit: "Connecting: Cluster of Machine Tools - Precision Machinery Industry",
@@ -312,7 +312,7 @@ export default [
     title: "Biochip",
     audioFileName: "6-1",
     description: "Section 6 Guarding: Health of People - Biomedical Industry\nIn the Section of Guarding: People’s Health, we divide the prevention, testing, treatment, health, and care aspects of the biomedicine industry into three main categories.\nThe first category is Solutions to discomfort, which focuses on prevention and testing. ITRI uses cross-disciplinary technology integration to promote precision medical testing, smart healthcare, and epidemic prevention technology to detect diseases early on and reduce the risk of getting sick. The biochip on display is an important achievement in preventive medicine. It can analyze a large number of genes or proteins in a biological body in a short period of time. Its application is most valued in the expansion of medical clinical testing. In 2006, ITRI established the Biochip Clinical Application Alliance with manufacturers to integrate the biochip manufacturing and R&D service industries, creating new business opportunities in the biotech medical field.",
-    featureImageFile: "無圖片"
+    featureImageFile: ""
   },
   {
     unit: "Guarding: Health of People - Biomedical Industry",
@@ -321,7 +321,7 @@ export default [
     title: "AI Decision Support Technology of Fundus Image in Diabetes Mellitus",
     audioFileName: "6-2",
     description: "ITRI is actively introducing AI technology in the field of preventive medicine, leading the new TREND of smart health care. The display of AI Decision Support Technology of Fundus Image in Diabetes Mellitus is the only technology in the world that provides early screening for eye diseases in diabetic patients and the general public. With the assistance of AI, non-ophthalmologists can easily identify the signs of eye diseases in fundus photography, and prevent the occurrence of retinal diseases in advance.",
-    featureImageFile: "無圖片"
+    featureImageFile: ""
   },
   {
     unit: "Guarding: Health of People - Biomedical Industry",
@@ -339,7 +339,7 @@ export default [
     title: "Integrated Ophthalmic Technologies for Glaucoma and Age-Related Macular Degeneration",
     audioFileName: "6-4",
     description: "In order to enable the domestic biomedical industry to master the core treatment technologies and transform from the role of agents to manufacturing, ITRI invested in the research and development of pharmaceuticals and medical materials. In 1998, ITRI became a review body recognized by the U.S. FDA and was the only representative of the Asian region among the 13 review bodies in the world at that time. To encourage the rapid trial production of innovative products, the Taiwan Medical Equipment Rapid Trial Production Service Centre was established in 2009. In 2022, the world's first \"dual target\" glaucoma eye drops, and wet  Age-Related Macular Degeneration (AMD) eye drops were launched, replacing existing eye injections, and enabling Taiwanese enterprises to break into the international market.",
-    featureImageFile: "無圖片"
+    featureImageFile: ""
   },
   {
     unit: "Guarding: Health of People - Biomedical Industry",
@@ -357,7 +357,7 @@ export default [
     title: "A Smart-Care Solution for Chronic Wound (iSCare)",
     audioFileName: "6-6",
     description: "In addition, the intelligent wound care system is an innovative remote healthcare solution that helps medical staff to quickly and easily obtain necessary information such as real-time wound images, thermal detection, and 3D images. ITRI facilitates a healthy and active lifestyle by connecting technology with businesses, hospitals, and the health care sectors.",
-    featureImageFile: "無圖片"
+    featureImageFile: ""
   },
   {
     unit: "Sustainability: Philosophy of Coexistence - Sustainable Industry",
@@ -447,7 +447,7 @@ export default [
     title: "Yu Shiaw-Shian’s business card while serving at ERSO i",
     audioFileName: "D-2",
     description: "The left exhibit area features artifacts from ITRI’s alumni and colleagues, shedding some light on the working life at ITRI, the culture of office routine and research lab sites. We focus on five business cards representing five ITRI logos from different periods, each with its own special symbolic meaning.\nIn the early days, ITRI did not have a unified corporate identity logo like the current one in sky blue. Some units even designed their own logos. One of them is Yu Shiaw-Shian’s business card, the director of the Electronic Research and Service Organization (ERSO) from 1987. It features a red IC logo, representing the culture of ERSO, emphasizing that ITRI is an open, autonomous, and innovative environment that encourages young people to dream, take responsibility, and work together. This spirit is the foundation of ITRI's mission to innovate the industry.",
-    featureImageFile: "無圖片"
+    featureImageFile: ""
   },
   {
     unit: "Reforming: Way of Excellence",
@@ -456,7 +456,7 @@ export default [
     title: "Software application development and implementation guidelines",
     audioFileName: "D-3",
     description: "In the third drawer on the right side of the exhibition area are, the Software application development and implementation guidelines. This is a set of guidelines adopted by ITRI in the early 1990s based on the basic principles of the International Organization for Standardization (ISO). It provides a common set of procedures for the development of chip, hardware, software, and system products. These guidelines help personnel to record the development process, allowing everyone to participate and share. The Guidelines helped ITRI become the first research organization in Taiwan to be certified by ISO 9001. As thousands of ITRI alumni have been hired by companies in the science park over the years, they have also introduced ITRI's systems and practices, which have had a significant impact on many technology companies in the Hsinchu Science Park.",
-    featureImageFile: "無圖片"
+    featureImageFile: ""
   },
   {
     unit: "Reforming: Way of Excellence",
@@ -474,7 +474,7 @@ export default [
     title: "Innovation is never easy, and making a strategic exit is even harder",
     audioFileName: "D-5",
     description: "ITRI always adheres to its core values of \"altruism\", which puts \"industrial development\" first, and knows that it can respond to the changes and needs of industry with its rich experience and accumulated knowledge, whilst maintaining the flexibility to be innovative. On the right wall is some calligraphy by the former president of ITRI, Shih Chintay which translates as \" Innovation is never easy, and making a strategic exit is even harder\". The essence of ITRI's philosophy is encapsulated in the message that every technological accomplishment should be shared with the industry, and it should ultimately empower the industry to surpass and, eventually, succeed ITRI.",
-    featureImageFile: "無圖片"
+    featureImageFile: ""
   },
   {
     unit: "Reforming: Way of Excellence",

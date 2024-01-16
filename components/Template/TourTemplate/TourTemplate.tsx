@@ -27,6 +27,17 @@ export default function TourTemplate(props: any) {
             <div className="container animate__animated animate__fadeIn" style={{ paddingBottom: "100px", overflowY: "scroll" }}>
                 {props.children}
             </div>
+            <div dangerouslySetInnerHTML={{
+                __html: `
+                <script>
+                    Array.from(document.querySelectorAll("img")).map((itm)=>{
+                        itm.addEventListener('error',()=>{
+                            itm.setAttribute('src','/assets/images/no-img.png')
+                        })
+                    })
+                </script>
+                `}}
+            />
         </React.Fragment>
     )
 }

@@ -84,7 +84,7 @@ export default function Area() {
     }, [])
     return (
         <BaseTemplate>
-            {actExhibit.featureImageFile != "-" ?
+            {(actExhibit.featureImageFile != "-" && actExhibit.featureImageFile != "-0" && actExhibit.featureImageFile != "") ?
                 <div
                     className="w-100 text-center d-flex align-items-center justify-content-center"
                 >

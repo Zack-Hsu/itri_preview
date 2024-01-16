@@ -36,6 +36,17 @@ export default function BaseTemplate(props: any) {
             <div className="d-flex justify-content-center">
                 <ExhibitSearchBar />
             </div>
+            <div dangerouslySetInnerHTML={{
+                __html: `
+                <script>
+                    Array.from(document.querySelectorAll("img")).map((itm)=>{
+                        itm.addEventListener('error',()=>{
+                            itm.setAttribute('src','/assets/images/no-img.png')
+                        })
+                    })
+                </script>
+                `}}
+            />
             {/**
              * 
             <script

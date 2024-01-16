@@ -26,6 +26,17 @@ export default function NoTopTabTemplate(props: any) {
                     {props.children}
                 </div>
             </div>
+            <div dangerouslySetInnerHTML={{
+                __html: `
+                <script>
+                    Array.from(document.querySelectorAll("img")).map((itm)=>{
+                        itm.addEventListener('error',()=>{
+                            itm.setAttribute('src','/assets/images/no-img.png')
+                        })
+                    })
+                </script>
+                `}}
+            />
             {/**
              * 
             <script

@@ -34,13 +34,13 @@ export default function AreaList(props: props) {
                                 <div className="col-auto">
                                     <div style={{ width: 60, height: 60 }}>
                                         <img
-                                            src={itm.featureImage || "/assets/images/test.png"}
+                                            src={itm.featureImage}
                                             width={60}
                                             height={60}
                                             alt=""
                                             className="cover-parent"
-                                            onLoad={() => {
-                                                setIsImgOk(true)
+                                            onError={(e) => {
+                                                e.currentTarget.src = "/assets/images/no-img.png"
                                             }}
                                         />
                                     </div>

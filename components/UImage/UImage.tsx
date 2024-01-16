@@ -17,7 +17,7 @@ export default function UImage(props: {
             height={props.height || 55}
             alt=""
             className={props.className || "cover-parent border-radius-5"}
-            onError={() => { setImgSrc("/assets/images/no-img.png") }}
+            onError={() => { setImgSrc("/assets/images/no-img.png?param=error") }}
         />
     )
     /*
