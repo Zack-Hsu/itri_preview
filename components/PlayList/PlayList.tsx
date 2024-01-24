@@ -84,7 +84,13 @@ export default function PlayList(props: props) {
                             <Link className="row align-items-center text-decoration-none text--light pd-1" href={`/${locale}/FreeMode/exhibit/${itm.areaAlias}/${itm.alias}`}>
                                 <div className="col-3 d-flex align-items-center justify-content-center">
                                     <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
-                                        <img src={`/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png`} alt="" className="cover-parent border-radius-5" />
+                                        <UImage
+                                            imgSrc={(itm.featureImageFile != "-" && itm.featureImageFile != "" && itm.featureImageFile != "-0") ?
+                                                `/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png` :
+                                                `/assets/images/no-img.png?featureImageFile=${itm.featureImageFile}`
+                                            }
+                                        />
+                                        {/*<img src={`/assets/images/FreeMode/${itm.featureImageFolder}/${itm.featureImageFile}.png`} alt="" className="cover-parent border-radius-5" />*/}
                                     </div>
                                 </div>
                                 <div className="col p-1">

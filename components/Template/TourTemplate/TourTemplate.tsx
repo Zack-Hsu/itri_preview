@@ -6,6 +6,7 @@ import TopTabs from "../../TopTabs/TopTabs";
 import ExhibitSearchBar from "../../ExhibitSearchBar/ExhibitSearchBar";
 import TwoTabs from "../../TwoTabs/TwoTabs";
 import { useTranslation } from 'next-i18next';
+import Footer from "../../Layout/Footer/Footer";
 
 
 export default function TourTemplate(props: any) {
@@ -24,9 +25,10 @@ export default function TourTemplate(props: any) {
                 />
             </Head>
             <Navigation />
-            <div className="container animate__animated animate__fadeIn" style={{ paddingBottom: "100px", overflowY: "scroll" }}>
+            <div className="container animate__animated animate__fadeIn" style={{ paddingBottom: "100px", overflowY: "scroll", position: 'relative', minHeight: '90vh' }}>
                 {props.children}
             </div>
+            <Footer />
             <div dangerouslySetInnerHTML={{
                 __html: `
                 <script>

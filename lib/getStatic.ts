@@ -22,6 +22,7 @@ export async function getI18nProps(ctx: any, ns = ['common']) {
 }
 
 export function makeStaticProps(ns: any) {
+  ns = ns.push("footer")
   return async function getStaticProps(ctx: any) {
     return {
       props: await getI18nProps(ctx, ns)

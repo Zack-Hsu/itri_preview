@@ -64,6 +64,12 @@ body {
   min-height: calc(100vh - 115px);
   background: rgba(33, 24, 22, 1);
   display: flex;
+  position: absolute;
+  left: 0;
+  z-index: 2;
+  max-height: calc(100vh - 125px);
+  overflow-y: scroll;
+  width: 100%;
 }
 
 .border-unset {

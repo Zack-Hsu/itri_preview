@@ -35,7 +35,7 @@ export default function TourMode() {
     let { locale } = query
     const { TourAlias } = query
     const [activeTour, setActiveTour] = useState<TourType>()
-    const [isShowAreaPosition, setIsShowAreaPosition] = useState<boolean>(false)
+    const [isShowAreaPosition, setIsShowAreaPosition] = useState<boolean>(true)
     const [isShowGuideList, setIsShowGuideList] = useState<boolean>(false)
     const [actExhibitIdx, setActExhibitIdx] = useState<number>(0)
     const [actExhibit, setActExhibit] = useState<TourDataType>()
@@ -58,13 +58,15 @@ export default function TourMode() {
     }
     /** 當展點切換時 */
     useEffect(() => {
+        setCountDown(30)
+        let setup: any
         if (activeTour) {
-            //removePinchZoomEventListener(".pinchable")
-            //usePinchZoom(".pinchable")
-            const showAreaPos = () => { setIsShowAreaPosition(false); clearTimeout(setup) }
-            let setup = setTimeout(showAreaPos, 30 * 1000);
-
+            // 30 秒過後關閉地圖
+            let closeAreaPos = () => { setIsShowAreaPosition(false); setCountDown(30); clearTimeout(setup) }
+            setup = setTimeout(closeAreaPos, 30 * 1000);
+            // 設定目前播放的展覽
             setActExhibit(activeTour?.tourData[actExhibitIdx]);
+            // 顯示地圖
             setIsShowAreaPosition(true)
             let saveTourToLocalStorage: saveTourToLocalStorageType = { activeTourId: activeTour?.id, actExhibitIdx: actExhibitIdx, isComplete: false }
             if (activeTour?.tourData.length >= actExhibitIdx + 1) {
@@ -72,21 +74,30 @@ export default function TourMode() {
             }
             localStorage.setItem(`TourMode-${activeTour?.id}`, JSON.stringify(saveTourToLocalStorage))
         }
+        return () => {
+            clearTimeout(setup)
+        }
     }, [actExhibitIdx])
+    useEffect(() => {
+        if (countDown <= 0) {
+            setIsShowAreaPosition(false)
+        }
+    }, [countDown])
     /** 是否顯示區域時 - map 地圖指引 */
     useEffect(() => {
+        let countDownFunc: any
+        let set30: any
         if (isShowAreaPosition) {
-            const countDownFunc = setInterval(() => {
+            setCountDown(30)
+            countDownFunc = setInterval(() => {
                 setCountDown((prevCount) => prevCount - 1)
             }, 1000)
-            setTimeout(() => {
-                clearInterval(countDownFunc)
-                setCountDown(30)
-            }, 30000)
-            return () => {
-                clearInterval(countDownFunc)
-                setCountDown(30)
-            }
+        }
+        return () => {
+            clearInterval(countDownFunc)
+            clearTimeout(set30)
+            console.log('當前時間' + countDown);
+            setCountDown(30)
         }
     }, [isShowAreaPosition])
     /** component loading 時 */
@@ -145,7 +156,7 @@ export default function TourMode() {
                                                         }}>
                                                         <div className="col-3 d-flex align-items-center justify-content-center">
                                                             <div className="bg--secondary d-flex justify-content-center" style={{ height: 55, width: 55 }}>
-                                                                {data.featureImageFile != "" ?
+                                                                {data.featureImageFile != "" && data.featureImageFile != "無圖片" ?
                                                                     <Image
                                                                         src={`/assets/images/TourMode/${TourAlias}/${data?.featureImageFile}.png`}
                                                                         alt=""
@@ -201,33 +212,13 @@ export default function TourMode() {
 
                                 <h6 className="text-16 text--gray mt-1">{actExhibit?.subtitle}</h6>
                                 <div className="overflow-hidden d-flex justify-content-center" style={{ maxWidth: "100vw", margin: "0 -1rem" }} >
-                                    {/**
-                                     * 
-                                    <img src={`/assets/images/TourMode/${TourAlias}/area_no/${actExhibit?.map_no}.png`} alt="" className="img-fluid" />
-                                     */}
                                     <PinchZoomElement>
                                         <img className="img-fluid pinchable" src={`/assets/images/TourMode/${TourAlias}/area_no/${actExhibit?.map_no}.png`} alt="" />
                                     </PinchZoomElement>
-                                    {/**
-                                     * 
-                                    <Draggable>
-                                        <div
-                                            key={actExhibitIdx}
-                                            className="pinchable"
-                                            style={{
-                                                background: `url('/assets/images/TourMode/${TourAlias}/area_no/${actExhibit?.map_no}.png')`,
-                                                backgroundRepeat: 'no-repeat',
-                                                backgroundSize: "contain",
-                                                width: '100%',
-                                                height: "300px"
-                                            }}
-                                        />
-                                    </Draggable>
-                                     */}
                                 </div>
                                 <h6 className="text-14 mt-3">{t("pinch_to_zoom")}</h6>
                                 <h6 className="text-14 text-center mt-3">
-                                    <small id="countdown">{countDown}</small>
+                                    <small id="countdown">{countDown} </small>
                                     {t("countdown_notice")}
                                 </h6>
                                 <button className="btn btn--primary col-12 d-flex align-items-center justify-content-center" style={{ height: 60 }} onClick={() => { setIsShowAreaPosition(false) }}>{t("arrived")}</button>
@@ -236,12 +227,13 @@ export default function TourMode() {
                     )
                     :
                     (activeTour && actExhibitIdx < activeTour?.tourData.length) ? //顯示播放內容
-                        <div className="animate__animated animate__fadeIn">
+                        <div className={`animate__animated animate__fadeIn ${!isShowGuideList ? "" : "d-none"}`}>
                             <h6 className="text-14 pl-1 mb-3" onClick={() => { setIsShowAreaPosition(true) }}>
                                 <img src="/assets/images/icon/Arrow-Left.svg" alt="" width={16} height={16} className="mr-1" />
                                 {t("back_to_map")}
                             </h6>
-                            {actExhibit?.featureImageFile != "" ?
+                            {/** 播放媒體圖片 */}
+                            {actExhibit?.featureImageFile != "" && actExhibit?.featureImageFile != "無圖片" ?
                                 <div className="w-100 text-center d-flex align-items-center justify-content-center" >
                                     <div style={{ height: '90vw', width: '90vw' }}>
                                         <img

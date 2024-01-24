@@ -5,6 +5,7 @@ import Navigation from "../../Layout/Navigation/Navigation";
 import TopTabs from "../../TopTabs/TopTabs";
 import ExhibitSearchBar from "../../ExhibitSearchBar/ExhibitSearchBar";
 import { useTranslation } from 'next-i18next';
+import Footer from "../../Layout/Footer/Footer";
 
 export default function NoTopTabTemplate(props: any) {
     const { t, i18n } = useTranslation(["component-template"])
@@ -26,6 +27,7 @@ export default function NoTopTabTemplate(props: any) {
                     {props.children}
                 </div>
             </div>
+            <Footer />
             <div dangerouslySetInnerHTML={{
                 __html: `
                 <script>

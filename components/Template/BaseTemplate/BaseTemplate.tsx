@@ -7,6 +7,7 @@ import ExhibitSearchBar from "../../ExhibitSearchBar/ExhibitSearchBar";
 import { Provider } from "react-redux";
 import store from "../../../store";
 import { useTranslation } from 'next-i18next';
+import Footer from "../../Layout/Footer/Footer";
 
 export default function BaseTemplate(props: any) {
     const { t, i18n } = useTranslation(["component-template"]);
@@ -24,18 +25,18 @@ export default function BaseTemplate(props: any) {
                 />
             </Head>
             <Navigation />
-            <div className="u-container">
-
-            </div>
             <div style={{ height: 55, display: "flex", alignItems: "center", justifyContent: "center" }}>
                 <TopTabs />
             </div>
             <div className="container animate__animated animate__fadeIn" style={{ maxHeight: "calc(100vh - 115px)", paddingBottom: "100px", overflowY: "scroll" }}>
                 {props.children}
             </div>
+            <Footer />
+            <div style={{ marginTop: 65 }}></div>
             <div className="d-flex justify-content-center">
                 <ExhibitSearchBar />
             </div>
+
             <div dangerouslySetInnerHTML={{
                 __html: `
                 <script>

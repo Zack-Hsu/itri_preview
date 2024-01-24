@@ -7,6 +7,7 @@ import { exportAreaType } from '../../types/guide-ifno/expoArea-type';
 import { exhibitType } from '../../types/guide-ifno/exhibit-type';
 import { LanguageEnum } from '../../types/global-types';
 import { MediaTypeEnum } from '../../types/project-types';
+import Footer from '../Layout/Footer/Footer';
 
 type ResExhibitType = {
     title: string;
@@ -95,14 +96,17 @@ export default function ExhibitSearchBar() {
                 null
             }
             {!isSearch ?
-                <div className="container bg--primary d-flex justify-content-center align-items-center animate__animated animate__fadeInUp" style={{ position: "fixed", bottom: "0px", height: 60 }} >
-                    <div className="col-auto text-14 text--bold" onClick={() => { setIsSearch(true) }}>
-                        <img src="/assets/images/icon/search.svg" alt="" style={{ width: 15, height: 15, marginRight: 5 }} />
-                        {t("search_exhibit")}
+                <>
+                    <div className="container bg--primary row justify-content-center align-items-center animate__animated animate__fadeInUp" style={{ position: "fixed", bottom: "0px", height: 60 }} >
+                        <div className="col-auto text-14 text--bold" onClick={() => { setIsSearch(true) }}>
+                            <img src="/assets/images/icon/search.svg" alt="" style={{ width: 15, height: 15, marginRight: 5 }} />
+                            {t("search_exhibit")}
+                        </div>
                     </div>
-                </div> :
+                </> :
                 null
             }
+
         </>
     )
 }
