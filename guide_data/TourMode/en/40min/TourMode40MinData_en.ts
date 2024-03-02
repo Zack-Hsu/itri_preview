@@ -274,7 +274,7 @@ export default [
     map_no: "map19",
     subtitle: "Creating:  Imprint of the Times",
     title: "Overview",
-    audioFileName: "5-1",
+    audioFileName: "B-1",
     description: "Zone B Creating:  Imprint of the Times\nIn Creating:  Imprint of the Times, the exhibition platform uses multimedia and digital images with a wave motif to present a timeline of the eras flowing forward as the spatial axis, which runs through the global environment, Taiwan's industrial development, and ITRI's role as an innovator. As we go through the timeline of the eras in the center, we can see 3D printed models of the major research milestones of ITRI from different periods, as well as exhibits and text displays. These exhibits illustrate ITRI’s history of innovation, from nurturing emerging technologies to promoting technology diffusion and driving Taiwan's industrial development.\nDisplaying a chronicle of significant industrial events and milestones from 1970 to the present day, the platform is divided into five decades, with each decade serving as a distinct interval. When facing the five vertical exhibition panels on the central axis, we can read the history of each decade on the exhibition platform. The physical 3D printed models displayed on the contour line at the farthest end showcase the global trends and historical events of Taiwan's industries. The physical and digital exhibits closer to us are the milestone masterpieces of ITRI's research in that era. ",
     featureImageFile: "B-1"
   },
@@ -283,7 +283,7 @@ export default [
     map_no: "map20",
     subtitle: "1970-1979 Turning Crisis into Opportunity",
     title: "Intro",
-    audioFileName: "5-2",
+    audioFileName: "B-2",
     description: "For example, in the section dedicated to the 1970s, the top of the central axis contains a 3D printed model of the United Nations flag. This context is to convey that Taiwan faced a series of severe international challenges after withdrawing from the United Nations. At that time, the Minister of Economic Affairs, Sun Yun-suan, felt that a change was needed. After much effort, ITRI was established in 1973. In the digital image corresponding to the 3D printed model of  ITRI in the lower right corner, we can see the Industrial Technology Research Institute Establishment Act by the order of the President. Moving forward, we can see a 3D printed model of oil drilling, which represents the first global oil crisis. In response to the economic recession caused by the oil crisis, the Taiwanese government, led by then-Premier Chiang Ching-kuo, proposed ten major infrastructure projects in 1974 to accelerate economic development. On the platform, we can see a 3D printed model of National Highway No. 1. At this time, ITRI also shouldered the heavy responsibility of driving the transformation and upgrading of Taiwan's industries. In 1976, it successfully signed a technology transfer agreement with the RCA Corporation of the U.S. On the platform, we can see a 3D model of the signed agreement. In the glass display cabinet below, we can also see relevant artifacts from the semiconductor industry in the 1970s",
     featureImageFile: "無圖片"
   },
