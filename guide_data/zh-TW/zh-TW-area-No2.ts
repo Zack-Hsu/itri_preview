@@ -50,7 +50,7 @@ export default [
   {
     area_no: "4.1",
     subtitle: "聽見科技的呼喚",
-    alias: "4-6\n",
+    alias: "4-6",
     title: "筆記型電腦雛型樣機",
     featureImageFolder: "No2",
     featureImageFile: "5",

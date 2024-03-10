@@ -13,7 +13,7 @@ import { exportAreaType } from "../../../../../../types/guide-ifno/expoArea-type
 import { useEffect, useState } from "react";
 import { exhibitType } from "../../../../../../types/guide-ifno/exhibit-type";
 import { Provider, useDispatch, useSelector } from "react-redux";
-import { setActiveArea, setActiveExhibitAlias } from "../../../../../../store/slices/exhibit";
+import exhibit, { setActiveArea, setActiveExhibitAlias } from "../../../../../../store/slices/exhibit";
 import { RootState } from "../../../../../../store";
 import { useParams } from "next/navigation";
 import { makeStaticProps } from "../../../../../../lib/getStatic";
@@ -34,14 +34,19 @@ export default function Area() {
     let actExhibit!: exhibitType
     let actArea!: exportAreaType
     let exhibits!: exhibitType[]
+    let exhibitCount: number
+    let lastExhibit
     const [standByExhibit, setStandByExhibit] = useState<exhibitType | null>()
     guideInfo[locale as "zh-TW" | "en"].expoAreas.map((area) => {
         area.exhibits.map((exhibit: any) => {
             if (exhibit.alias == name) {
+                let exhibitCount = exhibit.length
                 // 目前的展點
                 actExhibit = exhibit
                 // 目前的展區
                 actArea = area
+                // 展點總數量
+                lastExhibit = actArea.exhibits![actArea.exhibits!.length - 1]
             }
         })
     })
@@ -71,7 +76,7 @@ export default function Area() {
     }
     /** 切換展點時執行的事項 */
     useEffect(() => {
-        if (standByExhibit) {
+        if (standByExhibit && standByExhibit != undefined) {
             dispatch(setActiveExhibitAlias(standByExhibit?.alias))
             dispatch(setActiveArea(area))
             location.href = `/${locale}/FreeMode/exhibit/${area}/${standByExhibit.alias}`
@@ -81,6 +86,9 @@ export default function Area() {
     useEffect(() => {
         dispatch(setActiveExhibitAlias(name))
         dispatch(setActiveArea(area))
+        if (actExhibit.alias == lastExhibit!.alias) {
+            (document.querySelector("#next-btn") as HTMLElement)?.remove()
+        }
     }, [])
     return (
         <BaseTemplate>
@@ -117,9 +125,9 @@ export default function Area() {
                 </div>
             }
             {actExhibit.audioFileName == "" ?
-                <div className="row align-items-center">
+                <div className="row align-items-center justify-content-center">
                     <div className="col-auto p-0">
-                        <img src="/assets/images/icon/prev.svg" alt="" style={{ width: 50, height: "auto" }} onClick={prevExhibit} />
+                        <img id="prev-btn" src="/assets/images/icon/prev.svg" alt="" style={{ width: 50, height: "auto" }} onClick={prevExhibit} />
                     </div>
                     <div className="col p-0" style={{ overflow: "hidden", position: "relative" }}>
                         <div className="d-inline-flex">
@@ -127,7 +135,7 @@ export default function Area() {
                         </div>
                     </div>
                     <div className="col-auto p-0">
-                        <img src="/assets/images/icon/next.svg" alt="" style={{ width: 50, height: "auto" }} onClick={nextExhibit} />
+                        <img id="next-btn" src="/assets/images/icon/next.svg" alt="" style={{ width: 50, height: "auto" }} onClick={nextExhibit} />
                     </div>
                     <h6 className="text-start text-14 text--subtitle-gray">{actExhibit.subtitle}</h6>
                     <h6 className="text-start text-14 text--gray">{actArea?.title}</h6>
