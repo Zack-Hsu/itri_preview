@@ -8,21 +8,14 @@ import { Provider } from "react-redux";
 import store from "../../../store";
 import { useTranslation } from 'next-i18next';
 import Footer from "../../Layout/Footer/Footer";
+import Header from "../../Header/Header";
 
 export default function BaseTemplate(props: any) {
     const { t, i18n } = useTranslation(["component-template"]);
     return (
         <React.Fragment>
             <Head>
-                <meta charSet="utf-8" />
-                <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no"></meta>
-                <title>{t("project_name")}</title>
-                <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossOrigin="anonymous" />
-                <link rel="stylesheet" href="/assets/magic-master/magic.css" />
-                <link
-                    rel="stylesheet"
-                    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
-                />
+                <Header t={t} />
             </Head>
             <Navigation />
             <div style={{ height: 55, display: "flex", alignItems: "center", justifyContent: "center" }}>

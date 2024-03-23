@@ -12,7 +12,7 @@ export default function Footer() {
                 dangerouslySetInnerHTML={{
                     __html: `
                     <script>
-                        document.querySelectorAll("img").foreach((itm)=>{
+                        document.querySelectorAll("img").forEach((itm)=>{
                             itm.addEventListener("error",()=>{
                                 itm.setAttribute("src","/assets/images/no-img.png?param=error")
                             })
