@@ -13,7 +13,7 @@ export default [
   },
   {
     area_no: "4.1-1",
-    subtitle: " ",
+    subtitle: "聽見科技的呼喚",
     alias: "4-3",
     title: "CMC-100微型電腦",
     featureImageFolder: "No2",
