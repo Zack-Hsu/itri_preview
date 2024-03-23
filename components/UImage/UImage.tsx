@@ -1,5 +1,5 @@
 import Image from "next/image"
-import { useState } from "react"
+import { useState, useRef, useEffect } from "react"
 
 export default function UImage(props: {
     imgSrc: string
@@ -9,28 +9,25 @@ export default function UImage(props: {
     className?: string
     loading?: "lazy" | "eager" | undefined
 }) {
+    const imgRef = useRef<HTMLImageElement>(null);
     const [ImgSrc, setImgSrc] = useState<string>(props.imgSrc)
+    const errorFunc = () => {
+        setImgSrc("/assets/images/no-img.png?param=error")
+    }
+    useEffect(() => {
+        imgRef.current?.addEventListener("error", () => {
+            errorFunc()
+        })
+    }, [])
     return (
         <img
+            ref={imgRef}
             src={ImgSrc}
             width={props.width || 55}
             height={props.height || 55}
             alt=""
             className={props.className || "cover-parent border-radius-5"}
-            onError={() => { setImgSrc("/assets/images/no-img.png?param=error") }}
+            onError={errorFunc}
         />
     )
-    /*
-    return (
-        <Image
-            src={ImgSrc}
-            width={props.width || 55}
-            height={props.height || 55}
-            fill={props.fill || false}
-            alt=""
-            className={props.className || "cover-parent border-radius-5"}
-            loading={props.loading || "lazy"}
-            onError={() => { setImgSrc("/assets/images/no-img.png") }}
-        />
-    )*/
 }

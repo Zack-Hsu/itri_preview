@@ -8,6 +8,18 @@ export default function Footer() {
     const { t, i18n } = useTranslation(["footer"]);
     return (
         <div className="w-100 text-center" style={{ marginBottom: 30 }}>
+            <div
+                dangerouslySetInnerHTML={{
+                    __html: `
+                    <script>
+                        document.querySelectorAll("img").foreach((itm)=>{
+                            itm.addEventListener("error",()=>{
+                                itm.setAttribute("src","/assets/images/no-img.png?param=error")
+                            })
+                        })
+                    </script>
+                ` }}
+            />
             <small id="footer" className="w-100 ">{t("intellectual_property_rights")}</small>
         </div>
     )
