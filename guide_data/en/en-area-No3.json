@@ -1,7 +1,7 @@
 [
   {
     "area_no": "5.1",
-    "subtitle": " Combining Flexible and Rigid PCB to Co-create Value.",
+    "subtitle": "Combining Flexible and Rigid PCB to Co-create Value.",
     "alias": "5-7",
     "title": "2-layer flexible copper clad laminate (2L-FCCL)",
     "featureImageFolder": "No3",
@@ -13,7 +13,7 @@
   },
   {
     "area_no": "5.1",
-    "subtitle": " Combining Flexible and Rigid PCB to Co-create Value.",
+    "subtitle": "Combining Flexible and Rigid PCB to Co-create Value.",
     "alias": "5-8",
     "title": "Copper foil substrate\n1997",
     "featureImageFolder": "No3",
@@ -25,7 +25,7 @@
   },
   {
     "area_no": "5.1",
-    "subtitle": " Combining Flexible and Rigid PCB to Co-create Value.",
+    "subtitle": "Combining Flexible and Rigid PCB to Co-create Value.",
     "alias": "5-9",
     "title": "The first low-loss IC carrier board in Taiwan",
     "featureImageFolder": "No3",
@@ -37,7 +37,7 @@
   },
   {
     "area_no": "5.1",
-    "subtitle": " Combining Flexible and Rigid PCB to Co-create Value.",
+    "subtitle": "Combining Flexible and Rigid PCB to Co-create Value.",
     "alias": "5-10",
     "title": "Polyimide film (PI film) roll",
     "featureImageFolder": "No3",
@@ -49,7 +49,7 @@
   },
   {
     "area_no": "5.1",
-    "subtitle": " Combining Flexible and Rigid PCB to Co-create Value.",
+    "subtitle": "Combining Flexible and Rigid PCB to Co-create Value.",
     "alias": "5-11",
     "title": "Dry film photoresist roll",
     "featureImageFolder": "No3",
@@ -61,7 +61,7 @@
   },
   {
     "area_no": "5.1",
-    "subtitle": " Combining Flexible and Rigid PCB to Co-create Value.",
+    "subtitle": "Combining Flexible and Rigid PCB to Co-create Value.",
     "alias": "p2",
     "title": "Diffution of Printed Circuit Board Technology\n",
     "featureImageFolder": "No3",
@@ -149,8 +149,8 @@
     "alias": "5-1",
     "title": "Carbon Fiber Yarn",
     "featureImageFolder": "No3",
-    "featureImageFile": "-0",
-    "isFeatureImage": "無圖檔",
+    "featureImageFile": "27",
+    "isFeatureImage": "有圖檔",
     "description": "Carbon Fiber Yarn",
     "isAudio": "X",
     "audioFileName": ""
@@ -187,7 +187,7 @@
     "featureImageFolder": "No3",
     "featureImageFile": "15",
     "isFeatureImage": "有圖檔",
-    "description": "Tennis racket created using carbon fiber composite materials\n1989\nITRI collection",
+    "description": "Tennis racket created using carbon fiber composite materials\n1989\nDonated by Wen-Liang Liu",
     "isAudio": "X",
     "audioFileName": ""
   },
@@ -257,8 +257,8 @@
     "alias": "5-20",
     "title": "Spalding Conti 7000 series basketball manufactured by San Fang Chemical Industry CO., LTD",
     "featureImageFolder": "No3",
-    "featureImageFile": "-0",
-    "isFeatureImage": "無圖檔",
+    "featureImageFile": "28",
+    "isFeatureImage": "有圖檔",
     "description": "Spalding Conti 7000 series basketball manufactured by San Fang Chemical Industry CO., LTD",
     "isAudio": "X",
     "audioFileName": ""
@@ -293,8 +293,8 @@
     "alias": "5-22",
     "title": "Photothermal Fabric",
     "featureImageFolder": "No3",
-    "featureImageFile": "-0",
-    "isFeatureImage": "無圖檔",
+    "featureImageFile": "29",
+    "isFeatureImage": "有圖檔",
     "description": "Photothermal Fabric",
     "isAudio": "X",
     "audioFileName": ""

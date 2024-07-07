@@ -55,7 +55,7 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "5",
     isFeatureImage: "有圖檔",
-    description: "臺灣第一顆商用IC (CIC001)\n1976\n本院典藏\n圖版\n\n《臺灣第一批商用IC電子錶》是工研院生產第一批IC製成的電子錶，開啟臺灣製造積體電路應用產品的歷史。1978年工研院首度接獲香港IC電子錶訂單，打開了外銷之路，讓臺灣躍升為全球前三大電子錶輸出國。",
+    description: "臺灣第一顆商用IC (CIC001)\n1976\n本院典藏\n圖版\n\n工研院電子中心在美國RCA開發完成國內第一顆商用IC。該IC由謝錦銘在RCA受訓時設計研製成功，回國後製成定時器交由客戶使用，開啟臺灣IC設計新頁。",
     isAudio: "X",
     audioFileName: ""
   },
@@ -259,7 +259,7 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "22",
     isFeatureImage: "有圖檔",
-    description: "三吋晶圓片\n1976\n本院典藏\n文物\n\n與RCA 簽訂「積體電路技術移轉授權合約」，成功引進三吋晶圓並發展半導體製程技術。",
+    description: "三吋晶圓片\n1976\n柳文彬捐贈\n文物\n\n與RCA 簽訂「積體電路技術移轉授權合約」，成功引進三吋晶圓並發展半導體製程技術。",
     isAudio: "X",
     audioFileName: ""
   },

@@ -12,6 +12,8 @@
 /public/assets/images/FreeMode
 /public/assets/images/TourMode
 /public/assets/audios
+/public/assets/audios-bak
+/public/assets/images-bak
 *.zip
 # next.js
 /.next/

@@ -13,7 +13,7 @@
   },
   {
     "area_no": "4.1-1",
-    "subtitle": " ",
+    "subtitle": "",
     "alias": "4-3",
     "title": "CMC-100微型電腦",
     "featureImageFolder": "No2",
@@ -73,7 +73,7 @@
   },
   {
     "area_no": "4.2",
-    "subtitle": " 連結的渴望",
+    "subtitle": "連結的渴望",
     "alias": "4-8",
     "title": "8倍速 DVD光學讀取頭",
     "featureImageFolder": "No2",
@@ -85,7 +85,7 @@
   },
   {
     "area_no": "4.2",
-    "subtitle": " 連結的渴望",
+    "subtitle": "連結的渴望",
     "alias": "4-9",
     "title": "影音光碟機（含VCD driver及Video Codec）",
     "featureImageFolder": "No2",
@@ -97,7 +97,7 @@
   },
   {
     "area_no": "4.2",
-    "subtitle": " 連結的渴望",
+    "subtitle": "連結的渴望",
     "alias": "4-10",
     "title": "乙太網路交換機",
     "featureImageFolder": "No2",
@@ -109,7 +109,7 @@
   },
   {
     "area_no": "4.2",
-    "subtitle": " 連結的渴望",
+    "subtitle": "連結的渴望",
     "alias": "4-11",
     "title": "用以連接乙太網路交換機之PC卡",
     "featureImageFolder": "No2",
@@ -121,7 +121,7 @@
   },
   {
     "area_no": "4.2",
-    "subtitle": " 連結的渴望",
+    "subtitle": "連結的渴望",
     "alias": "4-12",
     "title": "HDSL訊框器晶片組",
     "featureImageFolder": "No2",
@@ -133,7 +133,7 @@
   },
   {
     "area_no": "4.2",
-    "subtitle": " 連結的渴望",
+    "subtitle": "連結的渴望",
     "alias": "4-13",
     "title": "纜線數據機卡",
     "featureImageFolder": "No2",
@@ -145,19 +145,19 @@
   },
   {
     "area_no": "4.2",
-    "subtitle": " 連結的渴望",
+    "subtitle": "連結的渴望",
     "alias": "4-14",
-    "title": "ADSL電話線寬頻傳輸處理器",
+    "title": "ADSL開發板",
     "featureImageFolder": "No2",
     "featureImageFile": "13",
     "isFeatureImage": "有圖檔",
-    "description": "ADSL中央處理器\n1998\n本院典藏\n文物\n\n網際網路技術從90年代初期由電話撥接上網，至90年代後期網際網路爆炸性成長，工研院投入xDSL晶片技術研發，帶動國內電信局端設備晶片和系統產業化發展，1996年開發寬頻用戶終端設備與纜線數據機技術、1998年開發ADSL寬頻終端與局端數據雛型機系統，家中的電話線除了打電話，還可以同時上網傳送高速的數據資料，協助數據機產業囊括全球八成以上市占率。\n工研院完成ADSL終端與局端數據機雛型系統，家中的電話線除了打電話，還可以同時上網傳送高速的數據資料。",
+    "description": "ADSL開發板\n1998\n本院典藏\n文物\n網際網路技術至90年代後期爆炸性成長，工研院投入xDSL晶片技術研發，帶動國內電信局端設備晶片和系統產業化發展，1996年開發寬頻用戶終端設備與纜線數據機技術、1998年開發ADSL寬頻終端與局端數據雛型機系統。〈ADSL中央處理器〉除了協助數據機產業囊括全球八成以上市占率，也見證臺灣家戶網路普及的現象，家中的電話線除了打電話，還可以同時上網傳送高速的數據資料。",
     "isAudio": "O",
     "audioFileName": "2-5"
   },
   {
     "area_no": "4.2",
-    "subtitle": " 連結的渴望",
+    "subtitle": "連結的渴望",
     "alias": "4-15",
     "title": "WLAN無線區域網路分享器",
     "featureImageFolder": "No2",
@@ -169,7 +169,7 @@
   },
   {
     "area_no": "4.3",
-    "subtitle": " 改變產業的未來",
+    "subtitle": "改變產業的未來",
     "alias": "4-16",
     "title": "GSM雙頻收發器之射頻IC",
     "featureImageFolder": "No2",
@@ -181,19 +181,19 @@
   },
   {
     "area_no": "4.3",
-    "subtitle": " 改變產業的未來",
+    "subtitle": "改變產業的未來",
     "alias": "4-17",
     "title": "WCDMA收發器",
     "featureImageFolder": "No2",
     "featureImageFile": "16",
     "isFeatureImage": "有圖檔",
-    "description": "WCDMA收發器\n2004\n本院典藏\n文物\n\n工研院研發從GSM的窄頻進階為WCDMA寬頻之收發器，協助業者加速發展3G行動通訊系統。讓手機除了語音傳播之外，更進一步提供數據傳輸等加值服務，可以傳簡訊、傳照片、利用手機付款等功能。",
+    "description": "WCDMA收發器\n2004\n本院典藏\n文物\n工研院研發從GSM的窄頻進階為WCDMA寬頻之收發器，協助業者加速發展3G行動通訊系統。讓手機除了語音傳播之外，更進一步提供數據傳輸等加值服務，也可以快速便捷地無線上網、視訊電話等多媒體服務功能。",
     "isAudio": "X",
     "audioFileName": ""
   },
   {
     "area_no": "4.3",
-    "subtitle": " 改變產業的未來",
+    "subtitle": "改變產業的未來",
     "alias": "4-18",
     "title": "4G LTE高階小型基站",
     "featureImageFolder": "No2",
@@ -205,7 +205,7 @@
   },
   {
     "area_no": "4.3",
-    "subtitle": " 改變產業的未來",
+    "subtitle": "改變產業的未來",
     "alias": "4-19",
     "title": "5G O-RAN獨立式小基站",
     "featureImageFolder": "No2",

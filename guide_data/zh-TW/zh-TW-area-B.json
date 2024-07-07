@@ -1,20 +1,20 @@
 [
   {
-    "area_no": "1-01",
+    "area_no": "01-01",
     "subtitle": "1970 - 1979\n化危機為轉機 ",
-    "alias": "1-01",
+    "alias": "01-01",
     "title": "說明",
     "featureImageFolder": "B",
-    "featureImageFile": "-0",
-    "isFeatureImage": "無圖檔",
+    "featureImageFile": "25",
+    "isFeatureImage": "有圖檔",
     "description": "第一次石油危機爆發致全球性經濟衰退，臺灣積極推動十大建設加速經濟環境基礎建設。\n工研院成立，成為我國第一個大型產業科技研發機構，肩負起以科技帶動產業轉型的任務，扮演經濟發展的火車頭，確立產業關鍵能量。",
     "isAudio": "O",
     "audioFileName": "B-2"
   },
   {
-    "area_no": "1-01",
+    "area_no": "01-01",
     "subtitle": "1970 - 1979\n化危機為轉機 ",
-    "alias": "2-01-1",
+    "alias": "2002-01-01",
     "title": "潘文淵擬具「發展台灣電子積體電路技術計劃」致函孫運璿",
     "featureImageFolder": "B",
     "featureImageFile": "1",
@@ -24,9 +24,9 @@
     "audioFileName": ""
   },
   {
-    "area_no": "1-01",
+    "area_no": "01-01",
     "subtitle": "1970 - 1979\n化危機為轉機 ",
-    "alias": "2-06",
+    "alias": "02-06",
     "title": "美國 RCA 公司MOS積體電路技術傳授合約書",
     "featureImageFolder": "B",
     "featureImageFile": "2",
@@ -36,9 +36,9 @@
     "audioFileName": ""
   },
   {
-    "area_no": "1-01",
+    "area_no": "01-01",
     "subtitle": "1970 - 1979\n化危機為轉機 ",
-    "alias": "2-04",
+    "alias": "02-04",
     "title": "工研院同仁與「電子技術諮詢委員會(TAC)」聚會",
     "featureImageFolder": "B",
     "featureImageFile": "3",
@@ -48,7 +48,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "1-01",
+    "area_no": "01-01",
     "subtitle": "1970 - 1979\n化危機為轉機 ",
     "alias": "2-13",
     "title": "臺灣第一批商用IC電子錶",
@@ -60,7 +60,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "1-01",
+    "area_no": "01-01",
     "subtitle": "1970 - 1979\n化危機為轉機 ",
     "alias": "2-15",
     "title": "工研院中文二號電腦",
@@ -72,19 +72,19 @@
     "audioFileName": ""
   },
   {
-    "area_no": "2-01",
+    "area_no": "02-01",
     "subtitle": "1980 - 1989\n臺灣製造享譽全球",
-    "alias": "2-01",
+    "alias": "02-01",
     "title": "說明",
     "featureImageFolder": "B",
-    "featureImageFile": "-0",
-    "isFeatureImage": "無",
+    "featureImageFile": "26",
+    "isFeatureImage": "有圖檔",
     "description": "安度二次石油危機後，臺灣躋身「亞洲四小龍」之列。\n工研院將先進技術帶入民間，協助業者立足於新竹科學園區，加速半導體與資通訊產業擴展，MIT新興電子產品帶來大量外匯，臺灣知名度也隨著出口產品行銷全世界。",
     "isAudio": "X",
     "audioFileName": ""
   },
   {
-    "area_no": "2-01",
+    "area_no": "02-01",
     "subtitle": "1980 - 1989\n臺灣製造享譽全球",
     "alias": "2-19",
     "title": "CMC-100 微電腦",
@@ -96,7 +96,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "2-01",
+    "area_no": "02-01",
     "subtitle": "1980 - 1989\n臺灣製造享譽全球",
     "alias": "2-27",
     "title": "六吋晶圓片",
@@ -108,7 +108,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "2-01",
+    "area_no": "02-01",
     "subtitle": "1980 - 1989\n臺灣製造享譽全球",
     "alias": "2-30",
     "title": "碳纖維複合材料之自行車架",
@@ -120,7 +120,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "2-01",
+    "area_no": "02-01",
     "subtitle": "1980 - 1989\n臺灣製造享譽全球",
     "alias": "2-31",
     "title": "小型組件裝配泛用機器人(ITRI- A型)",
@@ -132,7 +132,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "2-01",
+    "area_no": "02-01",
     "subtitle": "1980 - 1989\n臺灣製造享譽全球",
     "alias": "2-32",
     "title": "海象自動監測浮標模型",
@@ -144,7 +144,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "2-01",
+    "area_no": "02-01",
     "subtitle": "1980 - 1989\n臺灣製造享譽全球",
     "alias": "2-33",
     "title": "超細纖維材料技術 - 超細纖維布",
@@ -156,19 +156,19 @@
     "audioFileName": ""
   },
   {
-    "area_no": "3-01",
+    "area_no": "03-01",
     "subtitle": "1990 - 1999\n逐鹿全球化時代",
-    "alias": "3-01",
+    "alias": "03-01",
     "title": "說明",
     "featureImageFolder": "B",
-    "featureImageFile": "-0",
-    "isFeatureImage": "無圖檔",
+    "featureImageFile": "27",
+    "isFeatureImage": "有圖檔",
     "description": "全球化時代來臨，臺灣以高科技為主要出口產業，成為全球經濟分工體系中的重要角色。\n工研院透過從無到有的技術研發，建立產業自主能量，並與中小企業共同努力，奠定筆記型電腦王國、光碟機王國等基石。",
     "isAudio": "X",
     "audioFileName": ""
   },
   {
-    "area_no": "3-01",
+    "area_no": "03-01",
     "subtitle": "1990 - 1999\n逐鹿全球化時代",
     "alias": "2-40",
     "title": "8吋晶圓",
@@ -180,7 +180,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "3-01",
+    "area_no": "03-01",
     "subtitle": "1990 - 1999\n逐鹿全球化時代",
     "alias": "2-45",
     "title": "8倍速 DVD光學讀取頭",
@@ -192,7 +192,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "3-01",
+    "area_no": "03-01",
     "subtitle": "1990 - 1999\n逐鹿全球化時代",
     "alias": "2-48",
     "title": "鉑銥公斤原器",
@@ -204,7 +204,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "3-01",
+    "area_no": "03-01",
     "subtitle": "1990 - 1999\n逐鹿全球化時代",
     "alias": "2-51",
     "title": "2L軟性印刷電路板",
@@ -216,19 +216,19 @@
     "audioFileName": ""
   },
   {
-    "area_no": "4-01",
+    "area_no": "04-01",
     "subtitle": "2000 - 2009\n世界變平了 ",
-    "alias": "4-01",
+    "alias": "04-01",
     "title": "說明",
     "featureImageFolder": "B",
-    "featureImageFile": "-0",
-    "isFeatureImage": "無",
+    "featureImageFile": "28",
+    "isFeatureImage": "有圖檔",
     "description": "2000年台灣加入WHO，開啟更寬廣的貿易空間與市場機會，迎接新型態的全球競局與資訊網絡發展。工研院發展跨領域創新科技，締造多項突破性技術，並透過專利布局的策略，協助產業提升國際競爭實力，帶領臺灣與世界接軌、開創新局。因此，這時期工研院的研發重點不只是新創產業，還加入協助既有產業。也因為全球化發展，病毒的傳播也更為快速，2003年SARS影響整個亞洲，讓人們活在病毒的恐懼之中，經濟受挫，工研院因應社會需求完成全臺第一座抗SARS全功能醫院，短短兩周打造120間負壓隔離病房，幫助臺灣度過嚴峻時刻。",
     "isAudio": "X",
     "audioFileName": ""
   },
   {
-    "area_no": "4-01",
+    "area_no": "04-01",
     "subtitle": "2000 - 2009\n世界變平了 ",
     "alias": "2-101",
     "title": "GSM雙頻收發器之射頻IC",
@@ -240,7 +240,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "4-01",
+    "area_no": "04-01",
     "subtitle": "2000 - 2009\n世界變平了 ",
     "alias": "2-100",
     "title": "IEEE 802.16e MIMO基頻晶片",
@@ -252,7 +252,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "4-01",
+    "area_no": "04-01",
     "subtitle": "2000 - 2009\n世界變平了 ",
     "alias": "2-56",
     "title": "導電高分子固態電容器",
@@ -264,7 +264,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "4-01",
+    "area_no": "04-01",
     "subtitle": "2000 - 2009\n世界變平了 ",
     "alias": "2-59",
     "title": "線型馬達高速切削加工機微縮模型",
@@ -276,7 +276,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "4-01",
+    "area_no": "04-01",
     "subtitle": "2000 - 2009\n世界變平了 ",
     "alias": "2-68",
     "title": "智慧清潔機器人吸塵模組",
@@ -288,7 +288,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "4-01",
+    "area_no": "04-01",
     "subtitle": "2000 - 2009\n世界變平了 ",
     "alias": "2-72",
     "title": "軟性膽固醇液晶顯示器",
@@ -300,19 +300,19 @@
     "audioFileName": ""
   },
   {
-    "area_no": "5-01",
+    "area_no": "05-01",
     "subtitle": "2010 - \n工業4.0的現在進行式",
-    "alias": "5-01",
+    "alias": "05-01",
     "title": "說明",
     "featureImageFolder": "B",
-    "featureImageFile": "-0",
-    "isFeatureImage": "無圖檔",
+    "featureImageFile": "29",
+    "isFeatureImage": "有圖檔",
     "description": "全球跨入第四次工業革命的新紀元，產業邁向智慧創新。\n工研院引領創新藍海，將人工智慧、雲端智慧科技應用在不同的產業上，展現跨域能量，協助產業進行數位轉型，並加倍深化永續與生醫發展。",
     "isAudio": "X",
     "audioFileName": ""
   },
   {
-    "area_no": "5-01",
+    "area_no": "05-01",
     "subtitle": "2010 - \n工業4.0的現在進行式",
     "alias": "2-80",
     "title": "BioNET® 生物網膜水處理技術",
@@ -324,7 +324,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "5-02",
+    "area_no": "05-02",
     "subtitle": "2011 - \n工業4.0的現在進行式",
     "alias": "2-82",
     "title": "奈米光熱粉體發熱衣",
@@ -336,7 +336,7 @@
     "audioFileName": ""
   },
   {
-    "area_no": "5-03",
+    "area_no": "05-03",
     "subtitle": "2012 - \n工業4.0的現在進行式",
     "alias": "2-98",
     "title": "高效能易拆解太陽能光電模組",

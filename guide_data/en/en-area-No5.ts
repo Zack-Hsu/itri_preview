@@ -161,8 +161,8 @@ export default [
     alias: "7-8",
     title: "On Track to Innovation: ITRI and the Taiwan Miracle--Precision Machine Tools \n",
     featureImageFolder: "No5",
-    featureImageFile: "-",
-    isFeatureImage: "無圖檔",
+    featureImageFile: "14",
+    isFeatureImage: "有圖檔",
     description: "On Track to Innovation: ITRI and the Taiwan Miracle--Precision Machine Tools \nITRI collection\n",
     isAudio: "X",
     audioFileName: ""

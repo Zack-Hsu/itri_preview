@@ -253,19 +253,19 @@ export default [
   },
   {
     area_no: "3.6-1",
-    subtitle: "First drawer ",
+    subtitle: "First drawer",
     alias: "3-22",
     title: "3-inch wafer",
     featureImageFolder: "No1",
     featureImageFile: "22",
     isFeatureImage: "有圖檔",
-    description: "3-inch wafer\n1976\nITRI collection",
+    description: "3-inch wafer\n1976\nDonated by Wen-Ping Liu",
     isAudio: "X",
     audioFileName: ""
   },
   {
     area_no: "3.6-2",
-    subtitle: "First drawer ",
+    subtitle: "First drawer",
     alias: "3-23",
     title: "\n4-inch wafer",
     featureImageFolder: "No1",
@@ -277,7 +277,7 @@ export default [
   },
   {
     area_no: "3.6-3",
-    subtitle: "First drawer ",
+    subtitle: "First drawer",
     alias: "3-24",
     title: "6-inch  wafer",
     featureImageFolder: "No1",
@@ -361,19 +361,19 @@ export default [
   },
   {
     area_no: "3.6-10",
-    subtitle: "Fourth drawer ",
+    subtitle: "Fourth drawer",
     alias: "3-36",
-    title: "Fourth drawer ",
+    title: "Fourth drawer",
     featureImageFolder: "No1",
     featureImageFile: "36",
     isFeatureImage: "有圖檔",
-    description: "Fourth drawer ",
+    description: "Fourth drawer",
     isAudio: "X",
     audioFileName: ""
   },
   {
     area_no: "3.6-11",
-    subtitle: "Fourth drawer ",
+    subtitle: "Fourth drawer",
     alias: "3-32",
     title: "ERSO IC memory",
     featureImageFolder: "No1",
@@ -385,7 +385,7 @@ export default [
   },
   {
     area_no: "3.6-12",
-    subtitle: "Fourth drawer ",
+    subtitle: "Fourth drawer",
     alias: "3-38",
     title: "DRAM modules of various sizes introduced by VIS",
     featureImageFolder: "No1",
@@ -397,7 +397,7 @@ export default [
   },
   {
     area_no: "3.6-13",
-    subtitle: "Fourth drawer ",
+    subtitle: "Fourth drawer",
     alias: "3-33",
     title: "146M RORAM memory",
     featureImageFolder: "No1",
@@ -409,7 +409,7 @@ export default [
   },
   {
     area_no: "3.6-14",
-    subtitle: "Fourth drawer ",
+    subtitle: "Fourth drawer",
     alias: "3-34",
     title: "Memory packaging technology: Wire bonding",
     featureImageFolder: "No1",
@@ -421,7 +421,7 @@ export default [
   },
   {
     area_no: "3.6-15",
-    subtitle: "Fourth drawer ",
+    subtitle: "Fourth drawer",
     alias: "3-35",
     title: "Memory packaging technology: Leadframe",
     featureImageFolder: "No1",
@@ -433,7 +433,7 @@ export default [
   },
   {
     area_no: "3.6-16",
-    subtitle: "Fifth drawer ",
+    subtitle: "Fifth drawer",
     alias: "3-39",
     title: "12-inch wafer for 3D IC stacking technology",
     featureImageFolder: "No1",
