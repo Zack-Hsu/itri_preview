@@ -2,7 +2,7 @@ export default [
   {
     area_no: "6",
     subtitle: "恢復健康的藥方",
-    alias: "",
+    alias: "8-1",
     title: "促進幹細胞分化及作為心肌梗塞癒後保養的活性成分",
     featureImageFolder: "No6",
     featureImageFile: "1",
@@ -14,7 +14,7 @@ export default [
   {
     area_no: "6",
     subtitle: "恢復健康的藥方",
-    alias: "",
+    alias: "8-2",
     title: "抗發炎藥物",
     featureImageFolder: "No6",
     featureImageFile: "2",
@@ -26,7 +26,7 @@ export default [
   {
     area_no: "6",
     subtitle: "恢復健康的藥方",
-    alias: "",
+    alias: "8-3",
     title: "奈米藥物",
     featureImageFolder: "No6",
     featureImageFile: "3",
@@ -38,7 +38,7 @@ export default [
   {
     area_no: "6",
     subtitle: "恢復健康的藥方",
-    alias: "",
+    alias: "8-4",
     title: "眼藥技術平臺「青光眼及濕式黃斑部病變眼藥水」",
     featureImageFolder: "No6",
     featureImageFile: "4",
@@ -50,7 +50,7 @@ export default [
   {
     area_no: "6",
     subtitle: "恢復健康的藥方",
-    alias: "",
+    alias: "8-5",
     title: "Bugu-S配方研究成果",
     featureImageFolder: "No6",
     featureImageFile: "5",
@@ -62,7 +62,7 @@ export default [
   {
     area_no: "6",
     subtitle: "恢復健康的藥方",
-    alias: "",
+    alias: "8-6",
     title: "非類固醇乾癬治療植物新藥PTB323X",
     featureImageFolder: "No6",
     featureImageFile: "6",
@@ -74,7 +74,7 @@ export default [
   {
     area_no: "6",
     subtitle: "預防檢測的妙方",
-    alias: "",
+    alias: "8-7",
     title: "生物晶片",
     featureImageFolder: "No6",
     featureImageFile: "7",
@@ -86,7 +86,7 @@ export default [
   {
     area_no: "6",
     subtitle: "預防檢測的妙方",
-    alias: "",
+    alias: "8-8",
     title: "新冠肺炎唾液核酸試片篩檢套組",
     featureImageFolder: "No6",
     featureImageFile: "8",
@@ -98,7 +98,7 @@ export default [
   {
     area_no: "6",
     subtitle: "預防檢測的妙方",
-    alias: "",
+    alias: "8-9",
     title: "糖尿病眼底病變AI輔助診斷與偵測技術",
     featureImageFolder: "No6",
     featureImageFile: "9",
@@ -110,7 +110,7 @@ export default [
   {
     area_no: "6",
     subtitle: "預防檢測的妙方",
-    alias: "",
+    alias: "8-10",
     title: "iPMx 分子快速檢驗系統",
     featureImageFolder: "No6",
     featureImageFile: "10",
@@ -122,7 +122,7 @@ export default [
   {
     area_no: "6",
     subtitle: "預防檢測的妙方",
-    alias: "",
+    alias: "8-11",
     title: "仿生多突狀磁珠製備技術",
     featureImageFolder: "No6",
     featureImageFile: "11",
@@ -134,7 +134,7 @@ export default [
   {
     area_no: "6",
     subtitle: "機能再生的奇方",
-    alias: "",
+    alias: "8-12",
     title: "3D列印植入式醫材",
     featureImageFolder: "No6",
     featureImageFile: "12",
@@ -146,7 +146,7 @@ export default [
   {
     area_no: "6",
     subtitle: "機能再生的奇方",
-    alias: "",
+    alias: "8-13",
     title: "泡沫式人工腦膜",
     featureImageFolder: "No6",
     featureImageFile: "13",
@@ -158,7 +158,7 @@ export default [
   {
     area_no: "6",
     subtitle: "機能再生的奇方",
-    alias: "",
+    alias: "8-14",
     title: "脊椎微創手術植入式醫材",
     featureImageFolder: "No6",
     featureImageFile: "14",
@@ -170,7 +170,7 @@ export default [
   {
     area_no: "6",
     subtitle: "機能再生的奇方",
-    alias: "",
+    alias: "8-15",
     title: "兩相材料軟硬骨關節修復技術",
     featureImageFolder: "No6",
     featureImageFile: "15",
@@ -182,7 +182,7 @@ export default [
   {
     area_no: "6",
     subtitle: "守護：生命的健康─生醫產業",
-    alias: "",
+    alias: "8-16",
     title: "嬰幼兒智慧照護服務系統",
     featureImageFolder: "No6",
     featureImageFile: "16",
@@ -194,7 +194,7 @@ export default [
   {
     area_no: "6",
     subtitle: "守護：生命的健康─生醫產業",
-    alias: "",
+    alias: "8-17",
     title: "睡眠呼吸監測與照護系統",
     featureImageFolder: "No6",
     featureImageFile: "17",
@@ -206,7 +206,7 @@ export default [
   {
     area_no: "6",
     subtitle: "守護：生命的健康─生醫產業",
-    alias: "",
+    alias: "8-18",
     title: "e立淨抗菌液製造機",
     featureImageFolder: "No6",
     featureImageFile: "18",
@@ -218,7 +218,7 @@ export default [
   {
     area_no: "6",
     subtitle: "守護：生命的健康─生醫產業",
-    alias: "",
+    alias: "8-19",
     title: "慢性傷口智慧照護系統",
     featureImageFolder: "No6",
     featureImageFile: "19",
@@ -230,7 +230,7 @@ export default [
   {
     area_no: "6",
     subtitle: "守護：生命的健康─生醫產業",
-    alias: "",
+    alias: "8-20",
     title: "手持式膚質檢測系統平臺",
     featureImageFolder: "No6",
     featureImageFile: "20",
@@ -242,7 +242,7 @@ export default [
   {
     area_no: "6",
     subtitle: "守護：生命的健康─生醫產業",
-    alias: "",
+    alias: "8-21",
     title: "隨手型智慧蔬果農藥檢測器",
     featureImageFolder: "No6",
     featureImageFile: "21",

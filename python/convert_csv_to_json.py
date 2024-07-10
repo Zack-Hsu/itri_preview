@@ -38,5 +38,5 @@ def json_to_js_object(json_path):
     print(f'JavaScript object generated: {js_object_path}')
 
 if __name__ == "__main__":
-    target_directory = r'/Users/zack/audio-guide/guide_data_need_to_update/TourMode/en/40min'
+    target_directory = r'/Users/zack/audio-guide/guide_data/TourMode/zh-TW/40min'
     convert_files_in_directory(target_directory)

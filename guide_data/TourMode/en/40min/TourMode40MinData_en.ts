@@ -100,15 +100,6 @@ export default [
   },
   {
     unit: "Sounding: Digital Horn - ICT Industry",
-    map_no: "map8",
-    subtitle: "Sounding: Digital Horn - ICT Industry",
-    title: "Overview",
-    audioFileName: "2-1",
-    description: "Section 2 Sounding - Digital Horn - ICT Industry\nSection 2 of the exhibition showcases ITRI’s leadership in the face of three trends in the ICT Industry. The first trend is “hearing the call of the digital horn.\", introducing some of ITRI's important contributions to Taiwan's computer industry. In 1983, ITRI developed Taiwan's first personal computer, the IBM PC/XT-compatible PC on display. At the time, ITRI was collaborating with five companies, including Acer, Fung-Ye Adi, Sony, and Chunghwa, to develop this innovative product in a multi-client program. The label on the computer is marked ‘Synco’, indicating that ITRI's technology transfer had been successfully completed, and the mass production of the computer case was commissioned to Sony.",
-    featureImageFile: "2-1"
-  },
-  {
-    unit: "Sounding: Digital Horn - ICT Industry",
     map_no: "map9",
     subtitle: "Hearing the Call of Technology",
     title: "Taiwan's first personal computer, the IBM PC/XT-compatible PC",
