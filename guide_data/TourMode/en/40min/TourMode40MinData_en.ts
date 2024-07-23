@@ -13,7 +13,7 @@ export default [
     map_no: "map2",
     subtitle: "Creating History over Breakfast",
     title: "The starting point of the semiconductor industry: the miniature model of the 7-person breakfast meeting",
-    audioFileName: "1-2",
+    audioFileName: "1-1",
     description: "The starting point of the semiconductor industry: the miniature model of the 7-person breakfast meeting In 1974, seven government officials, including Sun Yun-Suan, gathered at a humble breakfast shop to discuss how to upgrade Taiwan's labor-intensive industries and plan the future of the high-tech semiconductor manufacturing industry. They saw the great potential of 3-inch wafers for the future of Taiwanese industry.",
     featureImageFile: "1-2"
   },
@@ -97,6 +97,15 @@ export default [
     audioFileName: "1-11",
     description: "The ITRI has made significant contributions to Taiwan's semiconductor technology and industry chain development. From ITRI's Supply Chain of the Semiconductor Industry - ITRI x Local Enterprises Make Taiwan More Powerful, we can see that ITRI, its startup companies, and technology transfer companies have been involved in all aspects of the semiconductor manufacturing supply chain, from upstream IC design, midstream wafer manufacturing to downstream IC packaging and testing",
     featureImageFile: "1-11"
+  },
+  {
+    unit: "Sounding: Digital Horn - ICT Industry",
+    map_no: "map8",
+    subtitle: "Sounding: Digital Horn - ICT Industry",
+    title: "Overview",
+    audioFileName: "2-1",
+    description: "Section 2 Sounding - Digital Horn - ICT Industry\nSection 2 of the exhibition showcases ITRI’s leadership in the face of three trends in the ICT Industry. The first trend is “hearing the call of the digital horn.\", introducing some of ITRI's important contributions to Taiwan's computer industry. In 1983, ITRI developed Taiwan's first personal computer, the IBM PC/XT-compatible PC on display. At the time, ITRI was collaborating with five companies, including Acer, Fung-Ye Adi, Sony, and Chunghwa, to develop this innovative product in a multi-client program. The label on the computer is marked ‘Synco’, indicating that ITRI's technology transfer had been successfully completed, and the mass production of the computer case was commissioned to Sony.",
+    featureImageFile: "2-1"
   },
   {
     unit: "Sounding: Digital Horn - ICT Industry",

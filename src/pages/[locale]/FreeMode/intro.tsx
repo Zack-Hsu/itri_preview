@@ -25,12 +25,15 @@ export default function Home() {
         <NoTopTabTemplate >
             {locale == "zh-TW" ?
                 <>
-                    <p className='text--subtitle-gray'>工研院的發展與台灣產業密不可分，從國內第一顆商用 IC、第一部 IBM 相容個人電腦、第一批 3.5 英吋磁光型光 碟機及唯讀型光碟…等，這些歷史文物是工研院，也是臺 灣科技發展的共同歷史，應該要有適當的制度保存。</p>
-                    <p className='text--subtitle-gray'>因此，2023 年「工研院史料文物館」完成，展館共分為 11 個單元，其中四個展區以影片或多媒體展示手法，呈 現工研院傳承的精神，七個成果展區展示工研院協助七大 產業的技術資產文物，依序為半導體、資通訊、材料與化 工、車輛、精密機械、生醫、永續等。透過這些文物將帶 您了解工研院作為產業先鋒者，如何以「洞見」、「創 新」、「分享」來引領臺灣的產業發展。</p>
+                    <p className='text--subtitle-gray'> 工研院的發展與臺灣產業密不可分，從國內第一顆商用IC、第一部IBM相容個人電腦到第一部汽車共用引擎……都在史料文物館呈現。</p>
+                    <p className='text--subtitle-gray'> 想認識更多的文物展品嗎？歡迎使用自助導覽服務，專為自由參觀者而設計，根據個人的參觀時間、步調與喜好來規劃導覽行程。除了提供豐富且深入的語音導覽解說外，您還可以輕鬆瀏覽與搜尋每一件典藏展品資訊，滿足探索需求。</p>
                 </> :
                 <>
                     <p className="text--subtitle-gray">
-                        Welcome to the ITRI Museum of History. The exhibition is divided into eleven zones and sections, four of which feature videos and multimedia, and the remaining seven sections, labeled 1 to 7, showcase technological artifacts produced in various industries with the assistance of ITRI. The artifacts in the semiconductor, ICT, materials science and chemical engineering, automobile, precision machinery, biomedicine, and sustainable industries demonstrate how ITRI pioneered Taiwan's development in these fields through three main pillars: insight, innovation, and sharing.
+                        The development of ITRI is closely linked to Taiwan's industries. From the first domestic commercial IC, the first IBM-compatible PC, to the first shared engine for automobiles, all showcased in the ITRI Museum of History.
+                    </p>
+                    <p className="text--subtitle-gray">
+                        If you’d like to learn more about the exhibits, you are welcome to use our Free Tour service, designed specifically for independent visitors. It allows you to plan your trip according to your personal schedule, pace, and interests. Here, you can easily browse, search for and discover information about each exhibit in the collection.
                     </p>
                 </>
             }
