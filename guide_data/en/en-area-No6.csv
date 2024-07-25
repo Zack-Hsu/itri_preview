@@ -1,7 +1,7 @@
 area_no,subtitle,alias,title,featureImageFolder,featureImageFile,isFeatureImage,description,isAudio,audioFileName
 6, Prescription for Health Restoration,8-1,Active ingredients for enhancing stem cell differentiation and used in health care after recovery from myocardial infarction,No6,1,有圖檔,"Active ingredients for enhancing stem cell differentiation and used in health care after recovery from myocardial infarction
  2014
- Donated by Genhealth Pharma Co., Ltd.",X,6-1.1
+ Donated by Genhealth Pharma Co., Ltd.",X,
 6, Prescription for Health Restoration,8-2,Anti-inflammatory pharmaceutical,No6,2,有圖檔,"Anti-inflammatory pharmaceutical
  2014
  ITRI collection",X,
@@ -47,10 +47,12 @@ area_no,subtitle,alias,title,featureImageFolder,featureImageFile,isFeatureImage,
 6,Guarding: Health of People - Biomedical Industry,8-16,iDarlingWeaR,No6,16,有圖檔,"iDarlingWeaR 
  2020
  ITRI collection",X,
-6,Guarding: Health of People - Biomedical Industry,8-17,Sleep Respiratory Monitoring and Treatment,No6,17,有圖檔,"Sleep Respiratory Monitoring and Treatment System
+6,Guarding: Health of People - Biomedical Industry,8-17,Sleep Respiratory Monitoring and Treatment System,No6,17,有圖檔,"Sleep Respiratory Monitoring and Treatment System
  2011
  ITRI collection",X,
-6,Guarding: Health of People - Biomedical Industry,8-18,ELECLEAN Disinfectant Device,No6,18,有圖檔,,,
+6,Guarding: Health of People - Biomedical Industry,8-18,ELECLEAN Disinfectant Device,No6,18,有圖檔,"ELECLEAN Disinfectant Device
+2016
+ITRI collection",,
 6,Guarding: Health of People - Biomedical Industry,8-19,A Smart-Care Solution for Chronic Wound (iSCare),No6,19,有圖檔,"A Smart-Care Solution for Chronic Wound (iSCare)
  2020
  ITRI collection",,
