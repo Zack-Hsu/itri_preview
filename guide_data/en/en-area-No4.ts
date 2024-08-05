@@ -1,7 +1,7 @@
 export default [
   {
     area_no: "6.1",
-    subtitle: "Advancing Towards Home-grown Propulsion Systems",
+    subtitle: "Collectively Created Blueprint",
     alias: "6-1",
     title: "The first prototype of a shared engine for automobiles (1.2L)",
     featureImageFolder: "No4",
@@ -13,7 +13,7 @@ export default [
   },
   {
     area_no: "6.1",
-    subtitle: "Advancing Towards Home-grown Propulsion Systems",
+    subtitle: "Collectively Created Blueprint",
     alias: "6-2",
     title: "The first V-twin engine for motorcycles (250c.c.)",
     featureImageFolder: "No4",
@@ -25,7 +25,7 @@ export default [
   },
   {
     area_no: "6.1",
-    subtitle: "Advancing Towards Home-grown Propulsion Systems",
+    subtitle: "Collectively Created Blueprint",
     alias: "6-3",
     title: "The second shared engine for hybrid cars (2.0L)",
     featureImageFolder: "No4",
