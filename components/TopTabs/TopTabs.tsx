@@ -42,7 +42,11 @@ export default function TopTabs() {
                                 location.href = areaLink
                             }
                             else {
-                                alert("你尚未進入展覽")
+                                if (locale == "en") {
+                                    alert("Please return to the Overview and select an area to learn more about the exhibits")
+                                } else {
+                                    alert("請點回展區總覽，選擇導覽區域，了解更多展品")
+                                }
                             }
                         }}
                     >{t("list")}</a>
@@ -53,7 +57,11 @@ export default function TopTabs() {
                             location.href = exhibitLink
                         }
                         else {
-                            alert("你尚未進入展覽")
+                            if (locale == "en") {
+                                alert("Please return to the Overview and select an area to learn more about the exhibits")
+                            } else {
+                                alert("請點回展區總覽，選擇導覽區域，了解更多展品")
+                            }
                         }
                     }}>{t("detail")}</a>
                 </li>
