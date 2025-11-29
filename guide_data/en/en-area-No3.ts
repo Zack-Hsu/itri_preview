@@ -7,21 +7,22 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "1",
     isFeatureImage: "有圖檔",
-    description: "2-layer flexible copper clad laminate (2L-FCCL)\n1997\nITRI collection",
+    description:
+      "2-layer flexible copper clad laminate (2L-FCCL)\n1996\nITRI collection",
     isAudio: "O",
-    audioFileName: "3-1"
+    audioFileName: "3-1",
   },
   {
     area_no: "5.1",
     subtitle: "Combining Flexible and Rigid PCB to Co-create Value.",
     alias: "5-8",
-    title: "Copper foil substrate\n1997",
+    title: "Copper foil substrate",
     featureImageFolder: "No3",
     featureImageFile: "2",
     isFeatureImage: "有圖檔",
-    description: "Copper foil substrate\n1997\nITRI collection",
+    description: "Copper foil substrate\n1996\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.1",
@@ -31,9 +32,10 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "3",
     isFeatureImage: "有圖檔",
-    description: "The first low-loss IC carrier board in Taiwan\nITRI collection",
+    description:
+      "The first low-loss IC carrier board in Taiwan\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.1",
@@ -45,7 +47,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Polyimide film (PI film) roll\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.1",
@@ -55,9 +57,10 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "5",
     isFeatureImage: "有圖檔",
-    description: "Dry film photoresist roll\n2023\nDonated by Eternal Materials Co.,Ltd.",
+    description:
+      "Dry film photoresist roll\n2023\nDonated by Eternal Materials Co.,Ltd.",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.1",
@@ -67,9 +70,10 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "6",
     isFeatureImage: "有圖檔",
-    description: "Diffution of Printed Circuit Board Technology\n2023\nITRI collection\n",
+    description:
+      "Diffution of Printed Circuit Board Technology\n2023\nITRI collection\n",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.2",
@@ -79,9 +83,10 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "7",
     isFeatureImage: "有圖檔",
-    description: "Conductive Polymer Aluminum Solid Capacitors\n2001\nITRI collection",
+    description:
+      "Conductive Polymer Aluminum Solid Capacitors\n2001\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.2",
@@ -91,9 +96,10 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "8",
     isFeatureImage: "有圖檔",
-    description: "Conductive Polymer Aluminum Solid Capacitors (Stacking Type)\n2014\nITRI collection",
+    description:
+      "Conductive Polymer Aluminum Solid Capacitors (Stacking Type)\n2014\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.2",
@@ -105,19 +111,21 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Broadband decoupling component\n2014\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.2",
     subtitle: "Smaller and More Heat-Resistant",
     alias: "5-15",
-    title: "National Invention and Creation Award:  technology display of broadband decoupling component",
+    title:
+      "National Invention and Creation Award:  technology display of broadband decoupling component",
     featureImageFolder: "No3",
     featureImageFile: "10",
     isFeatureImage: "有圖檔",
-    description: "National Invention and Creation Award:  technology display of broadband decoupling component\n2016\nCourtesy of National Science and Technology Museum",
+    description:
+      "National Invention and Creation Award:  technology display of broadband decoupling component\n2016\nCourtesy of National Science and Technology Museum",
     isAudio: "X",
-    audioFileName: "3-2"
+    audioFileName: "3-2",
   },
   {
     area_no: "5.2",
@@ -129,7 +137,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Assembled ceramic components\n1997\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.2",
@@ -139,9 +147,10 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "12",
     isFeatureImage: "有圖檔",
-    description: "Diffusion of Conductive Polymer Solid Capacitors Technology\n2023\nITRI collection",
+    description:
+      "Diffusion of Conductive Polymer Solid Capacitors Technology\n2023\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.3",
@@ -153,19 +162,21 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Carbon Fiber Yarn",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.3",
     subtitle: "Lighter than Aluminum, Stronger than Steel",
     alias: "5-2",
-    title: "Bicycle frame created using Giant’s TCR carbon fiber composite materials",
+    title:
+      "Bicycle frame created using Giant’s TCR carbon fiber composite materials",
     featureImageFolder: "No3",
     featureImageFile: "13",
     isFeatureImage: "有圖檔",
-    description: "Bicycle frame created using Giant’s TCR carbon fiber composite materials\n2023\nDonated by Giant Manufacturing Co., Ltd",
+    description:
+      "Bicycle frame created using Giant’s TCR carbon fiber composite materials\n2023\nDonated by Giant Manufacturing Co., Ltd",
     isAudio: "O",
-    audioFileName: "3-3"
+    audioFileName: "3-3",
   },
   {
     area_no: "5.3",
@@ -175,9 +186,10 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "14",
     isFeatureImage: "有圖檔",
-    description: "Golf club shaft created using carbon fiber composite materials\n1987\nITRI collection",
+    description:
+      "Golf club shaft created using carbon fiber composite materials\n1987\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.3",
@@ -187,21 +199,24 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "15",
     isFeatureImage: "有圖檔",
-    description: "Tennis racket created using carbon fiber composite materials\n1989\nDonated by Wen-Liang Liu",
+    description:
+      "Tennis racket created using carbon fiber composite materials\n1989\nDonated by Wen-Liang Liu",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.3",
     subtitle: "Lighter than Aluminum, Stronger than Steel",
     alias: "5-5",
-    title: "100% recyclable luggage created using thermoplastic carbon fiber composite technology",
+    title:
+      "100% recyclable luggage created using thermoplastic carbon fiber composite technology",
     featureImageFolder: "No3",
     featureImageFile: "16",
     isFeatureImage: "有圖檔",
-    description: "100% recyclable luggage created using thermoplastic carbon fiber composite technology\n2018\nDonated by Jong-pyng Chen",
+    description:
+      "100% recyclable luggage created using thermoplastic carbon fiber composite technology\n2018\nDonated by Jong-pyng Chen",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.3",
@@ -211,9 +226,10 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "17",
     isFeatureImage: "有圖檔",
-    description: "Diffusion of the Carbon Fiber Composites Technology\n2023\nITRI collection",
+    description:
+      "Diffusion of the Carbon Fiber Composites Technology\n2023\nITRI collection",
     isAudio: "X",
-    audioFileName: "3-4"
+    audioFileName: "3-4",
   },
   {
     area_no: "5.4",
@@ -225,7 +241,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Ultra-fine Fiber Synthetic Leather",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.4",
@@ -235,33 +251,38 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "19",
     isFeatureImage: "有圖檔",
-    description: "Ultra-fine fiber hydro-entanglement cloth\n1989\nITRI collection",
+    description:
+      "Ultra-fine fiber hydro-entanglement cloth\n1989\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.4",
     subtitle: "Softer and More Flexible than Genuine Leather",
     alias: "5-19",
-    title: "Ultra-fine fiber synthetic leather football shoe manufactured by San Fang Chemical Industry CO., LTD",
+    title:
+      "Ultra-fine fiber synthetic leather football shoe manufactured by San Fang Chemical Industry CO., LTD",
     featureImageFolder: "No3",
     featureImageFile: "20",
     isFeatureImage: "有圖檔",
-    description: "Ultra-fine fiber synthetic leather football shoe manufactured by San Fang Chemical Industry CO., LTD",
+    description:
+      "Ultra-fine fiber synthetic leather football shoe manufactured by San Fang Chemical Industry CO., LTD",
     isAudio: "X",
-    audioFileName: "3-5"
+    audioFileName: "3-5",
   },
   {
     area_no: "5.4",
     subtitle: "Softer and More Flexible than Genuine Leather",
     alias: "5-20",
-    title: "Spalding Conti 7000 series basketball manufactured by San Fang Chemical Industry CO., LTD",
+    title:
+      "Spalding Conti 7000 series basketball manufactured by San Fang Chemical Industry CO., LTD",
     featureImageFolder: "No3",
     featureImageFile: "28",
     isFeatureImage: "有圖檔",
-    description: "Spalding Conti 7000 series basketball manufactured by San Fang Chemical Industry CO., LTD",
+    description:
+      "Spalding Conti 7000 series basketball manufactured by San Fang Chemical Industry CO., LTD",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.4",
@@ -271,9 +292,10 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "21",
     isFeatureImage: "有圖檔",
-    description: "Ultra-fine fiber synthetic leather wafer grinding pad\n2023\nDonated by Bestac Advanced Material Co., Ltd",
+    description:
+      "Ultra-fine fiber synthetic leather wafer grinding pad\n2023\nDonated by Bestac Advanced Material Co., Ltd",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.4",
@@ -283,9 +305,10 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "22",
     isFeatureImage: "有圖檔",
-    description: "Diffusion of Ultra-fine Fiber Synthetic Leather Technology\n2023\nITRI collection",
+    description:
+      "Diffusion of Ultra-fine Fiber Synthetic Leather Technology\n2023\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.5",
@@ -297,7 +320,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Photothermal Fabric",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.5",
@@ -309,7 +332,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Photothermal clothing\n2015\nITRI collection",
     isAudio: "O",
-    audioFileName: "3-6"
+    audioFileName: "3-6",
   },
   {
     area_no: "5.5",
@@ -321,7 +344,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "NIR shielding clothing\n2016\nITRI collection",
     isAudio: "O",
-    audioFileName: "3-7"
+    audioFileName: "3-7",
   },
   {
     area_no: "5.5",
@@ -333,7 +356,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "iSmartweaR smart sensing clothing\n2016\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "5.5",
@@ -343,8 +366,9 @@ export default [
     featureImageFolder: "No3",
     featureImageFile: "26",
     isFeatureImage: "有圖檔",
-    description: "Diffusion of Printed Circuit Board Technology\n2023\nITRI collection",
+    description:
+      "Diffusion of Printed Circuit Board Technology\n2023\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
-  }
-]
+    audioFileName: "",
+  },
+];

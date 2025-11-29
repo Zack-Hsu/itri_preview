@@ -3,13 +3,15 @@ export default [
     area_no: "6",
     subtitle: " Prescription for Health Restoration",
     alias: "8-1",
-    title: "Active ingredients for enhancing stem cell differentiation and used in health care after recovery from myocardial infarction",
+    title:
+      "Active ingredients for enhancing stem cell differentiation and used in health care after recovery from myocardial infarction",
     featureImageFolder: "No6",
     featureImageFile: "1",
     isFeatureImage: "有圖檔",
-    description: "Active ingredients for enhancing stem cell differentiation and used in health care after recovery from myocardial infarction\n 2014\n Donated by Genhealth Pharma Co., Ltd.",
+    description:
+      "Active ingredients for enhancing stem cell differentiation and used in health care after recovery from myocardial infarction\n 2014\n Donated by Genhealth Pharma Co., Ltd.",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
@@ -21,7 +23,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Anti-inflammatory pharmaceutical\n 2014\n ITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
@@ -31,33 +33,38 @@ export default [
     featureImageFolder: "No6",
     featureImageFile: "3",
     isFeatureImage: "有圖檔",
-    description: "Iron oxide nanoparticle\n 2014\n Donated by MegaPro Biomedical Co., Ltd.",
+    description:
+      "Iron oxide nanoparticle\n 2014\n Donated by MegaPro Biomedical Co., Ltd.",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
     subtitle: " Prescription for Health Restoration",
     alias: "8-4",
-    title: "Integrated Ophthalmic Technologies for Glaucoma and Age-Related Macular Degeneration",
+    title:
+      "Integrated Ophthalmic Technologies for Glaucoma and Age-Related Macular Degeneration",
     featureImageFolder: "No6",
     featureImageFile: "4",
     isFeatureImage: "有圖檔",
-    description: "Integrated Ophthalmic Technologies for Glaucoma and Age-Related Macular Degeneration\n 2022\n ITRI collection",
+    description:
+      "Integrated Ophthalmic Technologies for Glaucoma and Age-Related Macular Degeneration\n 2022\n ITRI collection",
     isAudio: "X",
-    audioFileName: "6-1.2"
+    audioFileName: "6-1.2",
   },
   {
     area_no: "6",
     subtitle: " Prescription for Health Restoration",
     alias: "8-5",
-    title: "Efficacy of Bugu-S on animals' sleep or sleep disturbance is evaluated",
+    title:
+      "Efficacy of Bugu-S on animals' sleep or sleep disturbance is evaluated",
     featureImageFolder: "No6",
     featureImageFile: "5",
     isFeatureImage: "有圖檔",
-    description: "Efficacy of Bugu-S on animals' sleep or sleep disturbance is evaluated\n 2018\n ITRI collection",
+    description:
+      "Efficacy of Bugu-S on animals' sleep or sleep disturbance is evaluated\n 2018\n ITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
@@ -67,9 +74,10 @@ export default [
     featureImageFolder: "No6",
     featureImageFile: "6",
     isFeatureImage: "有圖檔",
-    description: "Botanical new drug to treat psoriasis：PTB323X\n 2020\n ITRI collection",
+    description:
+      "Botanical new drug to treat psoriasis：PTB323X\n 2020\n ITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
@@ -81,7 +89,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Biochip\n 2002\n ITRI collection",
     isAudio: "X",
-    audioFileName: "6-2.1"
+    audioFileName: "6-2.1",
   },
   {
     area_no: "6",
@@ -91,21 +99,24 @@ export default [
     featureImageFolder: "No6",
     featureImageFile: "8",
     isFeatureImage: "有圖檔",
-    description: "Saliva-based COVID-19 Nucleic Acid Test Kit\n 2021\n ITRI collection",
+    description:
+      "Saliva-based COVID-19 Nucleic Acid Test Kit\n 2021\n ITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
     subtitle: "Recipe for Preventing Testing",
     alias: "8-9",
-    title: "AI-Assisted Diagnosis and Detection Technology for Diabetic Retinopathy",
+    title:
+      "AI Decision Support Technology of Fundus Image in Diabetes Mellitus",
     featureImageFolder: "No6",
     featureImageFile: "9",
     isFeatureImage: "有圖檔",
-    description: "AI-Assisted Diagnosis and Detection Technology for Diabetic Retinopathy\n 2021\n ITRI collection",
+    description:
+      "AI Decision Support Technology of Fundus Image in Diabetes Mellitus\n 2021\n ITRI collection",
     isAudio: "X",
-    audioFileName: "6-2.2"
+    audioFileName: "6-2.2",
   },
   {
     area_no: "6",
@@ -115,9 +126,10 @@ export default [
     featureImageFolder: "No6",
     featureImageFile: "10",
     isFeatureImage: "有圖檔",
-    description: "iPMx Molecular Rapid Test System (iPMx)\n 2020\n ITRI collection",
+    description:
+      "iPMx Molecular Rapid Test System (iPMx)\n 2020\n ITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
@@ -129,7 +141,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Iknobeads\n 2019\n ITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
@@ -141,7 +153,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "3D printed medical implants\n 2013\n ITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
@@ -153,31 +165,35 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Foamagen\n 2013\n Donated by Taiwan Biomaterial Co. Ltd.",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
     subtitle: "Formula for Functional Regeneration",
     alias: "8-14",
-    title: "Implantable medical devices for minimally invasive spinal surgeries",
+    title:
+      "Implantable medical devices for minimally invasive spinal surgeries",
     featureImageFolder: "No6",
     featureImageFile: "14",
     isFeatureImage: "有圖檔",
-    description: "Implantable medical devices for minimally invasive spinal surgeries\n 2009\n ITRI collection",
+    description:
+      "Implantable medical devices for minimally invasive spinal surgeries\n 2009\n ITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
     subtitle: "Formula for Functional Regeneration",
     alias: "8-15",
-    title: "Technology of Biphasic Osteochondral Repair for Articular Cartilage",
+    title:
+      "Technology of Biphasic Osteochondral Repair for Articular Cartilage",
     featureImageFolder: "No6",
     featureImageFile: "15",
     isFeatureImage: "有圖檔",
-    description: "Technology of Biphasic Osteochondral Repair for Articular Cartilage\n 2008\n Donated by BioGend Therapeutics Co., Ltd.",
+    description:
+      "Technology of Biphasic Osteochondral Repair for Articular Cartilage\n 2008\n Donated by BioGend Therapeutics Co., Ltd.",
     isAudio: "X",
-    audioFileName: "6-3.1"
+    audioFileName: "6-3.1",
   },
   {
     area_no: "6",
@@ -189,7 +205,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "iDarlingWeaR \n 2020\n ITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
@@ -199,9 +215,10 @@ export default [
     featureImageFolder: "No6",
     featureImageFile: "17",
     isFeatureImage: "有圖檔",
-    description: "Sleep Respiratory Monitoring and Treatment System\n 2011\n ITRI collection",
+    description:
+      "Sleep Respiratory Monitoring and Treatment System\n 2011\n ITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
@@ -213,7 +230,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "ELECLEAN Disinfectant Device\n2016\nITRI collection",
     isAudio: "",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
@@ -223,9 +240,10 @@ export default [
     featureImageFolder: "No6",
     featureImageFile: "19",
     isFeatureImage: "有圖檔",
-    description: "A Smart-Care Solution for Chronic Wound (iSCare)\n 2020\n ITRI collection",
+    description:
+      "A Smart-Care Solution for Chronic Wound (iSCare)\n 2020\n ITRI collection",
     isAudio: "",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
@@ -235,9 +253,10 @@ export default [
     featureImageFolder: "No6",
     featureImageFile: "20",
     isFeatureImage: "有圖檔",
-    description: "Handheld Optical Coherence Tomography\n 2018\n ITRI collection",
+    description:
+      "Handheld Optical Coherence Tomography\n 2018\n ITRI collection",
     isAudio: "",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "6",
@@ -247,8 +266,9 @@ export default [
     featureImageFolder: "No6",
     featureImageFile: "21",
     isFeatureImage: "有圖檔",
-    description: "The Handheld Pesticide Residue Detector\n 2017\n ITRI collection",
+    description:
+      "The Handheld Pesticide Residue Detector\n 2017\n ITRI collection",
     isAudio: "",
-    audioFileName: ""
-  }
-]
+    audioFileName: "",
+  },
+];

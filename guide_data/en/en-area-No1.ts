@@ -3,25 +3,29 @@ export default [
     area_no: "3.1",
     subtitle: "Creating History over Breakfast",
     alias: "3-1",
-    title: "The starting point of the semiconductor industry: the miniature model of the 7-person breakfast meeting",
+    title:
+      "The starting point of the semiconductor industry: the miniature model of the 7-person breakfast meeting",
     featureImageFolder: "No1",
     featureImageFile: "1",
     isFeatureImage: "有圖檔",
-    description: "The starting point of the semiconductor industry: the miniature model of the 7-person breakfast meeting\nMade with 3D printing technology\n1974\nITRI collection",
+    description:
+      "The starting point of the semiconductor industry: the miniature model of the 7-person breakfast meeting\nMade with 3D printing technology\n1974\nITRI collection",
     isAudio: "O",
-    audioFileName: "1-2"
+    audioFileName: "1-2",
   },
   {
     area_no: "3.2",
     subtitle: "The Beginning of a Miracle",
     alias: "3-2",
-    title: "Contract for the transfer of MOS Integrated Circuit technology with RCA Corporation, ",
+    title:
+      "Contract for the transfer of MOS Integrated Circuit technology with RCA Corporation, ",
     featureImageFolder: "No1",
     featureImageFile: "2",
     isFeatureImage: "有圖檔",
-    description: "Contract for the transfer of MOS Integrated Circuit technology with RCA Corporation, USA\nITRI collection",
+    description:
+      "Contract for the transfer of MOS Integrated Circuit technology with RCA Corporation, USA\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.2",
@@ -31,9 +35,10 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "3",
     isFeatureImage: "有圖檔",
-    description: "ITRI sent representatives to receive training at RCA in the USA\n1976\nITRI collection",
+    description:
+      "ITRI sent representatives to receive training at RCA in the USA\n1976\nITRI collection",
     isAudio: "O",
-    audioFileName: "1-3"
+    audioFileName: "1-3",
   },
   {
     area_no: "3.2",
@@ -43,21 +48,23 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "4",
     isFeatureImage: "有圖檔",
-    description: "On Track to Innovation: ITRI and the Taiwan Miracle--IC\nITRI collection",
+    description:
+      "On Track to Innovation: ITRI and the Taiwan Miracle--IC\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.2",
     subtitle: "The Beginning of a Miracle",
     alias: "3-5",
-    title: "Taiwan's first commercial IC (IC No.CIC001)\n\n",
+    title: "Taiwan's first commercial IC (IC No.CIC0001)\n\n",
     featureImageFolder: "No1",
     featureImageFile: "5",
     isFeatureImage: "有圖檔",
-    description: "Taiwan's first commercial IC (IC No.CIC001)\n1976\nITRI collection",
+    description:
+      "Taiwan's first commercial IC (IC No.CIC0001)\n1976\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.2",
@@ -67,9 +74,10 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "6",
     isFeatureImage: "有圖檔",
-    description: "The reunion with Technical Advisory Committee (TAC)\n1977\nITRI collection",
+    description:
+      "The reunion with Technical Advisory Committee (TAC)\n1977\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.2",
@@ -79,21 +87,22 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "7",
     isFeatureImage: "有圖檔",
-    description: "Taiwan's first commercial IC-based electronic watch\n1978\nITRI collection",
+    description:
+      "Taiwan's first commercial IC-based electronic watch\n1978\nITRI collection",
     isAudio: "O",
-    audioFileName: "1-4"
+    audioFileName: "1-4",
   },
   {
     area_no: "3.2",
     subtitle: "The Beginning of a Miracle",
     alias: "3-8",
-    title: "Music IC and music box\n\n",
+    title: "Music IC and melody door bell\n\n",
     featureImageFolder: "No1",
     featureImageFile: "8",
     isFeatureImage: "有圖檔",
-    description: "Music IC and music box\n1983\n",
+    description: "Music IC and melody door bell\n1983\n",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.2",
@@ -105,67 +114,75 @@ export default [
     isFeatureImage: "有圖檔",
     description: "CPU chipset for SPARC workstation\n1993\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.3",
     subtitle: "Rooted in the Local Enterprises",
     alias: "3-10",
-    title: "Establishment of \"UMC\", Taiwan's first semiconductor company",
+    title: 'Establishment of "UMC", Taiwan\'s first semiconductor company',
     featureImageFolder: "No1",
     featureImageFile: "10",
     isFeatureImage: "有圖檔",
-    description: "Establishment of \"UMC\", Taiwan's first semiconductor company\n1980\nITRI collection",
+    description:
+      'Establishment of "UMC", Taiwan\'s first semiconductor company\n1980\nITRI collection',
     isAudio: "O",
-    audioFileName: "1-5"
+    audioFileName: "1-5",
   },
   {
     area_no: "3.3",
     subtitle: "Rooted in the Local Enterprises",
     alias: "3-11",
-    title: "Groundbreaking ceremony of Taiwan's first 6” large-scale VLSI experimental plant  and spun off  \"TSMC\" in 1987",
+    title:
+      'Groundbreaking ceremony of Taiwan\'s first 6” large-scale VLSI experimental plant  and spun off  "TSMC" in 1987',
     featureImageFolder: "No1",
     featureImageFile: "11",
     isFeatureImage: "有圖檔",
-    description: "Groundbreaking ceremony of Taiwan's first 6” large-scale VLSI experimental plant  and spun off  \"TSMC\" in 1987\n1984\nITRI collection",
+    description:
+      'Groundbreaking ceremony of Taiwan\'s first 6” large-scale VLSI experimental plant  and spun off  "TSMC" in 1987\n1984\nITRI collection',
     isAudio: "O",
-    audioFileName: "1-6"
+    audioFileName: "1-6",
   },
   {
     area_no: "3.3",
     subtitle: "Rooted in the Local Enterprises",
     alias: "3-12",
-    title: "Groundbreaking ceremony of Taiwan's first sub-micron laboratory for 8\" wafer plants",
+    title:
+      "Groundbreaking ceremony of Taiwan's first sub-micron laboratory for 8\" wafer plants",
     featureImageFolder: "No1",
     featureImageFile: "12",
     isFeatureImage: "有圖檔",
-    description: "Groundbreaking ceremony of Taiwan's first sub-micron laboratory for 8\" wafer plants\n1990\nITRI collection",
+    description:
+      "Groundbreaking ceremony of Taiwan's first sub-micron laboratory for 8\" wafer plants\n1990\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.3",
     subtitle: "Rooted in the Local Enterprises",
     alias: "3-13",
-    title: "Taiwan's first sub-micron laboratory for 8” wafer plants was put into operation and spun off  \"VIS\" in 1994",
+    title:
+      'Taiwan\'s first sub-micron laboratory for 8” wafer plants was put into operation and spun off  "VIS" in 1994',
     featureImageFolder: "No1",
     featureImageFile: "13",
     isFeatureImage: "有圖檔",
-    description: "Taiwan's first sub-micron laboratory for 8” wafer plants was put into operation and spun off  \"VIS\" in 1994\n1993\nITRI collection",
+    description:
+      'Taiwan\'s first sub-micron laboratory for 8” wafer plants was put into operation and spun off  "VIS" in 1994\n1993\nITRI collection',
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.4",
     subtitle: "Expanding into Optoelectronics",
     alias: "3-14",
-    title: "Development of 2” red LED chips and spun off \"Epistar Corporation\"",
+    title: 'Development of 2” red LED chips and spun off "Epistar Corporation"',
     featureImageFolder: "No1",
     featureImageFile: "14",
     isFeatureImage: "有圖檔",
-    description: "Development of 2” red LED chips and spun off \"Epistar Corporation\"\n1996\nITRI collection",
+    description:
+      'Development of 2” red LED chips and spun off "Epistar Corporation"\n1996\nITRI collection',
     isAudio: "O",
-    audioFileName: "1-7"
+    audioFileName: "1-7",
   },
   {
     area_no: "3.4",
@@ -177,7 +194,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Cholesteric Liquid Crystal\n2008\nITRI collection",
     isAudio: "O",
-    audioFileName: "1-8"
+    audioFileName: "1-8",
   },
   {
     area_no: "3.5",
@@ -187,21 +204,24 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "16",
     isFeatureImage: "有圖檔",
-    description: "Parallel Architecture Core Digital Signal Processor\n2006\nITRI collection",
+    description:
+      "Parallel Architecture Core Digital Signal Processor\n2006\nITRI collection",
     isAudio: "O",
-    audioFileName: "1-9"
+    audioFileName: "1-9",
   },
   {
     area_no: "3.6",
     subtitle: "Envisioning the Future of Intelligence",
     alias: "3-17",
-    title: "Cross-sectional image by electron microscope of \"Three-Dimensional Integrated Circuit (3D IC)\" stacking technology",
+    title:
+      'Cross-sectional image by electron microscope of "Three-Dimensional Integrated Circuit (3D IC)" stacking technology',
     featureImageFolder: "No1",
     featureImageFile: "17",
     isFeatureImage: "有圖檔",
-    description: "Cross-sectional image by electron microscope of \"Three-Dimensional Integrated Circuit (3D IC)\" stacking technology\n2010\nITRI collection",
+    description:
+      'Cross-sectional image by electron microscope of "Three-Dimensional Integrated Circuit (3D IC)" stacking technology\n2010\nITRI collection',
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6",
@@ -213,7 +233,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "RF GaN on Si\n2017\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6",
@@ -223,33 +243,36 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "19",
     isFeatureImage: "有圖檔",
-    description: "Spin Orbit Torque Magnetic RAM (SOT-MRAM) wafer\n2022\nITRI collection",
+    description:
+      "Spin Orbit Torque Magnetic RAM (SOT-MRAM) wafer\n2022\nITRI collection",
     isAudio: "X",
-    audioFileName: "1-10"
+    audioFileName: "1-10",
   },
   {
     area_no: "3.6",
     subtitle: "Envisioning the Future of Intelligence",
     alias: "3-20",
-    title: "Demonstration chip for AI silicon Intellectual Property (IP)\n",
+    title: "Supply Chain of the Semiconductor Industry\n",
     featureImageFolder: "No1",
     featureImageFile: "20",
     isFeatureImage: "有圖檔",
-    description: "Demonstration chip for AI silicon Intellectual Property (IP)\n2022\nITRI collection",
+    description:
+      "Supply Chain of the Semiconductor Industry\n2022\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6",
     subtitle: "Envisioning the Future of Intelligence",
     alias: "3-21",
-    title: "Demonstration chip for AI silicon Intellectual Property (IP)",
+    title: "Supply Chain of the Semiconductor Industry",
     featureImageFolder: "No1",
     featureImageFile: "21",
     isFeatureImage: "有圖檔",
-    description: "Demonstration chip for AI silicon Intellectual Property (IP)\n2022\nITRI collection",
+    description:
+      "Supply Chain of the Semiconductor Industry\n2022\nITRI collection",
     isAudio: "X",
-    audioFileName: "1-11"
+    audioFileName: "1-11",
   },
   {
     area_no: "3.6-1",
@@ -261,7 +284,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "3-inch wafer\n1976\nDonated by Wen-Ping Liu",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-2",
@@ -273,7 +296,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "\n4-inch wafer\n1980\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-3",
@@ -285,7 +308,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "6-inch  wafer\n1986\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-4",
@@ -297,7 +320,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Tie-clips of digital watch IC\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-5",
@@ -309,19 +332,19 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Digital watch necklace\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-6",
     subtitle: "Second drawer",
     alias: "3-28",
-    title: "Music IC and music box",
+    title: "Music IC and melody door bell",
     featureImageFolder: "No1",
     featureImageFile: "28",
     isFeatureImage: "有圖檔",
-    description: "Music IC and music box\n1983\nDonated by Fu-kuang Wei",
+    description: "Music IC and melody door bell\n1983\nDonated by Fu-kuang Wei",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-7",
@@ -333,7 +356,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "CPU chipset for SPARC workstation\n1993\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-8",
@@ -345,7 +368,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "8-inch wafer for the 4M SRAM\n1992\nDonated by Chih-yuan Lu",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-9",
@@ -357,7 +380,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "8-inch wafer for the 4M DRAM\n1993\nDonated by Chih-yuan Lu",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-10",
@@ -369,7 +392,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Fourth drawer",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-11",
@@ -381,7 +404,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "ERSO IC memory\nDonated by Chih-yuan Lu",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-12",
@@ -391,9 +414,10 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "38",
     isFeatureImage: "有圖檔",
-    description: "DRAM modules of various sizes introduced by VIS\nDonated by Chih-yuan Lu",
+    description:
+      "DRAM modules of various sizes introduced by VIS\nDonated by Chih-yuan Lu",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-13",
@@ -405,7 +429,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "146M RORAM memory\nDonated by Chih-yuan Lu",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-14",
@@ -415,9 +439,10 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "34",
     isFeatureImage: "有圖檔",
-    description: "Memory packaging technology: Wire bonding\nDonated by Chih-yuan Lu",
+    description:
+      "Memory packaging technology: Wire bonding\nDonated by Chih-yuan Lu",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-15",
@@ -427,9 +452,10 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "35",
     isFeatureImage: "有圖檔",
-    description: "Memory packaging technology: Leadframe\nDonated by Chih-yuan Lu",
+    description:
+      "Memory packaging technology: Leadframe\nDonated by Chih-yuan Lu",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "3.6-16",
@@ -439,8 +465,9 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "39",
     isFeatureImage: "有圖檔",
-    description: "12-inch wafer for 3D IC stacking technology\n2022\nITRI collection",
+    description:
+      "12-inch wafer for 3D IC stacking technology\n2022\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
-  }
-]
+    audioFileName: "",
+  },
+];

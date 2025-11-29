@@ -7,9 +7,9 @@ export default [
     featureImageFolder: "No2",
     featureImageFile: "1",
     isFeatureImage: "有圖檔",
-    description: "ITRI Chinese Computer II\n1980\nITRI collection",
+    description: "ITRI Chinese Computer II\n1979\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "4.1-1",
@@ -19,9 +19,9 @@ export default [
     featureImageFolder: "No2",
     featureImageFile: "2",
     isFeatureImage: "有圖檔",
-    description: "CMC-100 microcomputer\n1981\nITRI collection",
+    description: "CMC-100 microcomputer\n1980\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "4.1",
@@ -31,9 +31,9 @@ export default [
     featureImageFolder: "No2",
     featureImageFile: "3",
     isFeatureImage: "有圖檔",
-    description: "General purpose mini-computer system\n1983\nITRI collection",
+    description: "General purpose mini-computer system\n1982\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "4.1",
@@ -43,9 +43,10 @@ export default [
     featureImageFolder: "No2",
     featureImageFile: "4",
     isFeatureImage: "有圖檔",
-    description: "The first domestically-produced IBM PC/XT-compatible PC\n1984\nITRI collection",
+    description:
+      "The first domestically-produced IBM PC/XT-compatible PC\n1983\nITRI collection",
     isAudio: "O",
-    audioFileName: "2-2"
+    audioFileName: "2-2",
   },
   {
     area_no: "4.1",
@@ -55,21 +56,23 @@ export default [
     featureImageFolder: "No2",
     featureImageFile: "5",
     isFeatureImage: "有圖檔",
-    description: "Domestically-produced notebook computer\n1990\nMade with 4D printing technology",
+    description:
+      "Domestically-produced notebook computer\n1990\nMade with 3D printing technology",
     isAudio: "O",
-    audioFileName: "2-3"
+    audioFileName: "2-3",
   },
   {
     area_no: "4.1",
     subtitle: "Hearing the Call of Technology",
     alias: "4-7",
-    title: "Business card-sized computer",
+    title: "Palmputer, Taiwan handheld PC",
     featureImageFolder: "No2",
     featureImageFile: "6",
     isFeatureImage: "有圖檔",
-    description: "Business card-sized computer\n1997\nITRI collection",
+    description:
+      "Palmputer, Taiwan handheld PC\n1992\nMade with 3D printing technology",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "4.2",
@@ -79,9 +82,9 @@ export default [
     featureImageFolder: "No2",
     featureImageFile: "7",
     isFeatureImage: "有圖檔",
-    description: "8x speed DVD optical pickup head\n1997\nITRI collection",
+    description: "8x speed DVD optical pickup head\n1996\nITRI collection",
     isAudio: "X",
-    audioFileName: "2-6"
+    audioFileName: "2-6",
   },
   {
     area_no: "4.2",
@@ -91,9 +94,10 @@ export default [
     featureImageFolder: "No2",
     featureImageFile: "8",
     isFeatureImage: "有圖檔",
-    description: "Optical disc drive (including VCD driver and Video Codec)\n1996\nITRI collection",
+    description:
+      "Optical disc drive (including VCD driver and Video Codec)\n1995\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "4.2",
@@ -105,7 +109,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "10 Mbps Ethernet switch\n1994\nITRI collection",
     isAudio: "O",
-    audioFileName: "2-4"
+    audioFileName: "2-4",
   },
   {
     area_no: "4.2",
@@ -117,7 +121,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "Ethernet card\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "4.2",
@@ -127,9 +131,9 @@ export default [
     featureImageFolder: "No2",
     featureImageFile: "11",
     isFeatureImage: "有圖檔",
-    description: "HDSL framer chipset\n1997\nITRI collection",
+    description: "HDSL framer chipset\n1996\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "4.2",
@@ -139,9 +143,9 @@ export default [
     featureImageFolder: "No2",
     featureImageFile: "12",
     isFeatureImage: "有圖檔",
-    description: "Cable modem card\n1999\nITRI collection",
+    description: "Cable modem card\n1998\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "4.2",
@@ -153,7 +157,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "ADSL development board\n1998\nITRI collection",
     isAudio: "O",
-    audioFileName: "2-5"
+    audioFileName: "2-5",
   },
   {
     area_no: "4.2",
@@ -165,7 +169,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "WLAN router\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "4.3",
@@ -175,9 +179,9 @@ export default [
     featureImageFolder: "No2",
     featureImageFile: "15",
     isFeatureImage: "有圖檔",
-    description: "Dual-band  RF transceiver IC for GSM\n2002\nITRI collection",
+    description: "Dual-band  RF transceiver IC for GSM\n2001\nITRI collection",
     isAudio: "O",
-    audioFileName: "2-7"
+    audioFileName: "2-7",
   },
   {
     area_no: "4.3",
@@ -189,7 +193,7 @@ export default [
     isFeatureImage: "有圖檔",
     description: "WCDMA transceiver\n2004\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "4.3",
@@ -199,9 +203,10 @@ export default [
     featureImageFolder: "No2",
     featureImageFile: "17",
     isFeatureImage: "有圖檔",
-    description: "4G LTE advanced  small cell base station\n2016\nITRI collection",
+    description:
+      "4G LTE advanced small cell base station\n2015\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
+    audioFileName: "",
   },
   {
     area_no: "4.3",
@@ -211,8 +216,9 @@ export default [
     featureImageFolder: "No2",
     featureImageFile: "18",
     isFeatureImage: "有圖檔",
-    description: "5G O-RAN SA (stand alone) small cell base station\n2021\nITRI collection",
+    description:
+      "5G O-RAN SA (stand alone) small cell base station\n2020\nITRI collection",
     isAudio: "X",
-    audioFileName: ""
-  }
-]
+    audioFileName: "",
+  },
+];
