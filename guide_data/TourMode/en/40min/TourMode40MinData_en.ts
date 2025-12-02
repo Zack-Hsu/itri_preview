@@ -477,7 +477,7 @@ export default [
     unit: "Reforming: Way of Excellence",
     map_no: "map33",
     subtitle: "Reforming: Way of Excellence",
-    title: "Yu Shiaw-Shian’s business card while serving at ERSO i",
+    title: "Yu Shiaw-Shian’s business card while serving at ERSO in 1987",
     audioFileName: "D-2",
     description:
       "The left exhibit area features artifacts from ITRI’s alumni and colleagues, shedding some light on the working life at ITRI, the culture of office routine and research lab sites. We focus on five business cards representing five ITRI logos from different periods, each with its own special symbolic meaning.\nIn the early days, ITRI did not have a unified corporate identity logo like the current one in sky blue. Some units even designed their own logos. One of them is Yu Shiaw-Shian’s business card while serving at ERSO (Electronics Research and Service Organization) in 1987. It features a red IC logo, representing the culture of ERSO, emphasizing that ITRI is an open, autonomous, and innovative environment that encourages young people to dream, take responsibility, and work together. This spirit is the foundation of ITRI's mission to innovate the industry.",

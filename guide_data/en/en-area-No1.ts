@@ -257,7 +257,7 @@ export default [
     featureImageFile: "20",
     isFeatureImage: "有圖檔",
     description:
-      "Supply Chain of the Semiconductor Industry\n2022\nITRI collection",
+      "Supply Chain of the Semiconductor Industry\n2023\nITRI collection",
     isAudio: "X",
     audioFileName: "",
   },
@@ -270,7 +270,7 @@ export default [
     featureImageFile: "21",
     isFeatureImage: "有圖檔",
     description:
-      "Supply Chain of the Semiconductor Industry\n2022\nITRI collection",
+      "Supply Chain of the Semiconductor Industry\n2023\nITRI collection",
     isAudio: "X",
     audioFileName: "1-11",
   },
@@ -306,7 +306,7 @@ export default [
     featureImageFolder: "No1",
     featureImageFile: "24",
     isFeatureImage: "有圖檔",
-    description: "6-inch  wafer\n1986\nITRI collection",
+    description: "6-inch wafer\n1986\nITRI collection",
     isAudio: "X",
     audioFileName: "",
   },
